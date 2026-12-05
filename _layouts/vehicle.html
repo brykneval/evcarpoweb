@@ -9,12 +9,23 @@ layout: default
 {% assign first_photo_url = first_photo.image | default: car.image | relative_url %}
 {% assign first_photo_label = first_photo.angle | default: 'Vehicle photo' %}
 <main id="main-content" class="main-content vehicle-detail" tabindex="-1">
-  <nav class="detail-breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ '/cars/' | relative_url }}">Cars</a>
+  <nav class="detail-breadcrumb" aria-label="Breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+    <span itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="{{ '/cars/' | relative_url }}"><span itemprop="name">Cars</span></a>
+      <meta itemprop="position" content="1">
+    </span>
     {% if brand_page %}
     <span aria-hidden="true">/</span>
-    <a href="{{ brand_page.url | relative_url }}">{{ car.brand | escape }}</a>
+    <span itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="{{ brand_page.url | relative_url }}"><span itemprop="name">{{ car.brand | escape }}</span></a>
+      <meta itemprop="position" content="2">
+    </span>
     {% endif %}
+    <span aria-hidden="true">/</span>
+    <span aria-current="page" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <span itemprop="name">{{ car.name | escape }}</span>
+      <meta itemprop="position" content="{% if brand_page %}3{% else %}2{% endif %}">
+    </span>
   </nav>
   <header class="listing-toolbar detail-header">
     <h1 class="listing-heading">{{ car.name }}</h1>

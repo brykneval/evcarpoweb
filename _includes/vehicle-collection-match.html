@@ -1,0 +1,31 @@
+{% assign matches = false %}
+{% assign trims = site.data.vehicles | where: 'id', include.vehicle.id %}
+{% if include.vehicle.variants %}
+  {% assign trims = trims | concat: include.vehicle.variants %}
+{% endif %}
+
+{% for trim in trims %}
+  {% assign matching_spec = '' %}
+  {% if page.drive and trim.drive_type == page.drive %}
+    {% assign matching_spec = 'Rear-wheel drive' %}
+  {% elsif page.min_range %}
+    {% capture range_text %}{% include vehicle-filter-range.html trim=trim %}{% endcapture %}
+    {% assign range_km = range_text | plus: 0 %}
+    {% if range_km >= page.min_range %}
+      {% assign matching_spec = range_km | append: ' km range' %}
+    {% endif %}
+  {% elsif page.min_torque %}
+    {% assign torque = trim.specifications.Performance.Torque | split: ' ' | first | plus: 0 %}
+    {% if torque >= page.min_torque %}
+      {% assign matching_spec = torque | append: ' Nm torque' %}
+    {% endif %}
+  {% elsif page.min_clearance and trim.ground_clearance_mm >= page.min_clearance %}
+    {% assign matching_spec = trim.ground_clearance_mm | append: ' mm ground clearance' %}
+  {% endif %}
+
+  {% if matching_spec != '' %}
+    {% assign matches = true %}
+    {% assign match_detail = trim.spec | append: ' · ' | append: matching_spec %}
+    {% break %}
+  {% endif %}
+{% endfor %}

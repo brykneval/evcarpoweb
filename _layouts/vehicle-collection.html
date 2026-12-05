@@ -1,0 +1,45 @@
+---
+layout: default
+---
+
+{% if page.min_price %}
+  {% assign vehicles = site.data.vehicles | where_exp: 'vehicle', 'vehicle.price >= page.min_price and vehicle.price <= page.max_price' %}
+{% else %}
+  {% assign vehicles = site.data.vehicles %}
+{% endif %}
+{% include stable-price-order.html vehicles=vehicles %}
+
+<main class="main-content main-content--single">
+  <nav class="detail-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/cars/' | relative_url }}">All electric cars</a>
+  </nav>
+  <header class="listing-toolbar">
+    <div>
+      <h1 id="main-content" class="listing-heading" tabindex="-1">{{ page.title | escape }}</h1>
+      <p class="listing-count">{{ page.description | escape }}</p>
+    </div>
+  </header>
+
+  {% capture matching_cards %}
+    {% assign first_card = true %}
+    {% for car in price_order %}
+      {% assign match_detail = '' %}
+      {% if page.min_price %}
+        {% assign matches = true %}
+      {% else %}
+        {% include vehicle-collection-match.html vehicle=car %}
+      {% endif %}
+      {% if matches %}
+        {% include vehicle-card.html priority=first_card match_detail=match_detail %}
+        {% assign first_card = false %}
+      {% endif %}
+    {% endfor %}
+  {% endcapture %}
+  {% if first_card %}
+    <p>No models currently match this category.</p>
+  {% else %}
+    <ul class="vehicle-grid">
+      {{ matching_cards }}
+    </ul>
+  {% endif %}
+</main>
