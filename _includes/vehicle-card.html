@@ -34,6 +34,9 @@
         {% endif %}
         {% if car.ground_clearance_mm %} &middot; {{ car.ground_clearance_mm }} mm{% endif %}
       </p>
+      {% if include.match_detail and include.match_detail != '' %}
+        <p class="card-spec">{{ include.match_detail | escape }}</p>
+      {% endif %}
       <div class="card-price">
         <span class="price-amount">{% include vehicle-price-display.html vehicle=car %}</span>
       </div>
