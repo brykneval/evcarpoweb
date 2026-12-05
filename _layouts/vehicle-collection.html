@@ -3,7 +3,7 @@ layout: default
 ---
 
 {% if page.min_price %}
-  {% assign vehicles = site.data.vehicles | where_exp: 'vehicle', 'vehicle.price >= page.min_price and vehicle.price <= page.max_price' %}
+  {% assign vehicles = site.data.vehicles | where_exp: 'vehicle', 'vehicle.price >= page.min_price' | where_exp: 'vehicle', 'vehicle.price <= page.max_price' %}
 {% else %}
   {% assign vehicles = site.data.vehicles %}
 {% endif %}
