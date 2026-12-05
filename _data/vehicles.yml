@@ -523,6 +523,10 @@
           Cameras: "360° view with transparent chassis"
           Driver assistance: "Adaptive cruise control, lane keeping, automatic emergency braking, blind-spot detection and rear cross-traffic braking"
   image: "/assets/images/vehicle-photos/deepal-s05-gallery-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "_rVz5b6JHb4"
+    label: "In-depth review in Nepal"
+    creator: "CarHaru"
   colours:
     - name: "Mercury Silver"
       hex: "#b1afa0"
@@ -607,6 +611,10 @@
   brochure: "https://www.changannepal.com/storage/files/1/brochure/l07.pdf"
   price_source: "https://changannepal.com/price-list"
   image: "/assets/images/vehicle-photos/deepal-l07-gallery-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "zoC3BV97T2o"
+    label: "Full review and driving impressions"
+    creator: "Sital Ghimire"
   colours:
     - name: "Stellar Blue"
       hex: "#344e7e"
@@ -695,6 +703,10 @@
   brochure: "https://www.changannepal.com/storage/files/1/E07%20Brochure%20Final%202026%20for%20Website.pdf"
   price_source: "https://changannepal.com/price-list"
   image: "/assets/images/vehicle-photos/deepal-e07-gallery-elevated-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "P6JAsdUXw6U"
+    label: "Transformer X review in Nepal"
+    creator: "ACE Shrestha"
   colours:
     - name: "Hematite Grey"
       hex: "#6b6e70"
@@ -923,6 +935,10 @@
       airbags: 6
       seats: 5
   image: "/assets/images/vehicle-photos/chery-q-listing-creamy-beige-side-profile.webp"
+  review_video:
+    youtube_id: "3iyPkIWivco"
+    label: "Review in Nepal"
+    creator: "Nikunj Drives"
   studio_colours: true
   # Paint options are from Chery Nepal.
   colours:
@@ -1041,6 +1057,10 @@
       price: 3480000
       ground_clearance_mm: 175
   image: "/assets/images/vehicle-photos/byd-atto-1-gallery-front-three-quarter-studio-view.webp"
+  review_video:
+    youtube_id: "FZZdPoL--V4"
+    label: "Range test and review"
+    creator: "Awashis Ojha"
   studio_colours: true
   colours:
     - name: "Sprout Green"
@@ -1146,6 +1166,10 @@
       price: 4899000
       ground_clearance_mm: 200
   image: "/assets/images/vehicle-photos/byd-atto-2-gallery-front-three-quarter-studio-view.webp"
+  review_video:
+    youtube_id: "PgnmLsxDQQk"
+    label: "Owner review"
+    creator: "TechPana"
   studio_colours: true
   colours:
     - name: "Breeze Green"
@@ -1222,6 +1246,10 @@
   source: "https://cimex.com.np/uploads/gallery/1746519233902-948418693.pdf#page=4"
   price_source: "https://cimex.com.np/byd-m6"
   image: "/assets/images/vehicle-photos/byd-m6-gallery-straight-front-view.webp"
+  review_video:
+    youtube_id: "HmbSJ7XlDb0"
+    label: "Road test and review in Nepal"
+    creator: "AMRIT GARAGE "
   colours:
     - name: "Crystal White"
       hex: "#eef0ee"
@@ -1360,6 +1388,10 @@
       seats: 5
       airbags: 9
   image: "/assets/images/vehicle-photos/byd-seal-gallery-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "vIg9BG5685k"
+    label: "Road test and review in Nepal"
+    creator: "Sital Ghimire"
   colours:
     - name: "Arctic Blue"
       hex: "#6d8cac"
@@ -1434,6 +1466,10 @@
   source: "https://cimex.com.np/uploads/gallery/1796030209451-669405529.pdf#page=6"
   price_source: "https://cimex.com.np/byd-sealion-7"
   image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-side-profile.webp"
+  review_video:
+    youtube_id: "767yu59ZgW4"
+    label: "Owner review"
+    creator: "TechPana"
   studio_colours: true
   colours:
     - name: "Aurora White"
@@ -1509,6 +1545,10 @@
     - "Battery: 8 years or 160,000 km"
     - "Vehicle and electric powertrain: 3 years or 100,000 km"
   image: "/assets/images/vehicle-photos/leapmotor-t03-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "mW6Nf-IfmiE"
+    label: "Test drive"
+    creator: "Bizmandu"
   colours:
     - name: "Glacier Blue"
       hex: "#afc9d2"
@@ -1602,6 +1642,10 @@
       hex: "#656665"
   image: "/assets/images/vehicle-photos/leapmotor-b03x-seaweed-green-exterior.webp"
   card_image_position: "54% 50%"
+  review_video:
+    youtube_id: "c4GLwqW8Ozw"
+    label: "Review in Nepal"
+    creator: "Sital Ghimire"
   gallery:
     - angle: "Seaweed Green on the road"
       image: "/assets/images/vehicle-photos/leapmotor-b03x-seaweed-green-on-the-road.webp"
@@ -1680,6 +1724,10 @@
     - name: "Tundra Grey"
       hex: "#6f716e"
   image: "/assets/images/vehicle-photos/leapmotor-b10-driving.webp"
+  review_video:
+    youtube_id: "ukReiNdmvzA"
+    label: "Review in Nepal"
+    creator: "ACE Shrestha"
   gallery:
     - angle: "Front three-quarter view on the road"
       image: "/assets/images/vehicle-photos/leapmotor-b10-driving.webp"
@@ -1743,6 +1791,10 @@
       Tailgate: "Power operated"
       Driver assistance: "Adaptive cruise control, lane centring and automatic emergency braking"
   image: "/assets/images/vehicle-photos/leapmotor-c10-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "-JvQjt7ytyg"
+    label: "In-depth review in Nepal"
+    creator: "CarHaru"
   gallery:
     - angle: "Front view"
       image: "/assets/images/vehicle-photos/leapmotor-c10-front-view.webp"
@@ -1780,6 +1832,10 @@
   brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/da0fc-tigao-ev-brochure_updated_2025.pdf"
   price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/tiago-ev"
   image: "/assets/images/vehicle-photos/tata-tiago-ev.webp"
+  review_video:
+    youtube_id: "bArkAf59u1c"
+    label: "Tata Tiago EV owner review"
+    creator: "TechPana"
   warranty: &tata_ev_warranty
     - "Vehicle: 3 years or 1,25,000 km, whichever comes first."
     - "Battery pack and motor: 8 years or 1,60,000 km, whichever comes first."
@@ -1877,6 +1933,10 @@
   brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/4d143-20261116_nexon-ev-spec-sheet-a4_compressed.pdf"
   price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/nexon-k3-ev"
   image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-listing.webp"
+  review_video:
+    youtube_id: "m7VgYjCRZdk"
+    label: "Owner review"
+    creator: "TechPana"
   warranty: *tata_ev_warranty
   specifications:
     Performance:
@@ -1989,6 +2049,10 @@
   brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/56442-20250218_curvv_web-vertical-brochure_9-x-16_inch_revised_reduce-compressed.pdf"
   price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/curvv-ev"
   image: "/assets/images/vehicle-photos/tata-curvv-ev-listing.webp"
+  review_video:
+    youtube_id: "LVwlM2Zop38"
+    label: "Real-world range test in Nepal"
+    creator: "MeroMoto"
   warranty: *tata_ev_warranty
   specifications:
     Performance:
@@ -2146,6 +2210,10 @@
         Cabin and equipment: *nammi_box_cabin
         Nepal pricing: *nammi_box_pricing
   image: "/assets/images/vehicle-photos/dongfeng-nammi-box-listing.webp"
+  review_video:
+    youtube_id: "qOzk_ov1Cfo"
+    label: "Nammi 01 ownership review in Nepal"
+    creator: "CarHaru"
   studio_colours: true
   # Paint names are from the Dongfeng Nepal model page.
   colours:
@@ -2269,6 +2337,10 @@
           Roof: "Moonroof"
   image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-orange-exterior-at-sunset.webp"
   card_image_position: "12% 50%"
+  review_video:
+    youtube_id: "XPHv2cX54IQ"
+    label: "Nammi Vigo road test and review"
+    creator: "Casually Annoyed Driver"
   colours:
     - name: "Fuguang Orange"
       hex: "#e15931"
@@ -2412,6 +2484,10 @@
           Roof: "Powered panoramic sunroof with power sunshade"
           Tailgate: "Powered"
   image: "/assets/images/vehicle-photos/geely-ex5-gallery-front-three-quarter-studio-view.webp"
+  review_video:
+    youtube_id: "pv5osrf41YI"
+    label: "Range test and review"
+    creator: "Awashis Ojha"
   studio_colours: true
   # Paint names follow the Nepal brochure.
   colours:
@@ -2508,6 +2584,10 @@
     Nepal variant:
       Source note: "The November 2026 price list names the Executive Tech (AT). The brochure documents the 99 kW, 42 kWh powertrain and has a separate equipment matrix for Executive, Smart (O) and Premium +."
   image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-front-three-quarter-view-beside-a-modern-building.webp"
+  review_video:
+    youtube_id: "maZ9w-gRVB8"
+    label: "Owner review"
+    creator: "TechPana"
   # Paint names are from the Nepal brochure.
   colours:
     - name: "Ocean Blue"
@@ -2600,6 +2680,10 @@
       specifications: *hyundai_kona_electric_specs
   image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-front-three-quarter-view-on-the-coast.webp"
   card_image_position: "62% 50%"
+  review_video:
+    youtube_id: "dje3-1nWBaM"
+    label: "Kona Electric review in Nepal"
+    creator: "Electric Drives Nepal"
   studio_colours: true
   # The gallery uses Hyundai UK press photos.
   colours:
@@ -2683,6 +2767,10 @@
       Smartphone integration: "Apple CarPlay and Android Auto"
       Lighting: "Pixel-design headlamps and tail lamps"
   image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-exterior-beside-a-brick-building.webp"
+  review_video:
+    youtube_id: "ER2gGbp-FBg"
+    label: "Owner review"
+    creator: "TechPana"
   # Paint names are from the Nepal brochure.
   colours:
     - name: "Gravity Gold Matte"
@@ -2788,6 +2876,10 @@
       Headlights: "LED with follow-me-home function"
   image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-front-three-quarter-view-on-a-city-street.webp"
   card_image_position: "65% 50%"
+  review_video:
+    youtube_id: "YBUB7LqjK9I"
+    label: "Kaiyi e-Qute 02 first impressions"
+    creator: "TechPana"
   # Paint names are from the GO Automobiles brochure.
   colours:
     - name: "Blue"
@@ -2870,6 +2962,10 @@
       Access: "Concealed electric door handles, keyless entry and push-button start"
   image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-five-door-hatchback-beside-a-charging-station.webp"
   card_image_position: "43% 50%"
+  review_video:
+    youtube_id: "2fib6NIw_V0"
+    label: "Kaiyi e-Qute 04 range test and review"
+    creator: "Awashis Ojha"
   colours:
     - name: "Pink"
       hex: "#e5c0b8"
@@ -2993,6 +3089,10 @@
           Rear seats: "60:40 split folding"
           Roof: "Panoramic moonroof"
   image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-front-three-quarter-view-in-motion.webp"
+  review_video:
+    youtube_id: "3Xt2Dm-HsIw"
+    label: "Full review and driving impressions in Nepal"
+    creator: "MeroMoto"
   studio_colours: true
   colours:
     - name: "Glacier White"
@@ -3142,6 +3242,10 @@
           Front seats: "Ventilated seats with a six-way powered driver’s seat"
           Tailgate: "Powered with gesture control"
   image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-tango-red-side-profile-outdoors.webp"
+  review_video:
+    youtube_id: "9GnhSwC6FCM"
+    label: "Owner review"
+    creator: "TechPana"
   # Paint names come from Agni Mahindra’s Nepal materials.
   colours:
     - name: "Tango Red"
@@ -3292,6 +3396,10 @@
           Ambient lighting: "Integrated into the cabin and Infinity Roof"
           Tailgate: "Powered with gesture control"
   image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-desert-myst-exterior-driving-on-a-road.webp"
+  review_video:
+    youtube_id: "6YG8LcPSqsA"
+    label: "Nepali-language review"
+    creator: "TechPana"
   # Paint names come from Agni Mahindra’s Nepal materials.
   colours:
     - name: "Desert Myst"
@@ -3398,6 +3506,10 @@
     Nepal price listing:
       Source note: "Agni’s model page and brochure call the configuration EL Pro. Its price list labels the NPR 52,50,000 entry EL (O) 5STR."
   image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-white-exterior-at-rest.webp"
+  review_video:
+    youtube_id: "xjfxQaPf-Rk"
+    label: "Owner review with Upendra Man Singh"
+    creator: "TechPana"
   # Paint names follow the brochure.
   colours:
     - name: "Arctic Blue"
@@ -3547,6 +3659,10 @@
     - name: "Dark Grey"
       hex: "#5b6265"
   image: "/assets/images/vehicle-photos/mg-mgs5-ev-listing-blue-front-three-quarter.webp"
+  review_video:
+    youtube_id: "Yg6t7WFptlU"
+    label: "Owner review"
+    creator: "TechPana"
   gallery:
     - angle: "Rear light bar"
       image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-rear-light-bar.webp"
@@ -3615,6 +3731,10 @@
     - name: "Arctic White"
       hex: "#e6e6e3"
   image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "zSd4HD8thN0"
+    label: "Road test in Upper Mustang"
+    creator: "Dhiren Man Shrestha"
   gallery:
     - angle: "Front three-quarter view"
       image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-front-three-quarter-view.webp"
@@ -3717,6 +3837,10 @@
     - name: "Canyon Grey"
       hex: "#64666c"
   image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-rear-three-quarter-view.webp"
+  review_video:
+    youtube_id: "fH4LTzwfV2s"
+    label: "Australian road test and review"
+    creator: "CarsGuide"
   studio_colours: true
   gallery:
     - angle: "Off-road view"
@@ -3793,6 +3917,10 @@
     - name: "Athena White"
       hex: "#e6e5df"
   image: "/assets/images/vehicle-photos/mg-im6-gallery-overhead-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "frjgATFHif4"
+    label: "Review in Nepal"
+    creator: "Lokesh Oli"
   gallery:
     - angle: "Overhead front three-quarter view"
       image: "/assets/images/vehicle-photos/mg-im6-gallery-overhead-front-three-quarter-view.webp"
@@ -3875,6 +4003,10 @@
       hex: "#282a29"
   image: "/assets/images/vehicle-photos/mg-comet-ev-gallery-front-three-quarter-view-while-charging.webp"
   card_image_position: "100% 50%"
+  review_video:
+    youtube_id: "KE3LsI-ZEqo"
+    label: "MG Comet EV review in Nepal"
+    creator: "Lokesh Oli"
   gallery:
     - angle: "Front three-quarter view outdoors"
       image: "/assets/images/vehicle-photos/mg-comet-ev-outdoor-front-three-quarter.webp"
@@ -3981,6 +4113,10 @@
     - name: "Aurora Silver"
       hex: "#a4adb6"
   image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-driving-at-sunset.webp"
+  review_video:
+    youtube_id: "JXhqMbxhoFg"
+    label: "Full review in Nepal"
+    creator: "Dhiren Man Shrestha"
   gallery:
     - angle: "Driving at sunset"
       image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-driving-at-sunset.webp"
@@ -4047,6 +4183,10 @@
     - name: "Pearl White"
       hex: "#eae9e3"
   image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-front-three-quarter-view-while-charging.webp"
+  review_video:
+    youtube_id: "0d8qsPMYPmw"
+    label: "Nepal test drive and review"
+    creator: "MeroAuto"
   gallery:
     - angle: "Front three-quarter view while charging"
       image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-front-three-quarter-view-while-charging.webp"
@@ -4171,6 +4311,10 @@
     - name: "Jade Green"
       hex: "#a1b790"
   image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-side-profile-outdoors.webp"
+  review_video:
+    youtube_id: "nKXNdlyKPj4"
+    label: "Kathmandu to Dolakha road test"
+    creator: "CarHaru"
   gallery:
     - angle: "Front three-quarter driving view"
       image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-front-three-quarter-driving-view.webp"
@@ -4314,6 +4458,10 @@
     - name: "Moyu Black"
       hex: "#252525"
   image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-front-three-quarter-view.webp"
+  review_video:
+    youtube_id: "ZGxqsagcx_8"
+    label: "Owner review"
+    creator: "TechPana"
   gallery:
     - angle: "Driving on a mountain road"
       image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-driving-on-a-mountain-road.webp"
