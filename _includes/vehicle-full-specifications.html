@@ -25,7 +25,7 @@
     <div class="detail-spec-group">
       <h3>{{ group[0] | escape }}</h3>
       {% assign dimensions = group[1]['Length × width × height'] %}
-      {% if dimensions %}
+      {% if dimensions and include.omit_diagram != true %}
         {% include vehicle-dimension-comparison.html car=include.car dimensions=dimensions %}
       {% endif %}
       <dl>

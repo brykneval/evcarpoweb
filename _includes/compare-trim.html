@@ -1,0 +1,31 @@
+{% capture trim_key %}{% include compare-trim-key.html car=include.car trim=include.trim %}{% endcapture %}
+{% assign trim = include.trim %}
+{% assign charging = trim.specifications['Battery and charging'] %}
+{% assign clearance = trim.ground_clearance_mm %}
+{% assign published_wltp = trim.specifications.Performance['WLTP range'] %}
+{% capture wltp %}{% include vehicle-wltp-km.html trim=trim %}{% endcapture %}
+<template data-compare-trim="{{ trim_key | escape }}" data-compare-model="{{ include.car.name | escape }}" data-compare-spec="{{ trim.spec | escape }}" data-compare-name="{{ include.car.name | escape }} {{ trim.spec | escape }}">
+  <img src="{{ include.car.image | relative_url }}" alt="" width="96" height="72" decoding="async">
+  <a href="{{ include.url | relative_url }}">{{ include.car.name | escape }} <span>{{ trim.spec | escape }}</span></a>
+  <div data-spec="Price">{% include vehicle-price-display.html vehicle=trim %}</div>
+  <div data-spec="Published range">
+    {%- if published_wltp and trim.range_cycle != 'WLTP' -%}
+      {{ published_wltp | escape }} (WLTP){% if trim.range_km %} · {% endif %}
+    {%- endif -%}
+    {%- if trim.range_km -%}
+      {% include vehicle-range.html trim=trim %}
+      {%- if wltp != '' and trim.range_cycle != 'WLTP' and published_wltp == nil %} · {{ wltp }} km (estimated WLTP){% endif -%}
+    {%- endif -%}
+  </div>
+  <div data-spec="Battery">{% if trim.battery_kwh %}{{ trim.battery_kwh }} kWh{% endif %}</div>
+  <div data-spec="Ground clearance">{% if clearance %}{{ clearance }} mm{% if trim.ground_clearance_basis %} ({{ trim.ground_clearance_basis | escape }}){% endif %}{% endif %}</div>
+  <div data-spec="Drive type">{{ trim.drive_type | escape }}</div>
+  <div data-spec="Seats">{{ trim.seats }}</div>
+  <div data-spec="AC charging">{{ charging['AC charging'] | default: charging['AC charging time'] | escape }}</div>
+  <div data-spec="DC charging">{{ charging['DC charging'] | default: charging['DC charging time'] | escape }}</div>
+  <div data-spec="DC connector">{{ charging['DC charging connector'] | default: charging['DC charging port'] | escape }}</div>
+  <div data-spec="Warranty">{{ trim.warranty | default: include.car.warranty | join: ' · ' | escape }}</div>
+  <template data-full-specifications>
+    {% include vehicle-full-specifications.html trim=include.trim index=0 source=include.car.source body_type=include.car.body_type car=include.car omit_diagram=true %}
+  </template>
+</template>
