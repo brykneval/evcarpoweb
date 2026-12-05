@@ -1,0 +1,7 @@
+{%- if include.trim.range_km -%}
+  {%- case include.trim.range_cycle -%}
+    {%- when 'WLTP' -%}{{- include.trim.range_km -}}
+    {%- when 'NEDC' -%}{{- include.trim.range_km | times: 0.85 | round -}}
+    {%- when 'CLTC' -%}{{- include.trim.range_km | times: 0.87 | round -}}
+  {%- endcase -%}
+{%- endif -%}

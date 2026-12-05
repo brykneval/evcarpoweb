@@ -1,0 +1,16 @@
+{%- assign priced = '' | split: ',' -%}
+{%- assign unpriced = '' | split: ',' -%}
+{%- for vehicle in include.vehicles -%}
+  {%- if vehicle.price and vehicle.price > 0 -%}
+    {%- assign priced = priced | push: vehicle -%}
+  {%- else -%}
+    {%- assign unpriced = unpriced | push: vehicle -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign prices = priced | sort: 'price' | map: 'price' | uniq -%}
+{%- assign price_order = '' | split: ',' -%}
+{%- for price in prices -%}
+  {%- assign group = priced | where: 'price', price -%}
+  {%- assign price_order = price_order | concat: group -%}
+{%- endfor -%}
+{%- assign price_order = price_order | concat: unpriced -%}

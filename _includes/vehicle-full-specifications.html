@@ -1,0 +1,42 @@
+{% assign trim = include.trim %}
+{% assign source = trim.source | default: include.source %}
+<div data-variant-index="{{ include.index }}"{% if include.index != 0 %} hidden{% endif %}>
+  <div class="detail-spec-groups">
+    <div class="detail-spec-group">
+      <h3>Overview</h3>
+      <dl>
+        <div><dt>Variant</dt><dd>{{ trim.spec | escape }}</dd></div>
+        <div><dt>Body type</dt><dd>{{ include.body_type | escape }}</dd></div>
+        <div><dt>Drive type</dt><dd>{{ trim.drive_type | default: 'Not specified' | escape }}</dd></div>
+        <div><dt>Range</dt><dd>{% include vehicle-range.html trim=trim %}</dd></div>
+        <div>
+          <dt>Battery capacity</dt>
+          <dd>{% if trim.battery_kwh %}{{ trim.battery_kwh }} kWh{% if trim.battery_basis %} ({{ trim.battery_basis | escape }}){% endif %}{% else %}Not specified{% endif %}</dd>
+        </div>
+        <div>
+          <dt>Ground clearance</dt>
+          <dd>{% if trim.ground_clearance_mm %}{{ trim.ground_clearance_mm }} mm{% if trim.ground_clearance_basis %} ({{ trim.ground_clearance_basis | escape }}){% endif %}{% else %}Not specified{% endif %}</dd>
+        </div>
+        <div><dt>Seats</dt><dd>{{ trim.seats | default: 'Not specified' }}</dd></div>
+        <div><dt>Airbags</dt><dd>{{ trim.airbags | default: 'Not specified' }}</dd></div>
+      </dl>
+    </div>
+    {% for group in trim.specifications %}
+    <div class="detail-spec-group">
+      <h3>{{ group[0] | escape }}</h3>
+      {% assign dimensions = group[1]['Length × width × height'] %}
+      {% if dimensions %}
+        {% include vehicle-dimension-comparison.html car=include.car dimensions=dimensions %}
+      {% endif %}
+      <dl>
+        {% for row in group[1] %}
+        <div><dt>{{ row[0] | escape }}</dt><dd>{{ row[1] | escape }}</dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+    {% endfor %}
+  </div>
+  {% if source %}
+  <p class="detail-spec-source"><a href="{{ source | escape }}">Manufacturer specifications</a></p>
+  {% endif %}
+</div>

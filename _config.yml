@@ -1,0 +1,18 @@
+title: evcarpo
+description: >-
+  Explore electric cars in Nepal. Discover models and trims, learn about their range and features, and compare prices from local distributors.
+baseurl: ""
+url: "https://evcarpo.com"
+lang: en-NP
+
+plugins:
+  - jekyll-seo-tag
+
+whitelist:
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

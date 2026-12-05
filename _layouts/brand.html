@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign brand_vehicles = site.data.vehicles | where: 'brand', page.vehicle_brand %}
+{% include stable-price-order.html vehicles=brand_vehicles %}
+
+<main class="main-content main-content--single">
+  <header class="listing-toolbar">
+    <div>
+      <h1 id="main-content" class="listing-heading" tabindex="-1">{{ page.title | escape }}</h1>
+      <p class="listing-count">{{ brand_vehicles.size }} {% if brand_vehicles.size == 1 %}vehicle{% else %}vehicles{% endif %}</p>
+    </div>
+  </header>
+
+  <ul class="vehicle-grid">
+    {% for car in price_order %}
+      {% include vehicle-card.html priority=forloop.first %}
+    {% endfor %}
+  </ul>
+</main>

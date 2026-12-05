@@ -1,0 +1,35 @@
+---
+layout: default
+title: Explore electric cars in Nepal
+description: Explore electric cars in Nepal by budget, range, and features. Discover models and trims and see prices from local distributors.
+---
+
+<main id="main-content" class="home-page" tabindex="-1">
+  <section class="home-hero">
+    <div class="home-hero-inner">
+      <h1 class="home-title">Explore electric cars in Nepal</h1>
+      <p class="home-subtitle">
+        Discover models, see how far they can go, and compare prices from local distributors.
+      </p>
+
+      {% include vehicle-search.html class="home-search" %}
+    </div>
+  </section>
+
+  <nav class="home-browse" aria-label="Browse electric cars">
+    <ul role="list">
+      <li><a href="{{ '/cars/' | relative_url }}?max_price=3000000"><span><small>Price Below</small><strong>30 lakh</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?max_price=4000000"><span><small>Price Below</small><strong>40 lakh</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?max_price=5000000"><span><small>Price Below</small><strong>50 lakh</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?min_price=3000000&amp;max_price=4000000"><span><small>Price Between</small><strong>30–40 lakh</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?min_price=4000000&amp;max_price=5000000"><span><small>Price Between</small><strong>40–50 lakh</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?drive_type=RWD"><span><small>Rear-wheel drive</small><strong>RWD</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?min_range=301"><span><small>Range Above</small><strong>300 km</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?min_range=401"><span><small>Range Above</small><strong>400 km</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?min_torque=151"><span><small>Torque Above</small><strong>150 Nm</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?min_torque=251"><span><small>Torque Above</small><strong>250 Nm</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?min_clearance=166"><span><small>Ground Clearance Above</small><strong>165 mm</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/cars/' | relative_url }}?min_clearance=176"><span><small>Ground Clearance Above</small><strong>175 mm</strong></span><span class="home-browse-arrow" aria-hidden="true">→</span></a></li>
+    </ul>
+  </nav>
+</main>

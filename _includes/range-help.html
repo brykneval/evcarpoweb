@@ -1,0 +1,22 @@
+{% if include.filter %}{% assign range_help_title = 'Range filter notes' %}{% else %}{% assign range_help_title = 'WLTP range notes' %}{% endif %}
+<span class="range-help">
+  <button type="button" popovertarget="{{ include.id }}" aria-label="{{ range_help_title }}">?</button>
+  <span id="{{ include.id }}" popover class="range-help-note" role="dialog" aria-labelledby="{{ include.id }}-title">
+    <strong id="{{ include.id }}-title">{{ range_help_title }}</strong>
+    <span>Uses published WLTP or estimates from NEDC × 0.85 or CLTC × 0.87, rounded to the nearest km.</span>
+    {% if include.filter %}
+      <span>For other test cycles or range sources, the filter uses the listed figure. Check the range label on each vehicle when comparing results.</span>
+    {% else %}
+    {% case include.cycle %}
+      {% when 'NEDC' %}
+        <span>This variant’s published NEDC range is {{ include.km }} km.</span>
+      {% when 'CLTC' %}
+        <span>This variant’s published CLTC range is {{ include.km }} km.</span>
+      {% when 'WLTP' %}
+        <span>This variant uses its published WLTP range.</span>
+      {% when 'WLTP urban' %}
+        <span>This variant’s brochure lists {{ include.km }} km on the WLTP urban cycle.</span>
+    {% endcase %}
+    {% endif %}
+  </span>
+</span>

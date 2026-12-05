@@ -1,0 +1,132 @@
+---
+layout: default
+---
+
+{% assign car = site.data.vehicles | where: 'id', page.vehicle_id | first %}
+{% assign brand_page = site.pages | where: 'vehicle_brand', car.brand | first %}
+{% assign video = car.review_video %}
+{% assign first_photo = car.gallery | first %}
+{% assign first_photo_url = first_photo.image | default: car.image | relative_url %}
+{% assign first_photo_label = first_photo.angle | default: 'Vehicle photo' %}
+<main id="main-content" class="main-content vehicle-detail" tabindex="-1">
+  <nav class="detail-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/cars/' | relative_url }}">Cars</a>
+    {% if brand_page %}
+    <span aria-hidden="true">/</span>
+    <a href="{{ brand_page.url | relative_url }}">{{ car.brand | escape }}</a>
+    {% endif %}
+  </nav>
+  <header class="listing-toolbar detail-header">
+    <h1 class="listing-heading">{{ car.name }}</h1>
+    <button type="button" class="detail-save" data-fav-id="{{ car.id }}" aria-pressed="false"
+      aria-label="Save {{ car.name | escape }} to favourites">
+      <svg aria-hidden="true" viewBox="0 0 20 20" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.75">
+        <path d="M10 17s-6.5-4.2-6.5-9A3.8 3.8 0 0 1 10 5.4 3.8 3.8 0 0 1 16.5 8c0 4.8-6.5 9-6.5 9Z" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </header>
+
+  <div class="detail-body">
+    <div class="detail-gallery">
+      <figure class="detail-media">
+        <img id="detail-gallery-image" src="{{ first_photo_url }}" alt="{{ car.name | escape }}{% if first_photo %}, {{ first_photo_label | downcase | escape }}{% endif %}" width="410" height="305" fetchpriority="high">
+        {% if video %}
+        <div id="detail-gallery-video" class="detail-gallery-video" hidden></div>
+        {% endif %}
+      </figure>
+      {% if car.gallery.size > 1 or video %}
+      <div class="detail-gallery-thumbnails" role="group" aria-label="Vehicle gallery">
+        <button type="button" class="detail-thumbnail" aria-label="{{ first_photo_label | escape }}" aria-pressed="true" data-gallery-photo
+          data-gallery-src="{{ first_photo_url }}" data-gallery-alt="{{ car.name | escape }}{% if first_photo %}, {{ first_photo_label | downcase | escape }}{% endif %}">
+          <img src="{{ first_photo_url }}" alt="" width="82" height="61">
+        </button>
+        {% for photo in car.gallery offset:1 %}
+        {% assign thumbnail_path = photo.image | replace_first: '/vehicle-photos/', '/vehicle-thumbnails/' %}
+        {% assign thumbnail_file = site.static_files | where: 'path', thumbnail_path | first %}
+        <button type="button" class="detail-thumbnail" aria-label="{{ photo.angle | escape }}" aria-pressed="false" data-gallery-photo
+          data-gallery-src="{{ photo.image | relative_url }}" data-gallery-alt="{{ car.name | escape }}, {{ photo.angle | downcase | escape }}">
+          <img src="{{ thumbnail_file.path | default: photo.image | relative_url }}" alt="" width="82" height="61" loading="lazy" decoding="async">
+        </button>
+        {% endfor %}
+        {% if video %}
+        <button type="button" class="detail-thumbnail detail-video-thumbnail" data-gallery-video="{{ video.youtube_id | escape }}"
+          aria-label="{{ video.label | escape }} by {{ video.creator | escape }} on YouTube"
+          aria-controls="detail-gallery-video" aria-pressed="false" hidden>
+          <img class="detail-youtube-logo" src="{{ '/assets/images/youtube-logo.svg' | relative_url }}"
+            alt="" width="90" height="20">
+        </button>
+        {% endif %}
+      </div>
+      {% endif %}
+      {% if video %}
+      <p id="detail-video-credit" class="detail-video-credit">
+        {{ video.label | escape }} by {{ video.creator | escape }} ·
+        <a href="https://www.youtube.com/watch?v={{ video.youtube_id | url_encode }}">Watch on YouTube</a>
+      </p>
+      {% endif %}
+    </div>
+
+    <div class="detail-overview">
+      <section class="detail-rate" aria-label="Variant and price">
+        <dl class="detail-variant" data-default-variant>
+          <dt class="visually-hidden">Variant</dt>
+          <dd>{{ car.spec }}</dd>
+        </dl>
+
+        {% if car.variants.size > 0 %}
+        <fieldset class="detail-variant-options" data-variant-options hidden>
+          <legend class="visually-hidden">Variant</legend>
+          <div class="detail-variant-choices">
+            <input class="visually-hidden" type="radio" name="vehicle-variant" id="vehicle-variant-0" value="0" checked>
+            <label for="vehicle-variant-0">{{ car.spec }}</label>
+            {% for variant in car.variants %}
+            <input class="visually-hidden" type="radio" name="vehicle-variant" id="vehicle-variant-{{ forloop.index }}" value="{{ forloop.index }}">
+            <label for="vehicle-variant-{{ forloop.index }}">{{ variant.spec }}</label>
+            {% endfor %}
+          </div>
+        </fieldset>
+        {% endif %}
+
+        <div aria-live="polite" aria-atomic="true">
+          <div class="detail-price" data-variant-index="0">{% include vehicle-price-display.html vehicle=car %}</div>
+          {% for variant in car.variants %}
+          <div class="detail-price" data-variant-index="{{ forloop.index }}" hidden>{% include vehicle-price.html amount=variant.price %}</div>
+          {% endfor %}
+        </div>
+        {% if car.brochure %}
+        <p class="detail-spec-source"><a href="{{ car.brochure | escape }}">Official Nepal brochure (PDF)</a></p>
+        {% endif %}
+      </section>
+
+      <section aria-labelledby="detail-spec-heading">
+        <h2 id="detail-spec-heading" class="visually-hidden">Key specs</h2>
+        {% include vehicle-variant-specs.html trim=car index=0 %}
+        {% for variant in car.variants %}
+          {% include vehicle-variant-specs.html trim=variant index=forloop.index warranty=car.warranty %}
+        {% endfor %}
+      </section>
+
+      {% if car.colours.size > 0 %}
+      <section class="detail-colours" aria-labelledby="detail-colours-heading">
+        <h2 id="detail-colours-heading">Available colours</h2>
+        <ul class="detail-colour-list">
+          {% for colour in car.colours %}
+          <li class="detail-colour"{% if colour.variant_indices %} data-colour-variants="{{ colour.variant_indices | join: ' ' }}"{% unless colour.variant_indices contains 0 %} hidden{% endunless %}{% endif %}>
+            <span class="detail-colour-swatch" aria-hidden="true" style="--swatch: {{ colour.hex | escape }}"></span>
+            <span>{{ colour.name | escape }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    </div>
+  </div>
+
+  <section class="detail-specifications" aria-labelledby="full-specifications-heading">
+    <h2 id="full-specifications-heading">Full specifications</h2>
+    {% include vehicle-full-specifications.html trim=car index=0 source=car.source body_type=car.body_type car=car %}
+    {% for variant in car.variants %}
+      {% include vehicle-full-specifications.html trim=variant index=forloop.index source=car.source body_type=car.body_type car=car %}
+    {% endfor %}
+  </section>
+</main>

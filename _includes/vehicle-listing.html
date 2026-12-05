@@ -1,0 +1,41 @@
+{% include stable-price-order.html vehicles=site.data.vehicles %}
+{% assign catalogue_vehicles = price_order %}
+<div class="listing-workspace is-filters-collapsed" id="listing-workspace">
+  {% include filter-panel.html %}
+
+  <main class="main-content">
+    <div class="listing-toolbar">
+      <div>
+        <h1 id="main-content" class="listing-heading" tabindex="-1">Electric cars in Nepal</h1>
+        <p class="listing-count" role="status"><span id="vehicle-count">{{ site.data.vehicles.size }}</span> <span id="vehicle-count-label">vehicles</span></p>
+      </div>
+      <div class="toolbar-right">
+        <button type="button" id="toggle-filters-btn" class="filter-toggle-btn" aria-expanded="false" aria-controls="filter-panel">
+          <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M2 5h5m4 0h7M2 10h9m4 0h3M2 15h3m4 0h9" stroke-linecap="round"/>
+            <circle cx="9" cy="5" r="2"/><circle cx="13" cy="10" r="2"/><circle cx="7" cy="15" r="2"/>
+          </svg>
+          All filters <span id="active-filter-count" class="active-filter-count" hidden></span>
+        </button>
+        <details id="listing-sort" class="listing-sort">
+          <summary><span class="sort-label">Sort by</span> <span id="sort-current">Price: Low to high</span></summary>
+          <div class="sort-options" role="group" aria-label="Sort order">
+            <button type="button" data-sort="price-asc" aria-pressed="true">Price: Low to high</button>
+            <button type="button" data-sort="price-desc" aria-pressed="false">Price: High to low</button>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <ul id="vehicle-grid" class="vehicle-grid">
+      {% for car in catalogue_vehicles %}
+        {% include vehicle-card.html filters=true priority=forloop.first %}
+      {% endfor %}
+    </ul>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p class="empty-title">No vehicles match your filters</p>
+      <button type="button" id="empty-reset-btn" class="btn-primary">Reset filters</button>
+    </div>
+  </main>
+</div>

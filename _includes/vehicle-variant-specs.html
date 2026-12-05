@@ -1,0 +1,42 @@
+{% assign trim = include.trim %}
+{% assign warranty = trim.warranty | default: include.warranty %}
+{% capture wltp_km %}{% include vehicle-wltp-km.html trim=trim %}{% endcapture %}
+<div data-variant-index="{{ include.index }}"{% if include.index != 0 %} hidden{% endif %}>
+  <dl class="detail-stats">
+    <div>
+      <dt>
+        WLTP range{% if wltp_km != '' and trim.range_cycle != 'WLTP' %} (estimated){% endif %}
+        {% assign range_note_id = 'variant-wltp-note-' | append: include.index %}
+        {% include range-help.html id=range_note_id cycle=trim.range_cycle km=trim.range_km %}
+      </dt>
+      <dd>
+        {% if wltp_km == '' %}Unavailable{% else %}{{ wltp_km }} km{% endif %}
+      </dd>
+      {% if trim.range_cycle != 'WLTP' %}
+        <dt>Original range</dt>
+        <dd>{% include vehicle-range.html trim=trim %}</dd>
+      {% endif %}
+    </div>
+    <div>
+      <dt>Battery capacity</dt>
+      <dd>{% if trim.battery_kwh %}{{ trim.battery_kwh }} kWh{% if trim.battery_basis %} ({{ trim.battery_basis }}){% endif %}{% else %}Not specified{% endif %}</dd>
+    </div>
+    <div><dt>Drive type</dt><dd>{{ trim.drive_type | default: 'Not specified' }}</dd></div>
+    <div>
+      <dt>Ground clearance</dt>
+      <dd>{% if trim.ground_clearance_mm %}{{ trim.ground_clearance_mm }} mm{% if trim.ground_clearance_basis %} ({{ trim.ground_clearance_basis }}){% endif %}{% else %}Not specified{% endif %}</dd>
+    </div>
+    <div><dt>Number of airbags</dt><dd>{{ trim.airbags | default: 'Not specified' }}</dd></div>
+    <div><dt>Torque</dt><dd>{{ trim.specifications.Performance.Torque | default: 'Not specified' | escape }}</dd></div>
+    <div class="detail-warranty">
+      <dt>Warranty</dt>
+      <dd>
+        {% for term in warranty %}
+          <p>{{ term | escape }}</p>
+        {% else %}
+          Not specified
+        {% endfor %}
+      </dd>
+    </div>
+  </dl>
+</div>

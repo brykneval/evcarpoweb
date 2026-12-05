@@ -1,0 +1,74 @@
+{% assign trims = site.data.vehicles %}
+{% for vehicle in site.data.vehicles %}
+  {% if vehicle.variants %}{% assign trims = trims | concat: vehicle.variants %}{% endif %}
+{% endfor %}
+{% assign max_clearance = trims | map: "ground_clearance_mm" | compact | sort | last | default: 0 %}
+{% assign max_range = 0 %}
+{% assign max_torque = 0 %}
+{% for trim in trims %}
+  {% capture range_km %}{% include vehicle-filter-range.html trim=trim %}{% endcapture %}
+  {% assign range_km = range_km | plus: 0 %}
+  {% if range_km > max_range %}{% assign max_range = range_km %}{% endif %}
+  {% assign torque = trim.specifications.Performance.Torque | split: ' ' | first | plus: 0 %}
+  {% if torque > max_torque %}{% assign max_torque = torque %}{% endif %}
+{% endfor %}
+{% assign max_price = trims | map: "price" | compact | sort | last | default: 0 | divided_by: 1000.0 | ceil | times: 1000 %}
+{% assign drive_types = trims | map: "drive_type" | compact | uniq | sort %}
+{% assign brands = site.data.vehicles | map: "brand" | uniq | sort %}
+
+<aside id="filter-panel" class="filter-panel" aria-label="Vehicle filters">
+  <div class="filter-panel-inner">
+    <div class="filter-header">
+      <h2 class="filter-heading">Filters</h2>
+      <div class="filter-actions">
+        <button type="button" id="reset-filters-btn" class="reset-btn">Reset</button>
+        <button type="button" id="close-filters-btn" class="close-filters-btn" aria-label="Close filters">
+          <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="m5 5 10 10M15 5 5 15" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <form id="filter-form" class="filter-form" onsubmit="return false;">
+      <details class="filter-group" open>
+        <summary class="filter-group-summary">
+          <span class="filter-group-title">Drive type</span>
+        </summary>
+        <div class="filter-group-body">
+          <div class="checkbox-grid">
+            {% for drive in drive_types %}
+            <label class="checkbox-label">
+              <input type="checkbox" name="drive_type" value="{{ drive | escape }}" class="checkbox-custom">
+              <span>{{ drive }}</span>
+            </label>
+            {% endfor %}
+          </div>
+        </div>
+      </details>
+
+      {% include filter-slider.html label="Minimum price" key="min_price" unit="NPR" max=max_price step=1000 %}
+      {% include filter-slider.html label="Maximum price" input_label="Maximum price" key="price" unit="NPR" max=max_price value=max_price step=1000 %}
+      {% include filter-slider.html label="Ground clearance" input_label="Minimum ground clearance" key="clearance" unit="mm" max=max_clearance %}
+      {% include filter-slider.html label="Range" input_label="Minimum range" key="range" unit="km" max=max_range range_help=true %}
+      {% include filter-slider.html label="Torque" input_label="Minimum torque" key="torque" unit="Nm" max=max_torque %}
+
+      <details class="filter-group">
+        <summary class="filter-group-summary">
+          <span class="filter-group-title">Brand</span>
+        </summary>
+        <div class="filter-group-body">
+          <div class="checkbox-grid">
+            {% for brand in brands %}
+            <label class="checkbox-label">
+              <input type="checkbox" name="brand" value="{{ brand }}" class="checkbox-custom">
+              <span>{{ brand }}</span>
+            </label>
+            {% endfor %}
+          </div>
+        </div>
+      </details>
+
+    </form>
+  </div>
+</aside>

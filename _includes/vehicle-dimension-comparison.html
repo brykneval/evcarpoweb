@@ -1,0 +1,45 @@
+{% assign measurements = include.dimensions | remove: ',' | remove: ' mm' | split: ' × ' %}
+{% assign length = measurements[0] | plus: 0 %}
+{% assign width = measurements[1] | plus: 0 %}
+{% assign height = measurements[2] | plus: 0 %}
+{% if length > 0 and width > 0 and height > 0 %}
+  {% assign alto_length = 3530 %}
+  {% assign alto_width = 1490 %}
+  {% assign alto_height = 1520 %}
+  {% assign length_difference = length | minus: alto_length %}
+  {% assign width_difference = width | minus: alto_width %}
+  {% assign height_difference = height | minus: alto_height %}
+  {% assign drawing_width = length | at_least: alto_length | plus: 160 %}
+  {% assign ground = height | at_least: alto_height | plus: 80 %}
+  {% assign side_height = ground | plus: 80 %}
+  {% assign top_height = width | at_least: alto_width | plus: 160 %}
+  <figure class="dimension-comparison">
+    <div class="dimension-comparison-grid">
+      <div class="dimension-comparison-heading">
+        <strong>{{ include.car.name | escape }}</strong>
+      </div>
+      <div class="dimension-comparison-heading">
+        <strong>Suzuki Alto K10</strong>
+      </div>
+      <h4>Side view</h4>
+      <svg viewBox="0 0 {{ drawing_width }} {{ side_height }}" aria-hidden="true">
+        <rect x="80" y="{{ ground | minus: height }}" width="{{ length }}" height="{{ height }}" rx="{{ height | divided_by: 2.0 }}" class="dimension-outline" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <svg viewBox="0 0 {{ drawing_width }} {{ side_height }}" aria-hidden="true">
+        <rect x="80" y="{{ ground | minus: alto_height }}" width="{{ alto_length }}" height="{{ alto_height }}" rx="{{ alto_height | divided_by: 2.0 }}" class="dimension-outline dimension-outline--alto" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <h4>Top view</h4>
+      <svg viewBox="0 0 {{ drawing_width }} {{ top_height }}" aria-hidden="true">
+        <rect x="80" y="{{ top_height | minus: width | divided_by: 2.0 }}" width="{{ length }}" height="{{ width }}" rx="{{ width | divided_by: 2.0 }}" class="dimension-outline" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <svg viewBox="0 0 {{ drawing_width }} {{ top_height }}" aria-hidden="true">
+        <rect x="80" y="{{ top_height | minus: alto_width | divided_by: 2.0 }}" width="{{ alto_length }}" height="{{ alto_width }}" rx="{{ alto_width | divided_by: 2.0 }}" class="dimension-outline dimension-outline--alto" vector-effect="non-scaling-stroke"/>
+      </svg>
+    </div>
+    <figcaption>
+      {% if length_difference > 0 %}+{% endif %}{{ length_difference }} x
+      {% if width_difference > 0 %}+{% endif %}{{ width_difference }} x
+      {% if height_difference > 0 %}+{% endif %}{{ height_difference }} mm
+    </figcaption>
+  </figure>
+{% endif %}

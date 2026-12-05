@@ -1,0 +1,27 @@
+---
+layout: null
+---
+# evcarpo
+
+> evcarpo helps people explore electric cars in Nepal. Discover models and trims, learn about their range and features, and compare local distributor prices in Nepalese rupees (NPR).
+
+Use the vehicle detail pages for trim-specific prices, battery capacity, and driving range. Range figures can vary by trim and test cycle. Check the listed range basis when comparing models. Where a page shows price on request, the catalogue has no published price for that trim.
+
+## Catalogue
+
+- [Explore electric cars in Nepal]({{ '/' | absolute_url }}): Discover models by budget, driving range, and features.
+- [All electric cars in Nepal]({{ '/cars/' | absolute_url }}): Compare models using the full catalogue and its filters.
+
+## Brands
+
+{% assign brands = site.pages | where_exp: 'entry', 'entry.vehicle_brand' | sort_natural: 'vehicle_brand' -%}
+{% for entry in brands -%}
+- [{{ entry.vehicle_brand }} electric cars]({{ entry.url | absolute_url }})
+{% endfor %}
+## Vehicle details
+
+{% assign models = site.pages | where_exp: 'entry', 'entry.vehicle_id' | sort_natural: 'title' -%}
+{% for entry in models -%}
+{% assign vehicle = site.data.vehicles | where: 'id', entry.vehicle_id | first -%}
+- [{{ vehicle.name }}]({{ entry.url | absolute_url }})
+{% endfor -%}

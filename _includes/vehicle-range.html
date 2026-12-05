@@ -1,0 +1,6 @@
+{%- if include.trim.range_km -%}
+  {{- include.trim.range_km -}}
+  {%- if include.trim.range_max_km -%}–{{ include.trim.range_max_km }}{%- endif %} km{% if include.trim.range_cycle and include.compact != true %} ({{ include.trim.range_cycle }}){% endif -%}
+{%- else -%}
+  Range unavailable
+{%- endif -%}

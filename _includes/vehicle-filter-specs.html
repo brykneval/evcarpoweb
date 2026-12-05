@@ -1,0 +1,3 @@
+{% assign torque = include.trim.specifications.Performance.Torque | split: ' ' | first | plus: 0 %}
+{% capture range_km %}{% include vehicle-filter-range.html trim=include.trim %}{% endcapture %}
+{"drive":{{ include.trim.drive_type | jsonify }},"clearance":{{ include.trim.ground_clearance_mm | jsonify }},"range":{% if range_km == '' %}null{% else %}{{ range_km | plus: 0 | jsonify }}{% endif %},"torque":{{ torque | jsonify }},"price":{{ include.trim.price | jsonify }}}

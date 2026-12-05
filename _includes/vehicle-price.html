@@ -1,0 +1,14 @@
+{%- if include.amount and include.amount > 0 -%}
+{%- assign digits = include.amount | append: '' | split: '' | reverse -%}
+{%- assign formatted = '' -%}
+{%- for digit in digits -%}
+  {%- assign formatted = formatted | prepend: digit -%}
+  {%- assign odd = forloop.index | modulo: 2 -%}
+  {%- if forloop.index >= 3 and odd == 1 and forloop.last == false -%}
+    {%- assign formatted = formatted | prepend: ',' -%}
+  {%- endif -%}
+{%- endfor -%}
+NPR {{ formatted -}}
+{%- else -%}
+Price on request
+{%- endif -%}

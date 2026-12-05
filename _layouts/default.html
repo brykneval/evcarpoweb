@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="64x64" href="{{ '/favicon.png' | relative_url }}">
+  {% seo %}
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+  {% if page.catalogue or page.layout == 'brand' %}
+    {% if page.catalogue %}
+      {% assign listed_vehicles = site.data.vehicles %}
+    {% else %}
+      {% assign listed_vehicles = site.data.vehicles | where: 'brand', page.vehicle_brand %}
+    {% endif %}
+    {% include stable-price-order.html vehicles=listed_vehicles %}
+    {% include vehicle-list-schema.html vehicles=price_order %}
+  {% elsif page.vehicle_id %}
+    {% assign detail_vehicle = site.data.vehicles | where: 'id', page.vehicle_id | first %}
+    {% if detail_vehicle %}
+      {% include vehicle-detail-schema.html vehicle=detail_vehicle %}
+    {% endif %}
+  {% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body{% if page.catalogue %} class="catalogue-page"{% elsif page.vehicle_gallery %} class="vehicle-gallery-page"{% endif %}>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <div class="app-shell">
+    {% include header.html %}
+
+    <div class="app-body">
+      {{ content }}
+    </div>
+  </div>
+
+  <script src="{{ '/assets/js/app.js' | relative_url }}" defer></script>
+</body>
+</html>

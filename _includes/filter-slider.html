@@ -1,0 +1,14 @@
+<details class="filter-group" open>
+  <summary class="filter-group-summary filter-slider-summary{% if include.key == 'price' %} filter-slider-summary--price{% endif %}">
+    <span class="filter-group-title">
+      {{ include.label }}
+      {% if include.range_help %}{% include range-help.html id="filter-range-note" filter=true %}{% endif %}
+    </span>
+    <output class="filter-readout" id="{{ include.key }}-readout" for="{{ include.key }}-slider">Any</output>
+  </summary>
+  <div class="filter-group-body">
+    <label for="{{ include.key }}-slider" class="visually-hidden">{{ include.input_label | default: include.label }}</label>
+    <input id="{{ include.key }}-slider" type="range" min="0" max="{{ include.max }}" value="{{ include.value | default: 0 }}" step="{{ include.step | default: 1 }}"
+      class="range-slider" data-slider-spec="{{ include.key }}" data-unit="{{ include.unit }}" aria-valuetext="Any">
+  </div>
+</details>

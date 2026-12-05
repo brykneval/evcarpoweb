@@ -1,0 +1,6 @@
+{%- capture wltp_km -%}{%- include vehicle-wltp-km.html trim=include.trim -%}{%- endcapture -%}
+{%- if wltp_km != '' -%}
+  {{- wltp_km -}}
+{%- else -%}
+  {{- include.trim.range_km -}}
+{%- endif -%}

@@ -1,0 +1,5 @@
+{%- if include.vehicle.price_label or include.vehicle.mrp -%}
+{{ include.vehicle.price_label | default: 'Launch offer' | escape }}: {% endif -%}
+{% include vehicle-price.html amount=include.vehicle.price %}
+{%- if include.vehicle.mrp %} · MRP: {% include vehicle-price.html amount=include.vehicle.mrp %}
+{%- endif -%}

@@ -1,0 +1,30 @@
+---
+layout: default
+title: Favourites
+description: Revisit the electric cars you saved while exploring models in Nepal on evcarpo.
+noindex: true
+permalink: /favourites/
+vehicle_gallery: true
+---
+
+<main class="main-content main-content--single" id="favourites-page">
+  <div class="listing-toolbar">
+    <div>
+      <h1 id="main-content" class="listing-heading" tabindex="-1">Favourites</h1>
+      <p class="listing-count" role="status">Saved vehicles (<span id="fav-page-count">0</span>)</p>
+    </div>
+    <a href="{{ '/cars/' | relative_url }}" class="btn-secondary" id="fav-browse-all" hidden>Browse all cars</a>
+  </div>
+
+  <ul id="vehicle-grid" class="vehicle-grid" data-favourites-only="true">
+    {% for car in site.data.vehicles %}
+      {% include vehicle-card.html hidden=true %}
+    {% endfor %}
+  </ul>
+
+  <div id="empty-state" class="empty-state">
+    <p class="empty-title">No favourites saved yet</p>
+    <p class="empty-subtitle">Save any vehicle to view it here.</p>
+    <a href="{{ '/cars/' | relative_url }}" class="btn-primary">Browse all cars</a>
+  </div>
+</main>

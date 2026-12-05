@@ -1,0 +1,31 @@
+{% capture listing_schema %}
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": {{ page.url | absolute_url | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "name": {% if page.catalogue %}"Electric cars in Nepal"{% else %}{{ page.title | jsonify }}{% endif %},
+  "description": {{ page.description | jsonify }},
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": {{ include.vehicles.size }},
+    "itemListElement": [
+      {% for vehicle in include.vehicles %}
+        {% assign vehicle_page = site.pages | where: 'vehicle_id', vehicle.id | first %}
+        {% assign vehicle_url = vehicle_page.url | absolute_url %}
+        {
+          "@type": "ListItem",
+          "position": {{ forloop.index }},
+          "item": {
+            "@type": "Car",
+            "@id": {{ vehicle_url | append: '#car' | jsonify }},
+            "url": {{ vehicle_url | jsonify }},
+            "name": {{ vehicle.name | jsonify }}
+          }
+        }{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ]
+  }
+}
+{% endcapture %}
+<script type="application/ld+json">{{ listing_schema | strip | replace: '<', '\u003c' }}</script>

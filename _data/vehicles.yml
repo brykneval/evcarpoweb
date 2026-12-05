@@ -1,0 +1,4353 @@
+- id: "tata-punch-ev"
+  name: "Tata Punch.ev"
+  brand: "Tata"
+  model: "Punch.ev"
+  spec: "Smart +32"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "65 kW"
+      Torque: "154 Nm"
+      Drive modes: "City and Sport"
+      0–100 km/h: "13.5 s"
+      Certified range: "365–375 km (MIDC Parts 1 and 2)"
+    Battery and charging:
+      Battery cooling: "Liquid cooled"
+      Included charger: "3.3 kW AC wall box"
+      AC charging time: "About 4.5 hr (10–100% at 7.2 kW)"
+      DC charging connector: "CCS2"
+      DC charging time: "About 30 min (10–80% on a 65 kW or faster charger)"
+    Dimensions and capacity: &punch_2026_dimensions
+      Length × width × height: "3,880 × 1,742 × 1,622 mm"
+      Wheelbase: "2,445 mm"
+      Boot capacity: "366 L"
+    Chassis:
+      Front suspension: "MacPherson strut with coil springs"
+      Rear suspension: "Twist beam with coil springs and dampers"
+      Brakes: "Front discs and rear drums"
+      Tyres: "185/70 R15"
+  body_type: "SUV"
+  price: 3399000
+  range_km: 240
+  range_max_km: 260
+  range_cycle: "Manufacturer real-world estimate"
+  battery_kwh: 32
+  drive_type: "FWD"
+  ground_clearance_mm: 195
+  ground_clearance_basis: "unladen"
+  airbags: 6
+  seats: 5
+  brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/4391a-08_11_punch-ev_2026_-brochure_a4_print.pdf"
+  price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/punch-ev"
+  warranty:
+    - "Vehicle: 3 years or 1,25,000 km, whichever comes first."
+    - "Battery pack and motor: 8 years or 1,60,000 km, whichever comes first."
+  variants:
+    - spec: "Empowered 40"
+      specifications: &punch_2026_40_specs
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "95 kW"
+          Torque: "154 Nm"
+          Drive modes: "Eco, City and Sport"
+          0–100 km/h: "9.0 s"
+          Certified range: "468 km (MIDC Parts 1 and 2)"
+        Battery and charging:
+          Battery cooling: "Liquid cooled"
+          Included charger: "3.3 kW AC wall box"
+          AC charging time: "About 5.3 hr (10–100% at 7.2 kW)"
+          DC charging connector: "CCS2"
+          DC charging time: "About 30 min (10–80% on a 65 kW or faster charger)"
+        Dimensions and capacity: *punch_2026_dimensions
+        Chassis:
+          Front suspension: "MacPherson strut with coil springs"
+          Rear suspension: "Twist beam with coil springs and dampers"
+          Brakes: "Front discs and rear drums"
+          Tyres: "195/60 R16"
+      price: 3799000
+      range_km: 300
+      range_max_km: 325
+      range_cycle: "Manufacturer real-world estimate"
+      battery_kwh: 40
+      drive_type: "FWD"
+      ground_clearance_mm: 195
+      ground_clearance_basis: "unladen"
+      airbags: 6
+      seats: 5
+    - spec: "Empowered +S 40"
+      specifications: *punch_2026_40_specs
+      price: 3899000
+      range_km: 300
+      range_max_km: 325
+      range_cycle: "Manufacturer real-world estimate"
+      battery_kwh: 40
+      drive_type: "FWD"
+      ground_clearance_mm: 195
+      ground_clearance_basis: "unladen"
+      airbags: 6
+      seats: 5
+  image: "/assets/images/vehicle-photos/tata-punch-ev-listing.webp"
+  card_image_position: "37% 50%"
+  review_video:
+    youtube_id: "8LwnxION_nE"
+    label: "2026 Nepal launch overview"
+    creator: "Autoncell"
+  colours:
+    - name: "Fearless Yellow"
+      hex: "#e4c927"
+    - name: "Empowered Oxide"
+      hex: "#bfc2b8"
+    - name: "Bengal Rouge"
+      hex: "#a51c30"
+    - name: "Pristine White"
+      hex: "#f5f5f5"
+    - name: "Pure Grey"
+      hex: "#969a9d"
+  gallery:
+    - angle: "Front three-quarter view in red"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-front-three-quarter-view-in-red.webp"
+    - angle: "Front charging port"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-front-charging-port.webp"
+    - angle: "Front alloy wheel"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-front-alloy-wheel.webp"
+    - angle: "Right-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-right-hand-drive-dashboard.webp"
+    - angle: "Steering wheel and instruments"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-steering-wheel-and-instruments.webp"
+    - angle: "Centre console and front seats"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-centre-console-and-front-seats.webp"
+    - angle: "Rear bench and armrest"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-rear-bench-and-armrest.webp"
+    - angle: "Side mirror and roof detail"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-side-mirror-and-roof-detail.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-side-profile.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-rear-three-quarter-view.webp"
+    - angle: "Straight rear view"
+      image: "/assets/images/vehicle-photos/tata-punch-ev-gallery-straight-rear-view.webp"
+
+- id: "byd-dolphin"
+  name: "BYD Dolphin"
+  brand: "BYD"
+  model: "Dolphin"
+  spec: "Dynamic Standard Range"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "70 kW"
+      Torque: "180 Nm"
+      0–100 km/h: "12.3 s"
+    Battery and charging:
+      Battery type: "BYD Blade Battery"
+      AC charging connector: "Type 2"
+      DC charging: "60 kW (CCS2)"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,290 × 1,770 × 1,570 mm"
+      Wheelbase: "2,700 mm"
+      Front / rear track: "1,530 / 1,530 mm"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Torsion beam"
+      Brakes: "Ventilated front discs, rear discs"
+      Tyres: "195/60 R16"
+    Safety and driver assistance:
+      Parking camera: "360° view"
+      Driver assistance: "Adaptive cruise control, automatic emergency braking, lane keeping and blind-spot detection"
+    Interior and equipment:
+      Infotainment: "12.8-inch rotating touchscreen"
+      Climate control: "Automatic climate control with heat pump"
+    Exterior:
+      Brochure colours: "Page 7 shows Ski White, Urban Grey and Atlantic Grey. Page 8 lists Sand White, Maldive Purple, Coral Pink and Urban Grey."
+  body_type: "Hatchback"
+  price: 4115000
+  range_km: 340
+  range_cycle: "WLTP"
+  battery_kwh: 44.9
+  drive_type: "FWD"
+  ground_clearance_mm: 175
+  airbags: 6
+  seats: 5
+  source: "https://cimex.com.np/uploads/gallery/1751355840988-445372910.pdf#page=8"
+  price_source: "https://www.cimex.com.np/byd-dolphin"
+  warranty:
+    - "Battery and vehicle: 8 years or 1,60,000 km, subject to Cimex warranty terms and exclusions."
+  review_video:
+    youtube_id: "d5qXkoO5-e0"
+    label: "Review video"
+    creator: "ArthaDabali"
+  image: "/assets/images/vehicle-photos/byd-dolphin-gallery-front-view-in-motion.webp"
+  colours:
+    - name: "Ski White"
+      hex: "#f5f5f5"
+    - name: "Urban Grey"
+      hex: "#777a7c"
+    - name: "Atlantic Grey"
+      hex: "#627b8f"
+    - name: "Sand White"
+      hex: "#e6dfcc"
+    - name: "Maldive Purple"
+      hex: "#8380aa"
+    - name: "Coral Pink"
+      hex: "#cda4a8"
+  gallery:
+    - angle: "Front view in motion"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-front-view-in-motion.webp"
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-front-three-quarter-view.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-rear-three-quarter-view.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-side-profile.webp"
+    - angle: "Left-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-left-hand-drive-dashboard.webp"
+    - angle: "Rear seats"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-rear-seats.webp"
+    - angle: "Cargo area with rear seats folded"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-cargo-area-with-rear-seats-folded.webp"
+    - angle: "Centre console controls"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-centre-console-controls.webp"
+    - angle: "Panoramic roof"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-panoramic-roof.webp"
+    - angle: "Front seats"
+      image: "/assets/images/vehicle-photos/byd-dolphin-gallery-front-seats.webp"
+
+- id: "mg-mg4-ev"
+  name: "MG4 EV"
+  brand: "MG"
+  model: "MG4 EV"
+  spec: "Comfort"
+  # Nepal automotive coverage reports this clearance: https://www.nepaldrives.com/detail/45171/mg4-ev-price-in-nepal
+  ground_clearance_mm: 165
+  specifications:
+    Performance:
+      Motor: "Synchronous"
+      Motor power: "99 kW"
+      Torque: "250 Nm"
+      Top speed: "160 km/h"
+    Battery and charging:
+      AC charging: "7 kW"
+      DC charging: "Over 85 kW"
+    Dimensions and capacity:
+      Length × width × height: "4,287 × 2,060 × 1,504 mm"
+      Wheelbase: "2,705 mm"
+      Front / rear track: "1,550 / 1,551 mm"
+      Kerb weight: "1,655 kg"
+      Gross vehicle weight: "2,103 kg"
+      Boot capacity: "363 L (seats up), 1,177 L (seats folded)"
+    Chassis:
+      Rear suspension: "Five-link independent"
+      Alloy wheels: '17"'
+  body_type: "Hatchback"
+  price: 4149000
+  range_km: 350
+  range_cycle: "WLTP"
+  battery_kwh: 51
+  drive_type: "RWD"
+  airbags: 6
+  seats: 5
+  brochure: "https://www.mgmotors.com.np/site/brochure-download/16"
+  price_source: "https://www.mgmotors.com.np/product/mg4-ev"
+  warranty:
+    - "Vehicle: 1 year."
+    - "High-voltage components: 3 years or 1,00,000 km, whichever comes first."
+    - "Drive motor: 5 years or 1,50,000 km, whichever comes first."
+    - "High-voltage battery: 8 years or 1,50,000 km, whichever comes first."
+  variants:
+    - spec: "Deluxe"
+      ground_clearance_mm: 165
+      specifications:
+        Performance:
+          Motor: "Synchronous"
+          Motor power: "99 kW"
+          Torque: "250 Nm"
+          Top speed: "160 km/h"
+          WLTP range by source: "440 km in the MG Nepal brochure, 435 km on the MG Nepal product page."
+        Battery and charging:
+          AC charging: "7 kW"
+          DC charging: "Over 100 kW"
+        Dimensions and capacity:
+          Length × width × height: "4,287 × 2,060 × 1,504 mm"
+          Wheelbase: "2,705 mm"
+          Front / rear track: "1,550 / 1,551 mm"
+          Kerb weight: "1,685 kg"
+          Gross vehicle weight: "2,133 kg"
+          Boot capacity: "363 L (seats up), 1,177 L (seats folded)"
+        Chassis:
+          Rear suspension: "Five-link independent"
+          Alloy wheels: '18"'
+      price: 4999000
+      range_km: 440
+      range_cycle: "WLTP"
+      battery_kwh: 64
+      drive_type: "RWD"
+      airbags: 6
+      seats: 5
+  review_video:
+    youtube_id: "9R9gcJmmhYM"
+    label: "Drive review"
+    creator: "CarHaru"
+  image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-front-three-quarter-view.webp"
+  # Paint names follow the brochure.
+  colours:
+    - name: "Diamond Red"
+      hex: "#a52225"
+    - name: "Dover White"
+      hex: "#edf0ef"
+    - name: "Camden Grey"
+      hex: "#666970"
+    - name: "Brixton Blue"
+      hex: "#176ba9"
+    - name: "Sterling Silver"
+      hex: "#bcbcb7"
+    - name: "Volcano Orange"
+      hex: "#e5812d"
+    - name: "Black Pearl"
+      hex: "#222222"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-front-three-quarter-view.webp"
+    - angle: "Straight front view"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-straight-front-view.webp"
+    - angle: "Overhead rear three-quarter view"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-overhead-rear-three-quarter-view.webp"
+    - angle: "Rear three-quarter view in motion"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-rear-three-quarter-view-in-motion.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-side-profile.webp"
+    - angle: "Headlight detail"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-headlight-detail.webp"
+    - angle: "Rear light detail"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-rear-light-detail.webp"
+    - angle: "Charging port"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-charging-port.webp"
+    - angle: "Central touchscreen"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-central-touchscreen.webp"
+    - angle: "Side profile outdoors"
+      image: "/assets/images/vehicle-photos/mg-mg4-ev-gallery-side-profile-outdoors.webp"
+
+- id: "byd-atto-3"
+  name: "BYD Atto 3"
+  brand: "BYD"
+  model: "Atto 3"
+  spec: "Advance (2026)"
+  specifications:
+    Performance: &atto_3_performance
+      Motor: "Permanent magnet synchronous"
+      Motor power: "100 kW"
+      Torque: "310 Nm"
+      Acceleration: "10.1 s (0–100 km/h)"
+    Battery and charging: &atto_3_charging
+      Battery type: "BYD Blade Battery"
+      AC charging port: "Type 2"
+      DC charging port: "CCS2"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,455 × 1,875 × 1,615 mm"
+      Wheelbase: "2,720 mm"
+      Front / rear track: "1,575 / 1,580 mm"
+      Boot capacity: "434–1,340 L"
+      Kerb weight: "1,680 kg"
+      Gross vehicle weight: "2,090 kg"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Multi-link"
+      Tyres: "215/60 R17"
+  body_type: "SUV"
+  price: 6290000
+  range_km: 345
+  range_cycle: "WLTP"
+  battery_kwh: 49.92
+  drive_type: "FWD"
+  ground_clearance_mm: 175
+  airbags: 6
+  seats: 5
+  source: "https://cimex.com.np/uploads/gallery/1786368863823-507721793.pdf#page=4"
+  price_source: "https://cimex.com.np/atto3"
+  warranty:
+    - "Battery and vehicle: 8 years or 1,60,000 km, subject to Cimex warranty terms and exclusions."
+  variants:
+    - spec: "Superior (2026)"
+      specifications:
+        Performance: *atto_3_performance
+        Battery and charging:
+          <<: *atto_3_charging
+          DC charging: "105 kW"
+        Dimensions and capacity:
+          Length × width × height: "4,455 × 1,875 × 1,615 mm"
+          Wheelbase: "2,720 mm"
+          Front / rear track: "1,575 / 1,580 mm"
+          Boot capacity: "434–1,340 L"
+          Kerb weight: "1,750 kg"
+          Gross vehicle weight: "2,160 kg"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Multi-link"
+          Tyres: "235/50 R18"
+      price: 7800000
+      range_km: 420
+      range_cycle: "WLTP"
+      battery_kwh: 60.48
+      drive_type: "FWD"
+      ground_clearance_mm: 175
+      airbags: 6
+      seats: 5
+  review_video:
+    youtube_id: "LUGsBtJVATM"
+    label: "Manufacturer preview"
+    creator: "BYD Nepal"
+  image: "/assets/images/vehicle-photos/byd-atto-3-studio.webp"
+  studio_colours: true
+  colours:
+    - name: "Ski White"
+      hex: "#f2f2ed"
+    - name: "Athene Blue"
+      hex: "#4a76d4"
+    - name: "Harbour Grey"
+      hex: "#7d7d7d"
+    - name: "Cosmos Black"
+      hex: "#1a1a1a"
+    - name: "Atlantis Grey"
+      hex: "#a9c0de"
+    - name: "Parkour Red"
+      hex: "#d32f2f"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/byd-atto-3-gallery-front-three-quarter-view.webp"
+    - angle: "Straight rear view"
+      image: "/assets/images/vehicle-photos/byd-atto-3-gallery-straight-rear-view.webp"
+    - angle: "Right-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/byd-atto-3-gallery-right-hand-drive-dashboard.webp"
+    - angle: "Centre console"
+      image: "/assets/images/vehicle-photos/byd-atto-3-gallery-centre-console.webp"
+    - angle: "Front seats"
+      image: "/assets/images/vehicle-photos/byd-atto-3-gallery-front-seats.webp"
+
+- id: "deepal-s05"
+  name: "Deepal S05"
+  brand: "Deepal"
+  model: "S05"
+  body_type: "SUV"
+  spec: "Plus"
+  # Nepal automotive coverage reports this clearance: https://www.nepaldrives.com/detail/46171
+  ground_clearance_mm: 175
+  price: 5799000
+  range_km: 470
+  range_cycle: "NEDC"
+  battery_kwh: 56.1
+  drive_type: "RWD"
+  seats: 5
+  airbags: 4
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "99 kW"
+      Torque: "320 Nm"
+    Battery and charging:
+      Battery chemistry: "Lithium iron phosphate (LFP)"
+      Maximum AC charging power: "7 kW"
+      Maximum DC charging power: "151.5 kW"
+      DC charging time: "15 min (30–80%)"
+      Vehicle-to-load: "6 kW"
+    Dimensions and capacity:
+      Length × width × height: "4,620 × 1,900 × 1,600 mm"
+      Wheelbase: "2,880 mm"
+      Front / rear track: "1,625 / 1,640 mm"
+      Minimum turning radius: "5.75 m"
+      Front trunk: "159 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Independent multi-link"
+      Brakes: "Ventilated front discs, rear discs"
+      Wheels: "18-inch alloys"
+      Tyres: "235/60 R18"
+    Cabin:
+      Interior colour: "Black"
+      Touchscreen: "15.4-inch display"
+      Audio: "8 speakers"
+    Safety:
+      Airbag coverage: "Front and front side"
+      Cameras: "360° view with transparent chassis"
+      Driver assistance: "Adaptive cruise control, lane keeping and automatic emergency braking"
+  source: "https://www.changannepal.com/storage/files/1/Brochure_S05%20%283%29.pdf#page=6"
+  brochure: "https://www.changannepal.com/storage/files/1/Brochure_S05%20%283%29.pdf"
+  price_source: "https://changannepal.com/price-list"
+  variants:
+    - spec: "Max"
+      ground_clearance_mm: 175
+      price: 6299000
+      range_km: 470
+      range_cycle: "NEDC"
+      battery_kwh: 56.1
+      drive_type: "RWD"
+      seats: 5
+      airbags: 6
+      specifications:
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "99 kW"
+          Torque: "320 Nm"
+        Battery and charging:
+          Battery chemistry: "Lithium iron phosphate (LFP)"
+          Maximum AC charging power: "7 kW"
+          Maximum DC charging power: "151.5 kW"
+          DC charging time: "15 min (30–80%)"
+          Vehicle-to-load: "6 kW"
+        Dimensions and capacity:
+          Length × width × height: "4,620 × 1,900 × 1,600 mm"
+          Wheelbase: "2,880 mm"
+          Front / rear track: "1,625 / 1,640 mm"
+          Minimum turning radius: "5.75 m"
+          Front trunk: "159 L"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Independent multi-link"
+          Brakes: "Ventilated front discs, rear discs"
+          Wheels: "18-inch alloys"
+          Tyres: "235/60 R18"
+        Exterior:
+          Roof: "Panoramic glass with electric sunshade"
+          Tailgate: "Powered with anti-pinch protection"
+          Door handles: "Electric flush handles"
+        Cabin:
+          Interior colours: "Orange or Black"
+          Touchscreen: "15.4-inch Sunflower display"
+          Audio: "14 speakers"
+          Front seats: "Heated and ventilated"
+          Front passenger seat: "Power leg rest"
+          Head-up display: "Augmented reality navigation"
+          Wireless charger: "50 W"
+        Safety:
+          Airbag coverage: "Front, front side and side curtain"
+          Cameras: "360° view with transparent chassis"
+          Driver assistance: "Adaptive cruise control, lane keeping, automatic emergency braking, blind-spot detection and rear cross-traffic braking"
+  image: "/assets/images/vehicle-photos/deepal-s05-gallery-front-three-quarter-view.webp"
+  colours:
+    - name: "Mercury Silver"
+      hex: "#b1afa0"
+    - name: "Ganymede Grey"
+      hex: "#66696a"
+    - name: "Moonlight White"
+      hex: "#f1f1ec"
+    - name: "Andromeda Blue"
+      hex: "#7799b7"
+      variant_indices: [1]
+    - name: "Deep Space Black"
+      hex: "#252629"
+      variant_indices: [1]
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-front-three-quarter-view.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-rear-three-quarter-view.webp"
+    - angle: "Elevated front three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-elevated-front-three-quarter-view.webp"
+    - angle: "Open tailgate"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-open-tailgate.webp"
+    - angle: "Orange rear seats"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-orange-rear-seats.webp"
+    - angle: "Front wheel and headlight"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-front-wheel-and-headlight.webp"
+    - angle: "Orange front seats"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-orange-front-seats.webp"
+    - angle: "Front door and ambient lighting"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-front-door-and-ambient-lighting.webp"
+    - angle: "Right-hand-drive dashboard and touchscreen"
+      image: "/assets/images/vehicle-photos/deepal-s05-gallery-right-hand-drive-dashboard-and-touchscreen.webp"
+
+- id: "deepal-l07"
+  name: "Deepal L07"
+  brand: "Deepal"
+  model: "L07"
+  body_type: "Sedan"
+  spec: "L07"
+  price: 6999999
+  range_km: 540
+  range_cycle: "NEDC"
+  battery_kwh: 66.8
+  drive_type: "RWD"
+  seats: 5
+  airbags: 6
+  ground_clearance_mm: 155
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "99 kW"
+      Torque: "320 Nm"
+    Battery and charging:
+      Battery chemistry: "Ternary lithium (NMC)"
+      DC charging time: "35 min (30–80%)"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,820 × 1,890 × 1,480 mm"
+      Wheelbase: "2,900 mm"
+      Front / rear track: "1,620 / 1,630 mm"
+      Minimum turning radius: "5.6 m"
+      Front trunk: "70 L"
+      Boot capacity: "473 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Independent H-arm multi-link"
+      Brakes: "Ventilated front discs, rear discs"
+      Wheels: "19-inch alloys"
+      Tyres: "245/45 R19"
+    Cabin:
+      Interior colours: "White or Black"
+      Touchscreen: "14.6-inch Sunflower display"
+      Instrument display: "10.2-inch LCD"
+      Audio: "14 speakers"
+      Wireless charger: "40 W"
+      Head-up display: "Augmented reality navigation"
+    Safety:
+      Airbag coverage: "Front, front side and side curtain"
+      Cameras: "360° view with transparent chassis"
+      Driver assistance: "Adaptive cruise control, lane keeping, automatic emergency braking and blind-spot detection"
+  source: "https://www.changannepal.com/storage/files/1/brochure/l07.pdf#page=1"
+  brochure: "https://www.changannepal.com/storage/files/1/brochure/l07.pdf"
+  price_source: "https://changannepal.com/price-list"
+  image: "/assets/images/vehicle-photos/deepal-l07-gallery-front-three-quarter-view.webp"
+  colours:
+    - name: "Stellar Blue"
+      hex: "#344e7e"
+    - name: "Nebula Green"
+      hex: "#6d8f8c"
+    - name: "Lunar Gray"
+      hex: "#535b64"
+    - name: "Comet White"
+      hex: "#ebebea"
+    - name: "Eclipse Black"
+      hex: "#232527"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-front-three-quarter-view.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-rear-three-quarter-view.webp"
+    - angle: "Black right-hand-drive cabin"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-black-right-hand-drive-cabin.webp"
+    - angle: "White right-hand-drive cabin"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-white-right-hand-drive-cabin.webp"
+    - angle: "Centre console and wireless charging pad"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-centre-console-and-wireless-charging-pad.webp"
+    - angle: "Front three-quarter view under blue lights"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-front-three-quarter-view-under-blue-lights.webp"
+    - angle: "Rear three-quarter view under blue lights"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-rear-three-quarter-view-under-blue-lights.webp"
+    - angle: "Side silhouette and rear light bar"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-side-silhouette-and-rear-light-bar.webp"
+    - angle: "Side profile in motion"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-side-profile-in-motion.webp"
+    - angle: "Headlight detail"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-headlight-detail.webp"
+    - angle: "Alloy wheel detail"
+      image: "/assets/images/vehicle-photos/deepal-l07-gallery-alloy-wheel-detail.webp"
+
+- id: "deepal-e07"
+  name: "Deepal E07"
+  brand: "Deepal"
+  model: "E07"
+  body_type: "SUV"
+  spec: "RWD"
+  price: 10999999
+  range_km: 566
+  range_cycle: "WLTP"
+  battery_kwh: 89.98
+  drive_type: "RWD"
+  seats: 5
+  airbags: 8
+  ground_clearance_mm: 200
+  ground_clearance_basis: "adjustable to 223 mm"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "190 kW"
+      Torque: "365 Nm"
+    Battery and charging:
+      Battery chemistry: "Ternary lithium"
+      Maximum AC charging power: "7 kW"
+      Maximum DC charging power: "240 kW"
+      DC charging time: "15 min (30–80%)"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "5,045 × 1,996 × 1,680 mm"
+      Wheelbase: "3,120 mm"
+      Front / rear track: "1,680 / 1,690 mm"
+      Minimum turning radius: "6.15 m"
+    Chassis:
+      Suspension control: "Air suspension with continuous damping control"
+      Front suspension: "Independent double wishbone"
+      Rear suspension: "Independent H-arm multi-link"
+      Brakes: "Ventilated discs front and rear"
+      Wheels: "21-inch alloys with covers"
+      Tyres: "265/45 R21"
+    Cabin and cargo:
+      Interior colour: "Black"
+      Seat upholstery: "Nappa leather"
+      Touchscreen: "15.4-inch Sunflower display"
+      Audio: "18 speakers"
+      Wireless charger: "50 W"
+      Cargo access: "Electric tailgate, rear window and cargo-area glass roof"
+    Safety:
+      Airbag coverage: "Front, front side, rear side and side curtain"
+      Cameras: "360° view with transparent chassis"
+      Driver assistance: "Adaptive cruise control, lane keeping, automatic emergency braking and blind-spot detection"
+  source: "https://www.changannepal.com/storage/files/1/E07%20Brochure%20Final%202026%20for%20Website.pdf#page=2"
+  brochure: "https://www.changannepal.com/storage/files/1/E07%20Brochure%20Final%202026%20for%20Website.pdf"
+  price_source: "https://changannepal.com/price-list"
+  image: "/assets/images/vehicle-photos/deepal-e07-gallery-elevated-front-three-quarter-view.webp"
+  colours:
+    - name: "Hematite Grey"
+      hex: "#6b6e70"
+    - name: "Quartz White"
+      hex: "#eceeed"
+    - name: "Obsidian Black"
+      hex: "#232426"
+  gallery:
+    - angle: "Elevated front three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-elevated-front-three-quarter-view.webp"
+    - angle: "Studio side profile"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-studio-side-profile.webp"
+    - angle: "Front lighting detail"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-front-lighting-detail.webp"
+    - angle: "Black studio side profile"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-black-studio-side-profile.webp"
+    - angle: "Right-hand-drive dashboard and panoramic roof"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-right-hand-drive-dashboard-and-panoramic-roof.webp"
+    - angle: "Seats and cabin"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-seats-and-cabin.webp"
+    - angle: "Open tailgate outdoors"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-open-tailgate-outdoors.webp"
+    - angle: "Cargo area at sunset"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-cargo-area-at-sunset.webp"
+    - angle: "View from the cargo bed"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-view-from-the-cargo-bed.webp"
+    - angle: "Cargo area configured for camping"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-cargo-area-configured-for-camping.webp"
+    - angle: "Right-hand-drive cockpit"
+      image: "/assets/images/vehicle-photos/deepal-e07-gallery-right-hand-drive-cockpit.webp"
+
+- id: "deepal-s07"
+  name: "Deepal S07"
+  brand: "Deepal"
+  model: "S07"
+  spec: "S07"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "99 kW"
+      Torque: "320 Nm"
+      WLTP range: "410 km"
+    Battery and charging:
+      Battery by source: "68.8 kWh LFP in the brochure, 66.8 kWh NMC on Changan Nepal’s specification and price pages."
+      DC charging time: "35 min (30–80%)"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,750 × 1,930 × 1,625 mm"
+      Wheelbase: "2,900 mm"
+      Front / rear track: "1,640 / 1,650 mm"
+      Turning radius: "5.75 m"
+      Boot capacity: "475 L"
+      Front trunk: "125 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "H-arm multi-link independent"
+      Brakes: "Ventilated front discs, rear discs"
+      Wheels: "20-inch alloys"
+      Tyres: "255/45 R20"
+  body_type: "SUV"
+  price: 7499000
+  range_km: 485
+  range_cycle: "NEDC"
+  battery_kwh: 66.8
+  drive_type: "RWD"
+  ground_clearance_mm: 175
+  airbags: 6
+  seats: 5
+  source: "https://www.changannepal.com/storage/files/1/brochure/s07.pdf#page=1"
+  price_source: "https://changannepal.com/price-list"
+  warranty:
+    - "Standard battery warranty: 8 years or 2,40,000 km."
+    - "Standard motor warranty: 8 years or 1,50,000 km."
+  variants:
+    - spec: "S07 L"
+      specifications:
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "160 kW (brochure)"
+          Torque: "320 Nm"
+          WLTP range: "485 km"
+        Battery and charging:
+          Battery chemistry: "Lithium nickel manganese cobalt oxide (NMC)"
+          DC charging time: "35 min (30–80%)"
+          Vehicle-to-load: "Supported"
+        Dimensions and capacity:
+          Length × width × height: "4,750 × 1,930 × 1,625 mm"
+          Wheelbase: "2,900 mm"
+          Front / rear track: "1,640 / 1,650 mm"
+          Turning radius: "5.75 m"
+          Boot capacity: "475 L"
+          Front trunk: "125 L"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "H-arm multi-link independent"
+          Brakes: "Ventilated front discs, rear discs"
+          Wheels: "20-inch alloys"
+          Tyres: "255/45 R20"
+        Exterior:
+          Brochure colours: "Comet White, Lunar Gray, Eclipse Black"
+      price: 8499000
+      range_km: 560
+      range_cycle: "NEDC"
+      battery_kwh: 79.97
+      drive_type: "RWD"
+      ground_clearance_mm: 175
+      airbags: 6
+      seats: 5
+      source: "https://www.changannepal.com/storage/files/1/S07L.pdf#page=2"
+  review_video:
+    youtube_id: "p9-vjr1lwhg"
+    label: "Review"
+    creator: "TechPana"
+  image: "/assets/images/vehicle-photos/deepal-s07-gallery-front-three-quarter-view-outdoors.webp"
+  colours:
+    - name: "Lunar Gray"
+      hex: "#535b64"
+    - name: "Comet White"
+      hex: "#ebebea"
+    - name: "Eclipse Black"
+      hex: "#232527"
+    - name: "Nebula Green"
+      hex: "#658a83"
+      variant_indices: [0]
+    - name: "Sunset Orange"
+      hex: "#e5834c"
+      variant_indices: [0]
+    - name: "Cosmic Yellow"
+      hex: "#b6c832"
+      variant_indices: [0]
+    - name: "Nebula Blue"
+      hex: "#5885aa"
+      variant_indices: [0]
+  gallery:
+    - angle: "Front three-quarter view outdoors"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-front-three-quarter-view-outdoors.webp"
+    - angle: "Studio front three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-studio-front-three-quarter-view.webp"
+    - angle: "Overhead view"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-overhead-view.webp"
+    - angle: "Overhead front three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-overhead-front-three-quarter-view.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-side-profile.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-rear-three-quarter-view.webp"
+    - angle: "Side view outdoors"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-side-view-outdoors.webp"
+    - angle: "Front view on the road"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-front-view-on-the-road.webp"
+    - angle: "Left-hand-drive cabin"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-left-hand-drive-cabin.webp"
+    - angle: "Front seats"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-front-seats.webp"
+    - angle: "Rear seats in orange"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-rear-seats-in-orange.webp"
+    - angle: "Rear seats in white"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-rear-seats-in-white.webp"
+    - angle: "Dashboard and centre display"
+      image: "/assets/images/vehicle-photos/deepal-s07-gallery-dashboard-and-centre-display.webp"
+
+- id: "chery-q"
+  name: "Chery Q"
+  brand: "Chery"
+  model: "Q"
+  spec: "Comfort"
+  specifications:
+    Performance: &chery_q_performance
+      Motor: "Permanent magnet synchronous"
+      Motor power: "90 kW"
+      Torque: "115 Nm"
+    Battery and charging: &chery_q_charging
+      Battery chemistry: "Lithium iron phosphate (LFP)"
+      DC charging time: "16.5 min (30–80%)"
+    Dimensions and capacity: &chery_q_dimensions
+      Length × width × height: "4,195 × 1,811 × 1,568 mm"
+      Wheelbase: "2,700 mm"
+      Front / rear track: "1,555 / 1,568 mm"
+      Kerb weight: "1,275 kg"
+      Turning radius: "5.2 m"
+      Boot capacity: "375–1,450 L"
+      Front trunk: "70 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Multi-link independent"
+      Brakes: "Ventilated front discs, solid rear discs"
+      Wheels: "16-inch steel wheels"
+    Equipment:
+      Infotainment: "12.8-inch touchscreen, 4 speakers"
+      Parking: "Reversing camera with dynamic guidelines, front and rear parking sensors"
+  body_type: "SUV"
+  price: 3449000
+  range_km: 400
+  range_cycle: "NEDC"
+  battery_kwh: 41.2
+  drive_type: "RWD"
+  ground_clearance_mm: 185
+  airbags: 6
+  seats: 5
+  source: "https://www.chery-nepal.com/_files/ugd/40308a_ac4436cc091b49e68322dbf4f8374d89.pdf"
+  price_source: "https://www.chery-nepal.com/post/chery-q-price-in-nepal"
+  warranty:
+    - "Advertised extended warranty: 11 years or 2,40,000 km, subject to Chery Nepal’s terms."
+  variants:
+    - spec: "Premium"
+      specifications:
+        Performance: *chery_q_performance
+        Battery and charging: *chery_q_charging
+        Dimensions and capacity: *chery_q_dimensions
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Multi-link independent"
+          Brakes: "Ventilated front discs, solid rear discs"
+          Wheels: "17-inch alloy wheels"
+        Equipment:
+          Infotainment: "15.6-inch touchscreen, 6 speakers"
+          Parking: "540° panoramic camera, front parking sensors and automatic parking assist"
+          Driver assistance: "Adaptive cruise control, lane-keeping assist, blind-spot detection and automatic emergency braking"
+          Convenience: "Wireless phone charging and six-way power-adjustable driver’s seat"
+      price: 3599000
+      range_km: 400
+      range_cycle: "NEDC"
+      battery_kwh: 41.2
+      drive_type: "RWD"
+      ground_clearance_mm: 185
+      airbags: 6
+      seats: 5
+  image: "/assets/images/vehicle-photos/chery-q-listing-creamy-beige-side-profile.webp"
+  studio_colours: true
+  # Paint options are from Chery Nepal.
+  colours:
+    - name: "Creamy Beige"
+      hex: "#d9cfc2"
+    - name: "Purple"
+      hex: "#9682aa"
+    - name: "White"
+      hex: "#f1f1ef"
+    - name: "Peach Pink"
+      hex: "#e5b8b1"
+    - name: "Red"
+      hex: "#cc363b"
+    - name: "Silver"
+      hex: "#b7bbbf"
+    - name: "Blue"
+      hex: "#84b9dc"
+  gallery:
+    - angle: "Front three-quarter view in purple"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-front-three-quarter-view-in-purple.webp"
+    - angle: "Rear cargo area outdoors"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-rear-cargo-area-outdoors.webp"
+    - angle: "Open rear cargo area"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-open-rear-cargo-area.webp"
+    - angle: "Rear passenger space"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-rear-passenger-space.webp"
+    - angle: "Front seat upholstery"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-front-seat-upholstery.webp"
+    - angle: "Rear doors open"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-rear-doors-open.webp"
+    - angle: "Front luggage compartment"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-front-luggage-compartment.webp"
+    - angle: "Side mirror detail"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-side-mirror-detail.webp"
+    - angle: "Door speaker detail"
+      image: "/assets/images/vehicle-photos/chery-q-gallery-door-speaker-detail.webp"
+
+- id: "byd-atto-1"
+  name: "BYD ATTO 1"
+  brand: "BYD"
+  model: "Atto 1"
+  body_type: "Hatchback"
+  spec: "Dynamic"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "45 kW"
+      Torque: "135 Nm"
+      0–50 km/h: "≤5.5 s"
+      Top speed: "130 km/h"
+    Battery and charging:
+      Battery type: "BYD Blade Battery"
+      AC charging: "7 kW"
+      DC charging: "30 kW"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "3,925 × 1,720 × 1,590 mm"
+      Wheelbase: "2,500 mm"
+      Turning radius: "4.95 m"
+      Boot capacity: "230–930 L"
+      Kerb weight: "1,225 kg"
+      Gross vehicle weight: "1,635 kg"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Torsion beam"
+      Tyres: "185/55 R16"
+    Equipment:
+      Infotainment: "10.1-inch touchscreen"
+      Parking camera: "360° view"
+      Driver seat: "Four-way manual adjustment"
+  range_km: 230
+  range_cycle: "WLTP"
+  battery_kwh: 30.08
+  drive_type: "FWD"
+  seats: 5
+  airbags: 4
+  price: 3075000
+  ground_clearance_mm: 175
+  source: "https://cimex.com.np/uploads/gallery/1786426306385-386194731.pdf#page=4"
+  price_source: "https://cimex.com.np/atto1"
+  variants:
+    - spec: "Premium"
+      specifications:
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "45 kW"
+          Torque: "135 Nm"
+          0–50 km/h: "≤5.5 s"
+          Top speed: "130 km/h"
+        Battery and charging:
+          Battery type: "BYD Blade Battery"
+          AC charging: "7 kW"
+          DC charging: "40 kW"
+          Vehicle-to-load: "Supported"
+        Dimensions and capacity:
+          Length × width × height: "3,925 × 1,720 × 1,590 mm"
+          Wheelbase: "2,500 mm"
+          Turning radius: "4.95 m"
+          Boot capacity: "230–930 L"
+          Kerb weight: "1,280 kg"
+          Gross vehicle weight: "1,690 kg"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Torsion beam"
+          Tyres: "185/55 R16"
+        Equipment:
+          Infotainment: "10.1-inch touchscreen"
+          Parking camera: "360° view"
+          Driver seat: "Six-way power adjustment"
+      range_km: 300
+      range_cycle: "WLTP"
+      battery_kwh: 38.88
+      drive_type: "FWD"
+      seats: 5
+      airbags: 6
+      price: 3480000
+      ground_clearance_mm: 175
+  image: "/assets/images/vehicle-photos/byd-atto-1-gallery-front-three-quarter-studio-view.webp"
+  studio_colours: true
+  colours:
+    - name: "Sprout Green"
+      hex: "#d6db76"
+    - name: "Arctic Blue"
+      hex: "#87ceeb"
+    - name: "Cosmos Black"
+      hex: "#1f2930"
+    - name: "Apricity White"
+      hex: "#f8fafc"
+  gallery:
+    - angle: "Front three-quarter studio view"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-front-three-quarter-studio-view.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-side-profile.webp"
+    - angle: "Front lighting and bumper"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-front-lighting-and-bumper.webp"
+    - angle: "Rear quarter detail"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-rear-quarter-detail.webp"
+    - angle: "Rear light detail"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-rear-light-detail.webp"
+    - angle: "Left-hand-drive cockpit"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-left-hand-drive-cockpit.webp"
+    - angle: "Central touchscreen"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-central-touchscreen.webp"
+    - angle: "Passenger dashboard detail"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-passenger-dashboard-detail.webp"
+    - angle: "Rear seats"
+      image: "/assets/images/vehicle-photos/byd-atto-1-gallery-rear-seats.webp"
+
+- id: "byd-atto-2"
+  name: "BYD ATTO 2"
+  brand: "BYD"
+  model: "Atto 2"
+  body_type: "SUV"
+  spec: "Essential"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "100 kW"
+      Torque: "290 Nm"
+      0–100 km/h: "9 s"
+    Battery and charging:
+      Battery type: "BYD Blade Battery"
+      AC charging: "7 kW"
+      DC charging: "82 kW"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,310 × 1,830 × 1,675 mm"
+      Wheelbase: "2,620 mm"
+      Front / rear track: "1,570 / 1,570 mm"
+      Boot capacity: "380–1,320 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Torsion beam"
+      Tyres: "215/60 R17"
+    Equipment:
+      Infotainment: "12.8-inch rotating touchscreen, eight speakers"
+      Parking camera: "360° view"
+      Driver assistance: "Adaptive cruise control and automatic emergency braking"
+  range_km: 312
+  range_cycle: "WLTP"
+  battery_kwh: 45.12
+  drive_type: "FWD"
+  seats: 5
+  airbags: 6
+  price: 4595000
+  ground_clearance_mm: 200
+  source: "https://cimex.com.np/uploads/gallery/1786430006929-586639750.pdf#page=4"
+  price_source: "https://cimex.com.np/atto2"
+  variants:
+    - spec: "Premium"
+      specifications:
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "100 kW"
+          Torque: "290 Nm"
+          0–100 km/h: "9 s"
+        Battery and charging:
+          Battery type: "BYD Blade Battery"
+          AC charging: "7 kW"
+          DC charging: "82 kW"
+          Vehicle-to-load: "Supported"
+        Dimensions and capacity:
+          Length × width × height: "4,310 × 1,830 × 1,675 mm"
+          Wheelbase: "2,620 mm"
+          Front / rear track: "1,570 / 1,570 mm"
+          Boot capacity: "380–1,320 L"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Torsion beam"
+          Tyres: "215/60 R17"
+        Equipment:
+          Infotainment: "12.8-inch rotating touchscreen, eight speakers"
+          Parking camera: "360° view"
+          Driver assistance: "Adaptive cruise control and automatic emergency braking"
+      range_km: 345
+      range_cycle: "WLTP"
+      battery_kwh: 51.13
+      drive_type: "FWD"
+      seats: 5
+      airbags: 6
+      price: 4899000
+      ground_clearance_mm: 200
+  image: "/assets/images/vehicle-photos/byd-atto-2-gallery-front-three-quarter-studio-view.webp"
+  studio_colours: true
+  colours:
+    - name: "Breeze Green"
+      hex: "#d9e0b8"
+    - name: "Ski White"
+      hex: "#f0f0ec"
+    - name: "Harbour Grey"
+      hex: "#4a4a52"
+    - name: "Cosmos Black"
+      hex: "#1a1a1e"
+    - name: "Sailor Blue"
+      hex: "#1f4e8c"
+    - name: "Turquoise Blue"
+      hex: "#3dccc7"
+  gallery:
+    - angle: "Front three-quarter studio view"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-front-three-quarter-studio-view.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-side-profile.webp"
+    - angle: "Rear quarter detail"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-rear-quarter-detail.webp"
+    - angle: "Front lighting and bumper"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-front-lighting-and-bumper.webp"
+    - angle: "Open tailgate"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-open-tailgate.webp"
+    - angle: "Left-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-left-hand-drive-dashboard.webp"
+    - angle: "Rear seats"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-rear-seats.webp"
+    - angle: "Loading the cargo area"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-loading-the-cargo-area.webp"
+    - angle: "Panoramic roof and cabin"
+      image: "/assets/images/vehicle-photos/byd-atto-2-gallery-panoramic-roof-and-cabin.webp"
+
+- id: "byd-m6"
+  name: "BYD M6"
+  brand: "BYD"
+  model: "M6"
+  body_type: "MPV"
+  spec: "7-seat"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "100 kW"
+      Torque: "250 Nm"
+      0–100 km/h: "11.9 s"
+      Top speed: "180 km/h"
+    Battery and charging:
+      Battery type: "BYD Blade Battery"
+      AC charging: "7 kW"
+      DC charging: "115 kW"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,710 × 1,810 × 1,690 mm"
+      Wheelbase: "2,800 mm"
+      Front / rear track: "1,540 / 1,530 mm"
+      Boot capacity: "180–580 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Multi-link"
+      Tyres: "225/55 R17"
+    Equipment:
+      Infotainment: "12.8-inch rotating touchscreen"
+      Parking camera: "Around-view monitor"
+      Driver assistance: "Adaptive cruise control and automatic emergency braking"
+  range_km: 440
+  range_cycle: "WLTP"
+  battery_kwh: 71.8
+  drive_type: "FWD"
+  seats: 7
+  airbags: 6
+  price: 5890000
+  ground_clearance_mm: 175
+  source: "https://cimex.com.np/uploads/gallery/1746519233902-948418693.pdf#page=4"
+  price_source: "https://cimex.com.np/byd-m6"
+  image: "/assets/images/vehicle-photos/byd-m6-gallery-straight-front-view.webp"
+  colours:
+    - name: "Crystal White"
+      hex: "#eef0ee"
+    - name: "Harbour Grey"
+      hex: "#6c7073"
+    - name: "Demon Domain Black"
+      hex: "#1c2026"
+    - name: "Ink Stone Blue"
+      hex: "#4d6078"
+  gallery:
+    - angle: "Straight front view"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-straight-front-view.webp"
+    - angle: "Straight rear view"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-straight-rear-view.webp"
+    - angle: "Overhead front three-quarter view"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-overhead-front-three-quarter-view.webp"
+    - angle: "Front three-quarter view facing right"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-front-three-quarter-view-facing-right.webp"
+    - angle: "Front three-quarter view facing left"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-front-three-quarter-view-facing-left.webp"
+    - angle: "Front and rear exterior views"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-front-and-rear-exterior-views.webp"
+    - angle: "Front and rear seats"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-front-and-rear-seats.webp"
+    - angle: "Tailgate open outdoors"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-tailgate-open-outdoors.webp"
+    - angle: "Alloy wheel detail"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-alloy-wheel-detail.webp"
+    - angle: "Charging port"
+      image: "/assets/images/vehicle-photos/byd-m6-gallery-charging-port.webp"
+
+- id: "byd-seal"
+  name: "BYD SEAL"
+  brand: "BYD"
+  model: "Seal"
+  body_type: "Sedan"
+  spec: "Dynamic Range"
+  # Clearance for all three trims is from the BYD Malaysia specification sheet.
+  # https://byd.sismaauto.com/images/seal/seal-specs.pdf#page=6
+  ground_clearance_mm: 145
+  ground_clearance_basis: "unladen"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "150 kW"
+      Torque: "310 Nm"
+      0–100 km/h: "7.5 s"
+    Battery and charging:
+      Battery type: "BYD Blade Battery"
+      AC charging: "7 kW"
+      DC charging: "110 kW"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,800 × 1,875 × 1,460 mm"
+      Wheelbase: "2,920 mm"
+      Turning radius: "5.7 m"
+      Front trunk: "50 L"
+      Boot capacity: "400 L"
+      Kerb weight: "1,922 kg"
+      Gross vehicle weight: "2,344 kg"
+    Chassis:
+      Front suspension: "Double wishbone"
+      Rear suspension: "Multi-link"
+      Tyres: "225/50 R18"
+  range_km: 460
+  range_cycle: "WLTP"
+  battery_kwh: 61.44
+  drive_type: "RWD"
+  seats: 5
+  airbags: 9
+  source: "https://cimex.com.np/uploads/gallery/1746515767074-940613387.pdf#page=6"
+  price_source: "https://cimex.com.np/byd-seal"
+  variants:
+    - spec: "Premium Range"
+      ground_clearance_mm: 145
+      ground_clearance_basis: "unladen"
+      specifications:
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "230 kW"
+          Torque: "360 Nm"
+          0–100 km/h: "5.9 s"
+        Battery and charging:
+          Battery type: "BYD Blade Battery"
+          AC charging: "7 kW"
+          DC charging: "150 kW"
+          Vehicle-to-load: "Supported"
+        Dimensions and capacity:
+          Length × width × height: "4,800 × 1,875 × 1,460 mm"
+          Wheelbase: "2,920 mm"
+          Turning radius: "5.7 m"
+          Front trunk: "50 L"
+          Boot capacity: "400 L"
+          Kerb weight: "2,055 kg"
+          Gross vehicle weight: "2,501 kg"
+        Chassis:
+          Front suspension: "Double wishbone"
+          Rear suspension: "Multi-link"
+          Tyres: "235/45 R19"
+      range_km: 570
+      range_cycle: "WLTP"
+      battery_kwh: 82.56
+      drive_type: "RWD"
+      seats: 5
+      airbags: 9
+    - spec: "Performance"
+      ground_clearance_mm: 145
+      ground_clearance_basis: "unladen"
+      specifications:
+        Performance:
+          Motor: "Front induction and rear permanent magnet synchronous"
+          Motor power: "390 kW"
+          Torque: "670 Nm"
+          0–100 km/h: "3.8 s"
+        Battery and charging:
+          Battery type: "BYD Blade Battery"
+          AC charging: "7 kW"
+          DC charging: "150 kW"
+          Vehicle-to-load: "Supported"
+        Dimensions and capacity:
+          Length × width × height: "4,800 × 1,875 × 1,460 mm"
+          Wheelbase: "2,920 mm"
+          Turning radius: "5.7 m"
+          Front trunk: "50 L"
+          Boot capacity: "400 L"
+          Kerb weight: "2,185 kg"
+          Gross vehicle weight: "2,631 kg"
+        Chassis:
+          Front suspension: "Double wishbone"
+          Rear suspension: "Multi-link"
+          Tyres: "235/45 R19"
+      range_km: 520
+      range_cycle: "WLTP"
+      battery_kwh: 82.56
+      drive_type: "AWD"
+      seats: 5
+      airbags: 9
+  image: "/assets/images/vehicle-photos/byd-seal-gallery-front-three-quarter-view.webp"
+  colours:
+    - name: "Arctic Blue"
+      hex: "#6d8cac"
+    - name: "Atlantis Gray"
+      hex: "#53677e"
+    - name: "Cosmos Black"
+      hex: "#212225"
+    - name: "Aurora White"
+      hex: "#e7e9eb"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-front-three-quarter-view.webp"
+    - angle: "Straight rear view"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-straight-rear-view.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-rear-three-quarter-view.webp"
+    - angle: "Left-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-left-hand-drive-dashboard.webp"
+    - angle: "Centre console"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-centre-console.webp"
+    - angle: "Rear seats"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-rear-seats.webp"
+    - angle: "Panoramic roof"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-panoramic-roof.webp"
+    - angle: "Charging port"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-charging-port.webp"
+    - angle: "Front cabin and seating"
+      image: "/assets/images/vehicle-photos/byd-seal-gallery-front-cabin-and-seating.webp"
+
+- id: "byd-sealion-7"
+  name: "BYD SEALION 7"
+  brand: "BYD"
+  model: "Sealion 7"
+  body_type: "SUV"
+  spec: "170 kW RWD"
+  # https://cimex.com.np/sealion7
+  ground_clearance_mm: 175
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "170 kW"
+      Torque: "380 Nm"
+      0–100 km/h: "7.3 s"
+    Battery and charging:
+      Battery type: "BYD Blade Battery"
+      AC charging: "7 kW"
+      DC charging: "110 kW"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,830 × 1,925 × 1,620 mm"
+      Wheelbase: "2,930 mm"
+      Turning radius: "5.85 m"
+      Front trunk: "58 L"
+      Boot capacity: "500 L"
+      Kerb weight: "2,160 kg"
+      Gross vehicle weight: "2,700 kg"
+    Chassis:
+      Front suspension: "Double wishbone"
+      Rear suspension: "Multi-link"
+      Tyres: "235/50 R19 front, 255/45 R19 rear"
+    Equipment:
+      Infotainment: "15.6-inch rotating touchscreen, 12 speakers"
+      Parking camera: "360° view"
+      Driver assistance: "Adaptive cruise control, lane centring and automatic emergency braking"
+  range_km: 440
+  range_cycle: "WLTP"
+  battery_kwh: 71.8
+  drive_type: "RWD"
+  seats: 5
+  airbags: 9
+  price: 9299999
+  source: "https://cimex.com.np/uploads/gallery/1796030209451-669405529.pdf#page=6"
+  price_source: "https://cimex.com.np/byd-sealion-7"
+  image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-side-profile.webp"
+  studio_colours: true
+  colours:
+    - name: "Aurora White"
+      hex: "#eceff2"
+    - name: "Atlantis Grey"
+      hex: "#58749b"
+    - name: "Cosmos Black"
+      hex: "#20252c"
+    - name: "Shark Grey"
+      hex: "#7b828a"
+  gallery:
+    - angle: "Elevated front three-quarter view"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-elevated-front-three-quarter-view.webp"
+    - angle: "Straight front view"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-straight-front-view.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-side-profile.webp"
+    - angle: "Rear light detail"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-rear-light-detail.webp"
+    - angle: "Open cargo area"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-open-cargo-area.webp"
+    - angle: "Front seats"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-front-seats.webp"
+    - angle: "Rear seats"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-rear-seats.webp"
+    - angle: "Panoramic roof"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-panoramic-roof.webp"
+    - angle: "Dashboard and centre console"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-dashboard-and-centre-console.webp"
+    - angle: "Door speaker detail"
+      image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-door-speaker-detail.webp"
+
+- id: "leapmotor-t03"
+  name: "Leapmotor T03"
+  brand: "Leapmotor"
+  model: "T03"
+  body_type: "Hatchback"
+  spec: "50 kW"
+  # Nepal automotive coverage reports this clearance: https://www.en.meroauto.com/leapmotor-t03-gets-smaller-motor-price-drops-in-nepal/
+  ground_clearance_mm: 165
+  price: 3400000
+  range_km: 395
+  range_cycle: "WLTP urban"
+  battery_kwh: 37.3
+  drive_type: "FWD"
+  airbags: 6
+  source: "https://cms.leapmotornepal.com/wp-content/uploads/2024/09/T03-Web.pdf#page=2"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "50 kW"
+      Torque: "158 Nm"
+      Top speed: "130 km/h"
+      0–50 km/h: "5.0 s"
+    Battery and charging:
+      AC charging: "6.6 kW"
+      DC charging: "48 kW"
+      DC charging time (30–80%): "36 min"
+    Dimensions and capacity:
+      Length × width × height: "3,620 × 1,652 × 1,577 mm"
+      Wheelbase: "2,400 mm"
+      Boot capacity: "210 L / 880 L with rear seats folded"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Torsion beam"
+      Tyres: "165/65 R15"
+    Equipment:
+      Displays: "8-inch instrument display and 10.1-inch touchscreen"
+      Parking assistance: "Rear sensors and reversing camera"
+      Driver assistance: "Level 2 ADAS"
+      Roof: "Panoramic sunroof with power sunshade"
+  warranty:
+    - "Battery: 8 years or 160,000 km"
+    - "Vehicle and electric powertrain: 3 years or 100,000 km"
+  image: "/assets/images/vehicle-photos/leapmotor-t03-front-three-quarter-view.webp"
+  colours:
+    - name: "Glacier Blue"
+      hex: "#afc9d2"
+    - name: "Starry Silver"
+      hex: "#c1c5ca"
+    - name: "Canopy Grey"
+      hex: "#464a4f"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-front-three-quarter-view.webp"
+    - angle: "Front three-quarter view in grey"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-front-three-quarter-view-in-grey.webp"
+    - angle: "Front lighting"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-front-lighting.webp"
+    - angle: "Front overhead view"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-front-overhead-view.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-side-profile.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-rear-three-quarter-view.webp"
+    - angle: "Driver cockpit"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-driver-cockpit.webp"
+    - angle: "Rear seating"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-rear-seating.webp"
+    - angle: "Instrument display"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-instrument-display.webp"
+    - angle: "Dashboard"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-dashboard.webp"
+    - angle: "Centre touchscreen and air vents"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-centre-touchscreen.webp"
+    - angle: "Panoramic sunroof"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-panoramic-sunroof.webp"
+    - angle: "Glacier Blue on the road"
+      image: "/assets/images/vehicle-photos/leapmotor-t03-glacier-blue-on-the-road.webp"
+
+- id: "leapmotor-b03x"
+  name: "Leapmotor B03X"
+  brand: "Leapmotor"
+  model: "B03X"
+  body_type: "SUV"
+  spec: "ProMax"
+  price: 4499000
+  range_km: 382
+  range_cycle: "WLTP"
+  battery_kwh: 53
+  drive_type: "FWD"
+  ground_clearance_mm: 190
+  source: "https://cms.leapmotornepal.com/wp-content/uploads/2026/07/B03x-ProMax-Brochure-WEB.pdf#page=3"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "145 kW"
+      Torque: "200 Nm"
+      Top speed: "160 km/h"
+      0–100 km/h: "8.6 s"
+    Battery and charging:
+      Battery type: "LFP"
+      CLTC range: "505 km"
+      AC charging: "11 kW"
+      AC charging time (30–80%): "3.1 h"
+      DC charging: "133 kW"
+      DC charging time (30–80%): "16 min"
+      Vehicle-to-load: "3.3 kW"
+    Dimensions and capacity:
+      Length × width × height: "4,270 × 1,810 × 1,635 mm"
+      Wheelbase: "2,605 mm"
+      Kerb weight: "1,550 kg"
+      Boot capacity: "510 L / 1,605 L with rear seats folded"
+    Chassis:
+      Front suspension: "Independent"
+      Rear suspension: "Torsion beam"
+      Tyres: "215/50 R18"
+    Equipment:
+      Displays: "8.8-inch instrument display and 14.65-inch touchscreen"
+      Driver seat: "6-way power adjustment"
+      Wireless charging: "15 W"
+      Driver assistance: "Intelligent speed assist and blind spot detection"
+  warranty:
+    - "Battery: 8 years or 160,000 km"
+    - "Vehicle and electric powertrain: 4 years or 100,000 km"
+  colours:
+    - name: "Seaweed Green"
+      hex: "#204932"
+    - name: "Acorn Brown"
+      hex: "#736758"
+    - name: "Berry Blue"
+      hex: "#3b4e68"
+    - name: "Galaxy Silver"
+      hex: "#c8cdcf"
+    - name: "Tundra Grey"
+      hex: "#656665"
+  image: "/assets/images/vehicle-photos/leapmotor-b03x-seaweed-green-exterior.webp"
+  card_image_position: "54% 50%"
+  gallery:
+    - angle: "Seaweed Green on the road"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-seaweed-green-on-the-road.webp"
+    - angle: "Acorn Brown side profile"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-acorn-brown-side-profile.webp"
+    - angle: "Seaweed Green exterior"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-seaweed-green-exterior.webp"
+    - angle: "Overhead front view"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-overhead-front-view.webp"
+    - angle: "Acorn Brown exterior"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-acorn-brown-exterior.webp"
+    - angle: "Headlight detail"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-headlight-detail.webp"
+    - angle: "Rear light detail"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-rear-light-detail.webp"
+    - angle: "Front cabin"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-front-cabin.webp"
+    - angle: "Rear seating"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-rear-seating.webp"
+    - angle: "Dashboard"
+      image: "/assets/images/vehicle-photos/leapmotor-b03x-dashboard.webp"
+
+- id: "leapmotor-b10"
+  name: "Leapmotor B10"
+  brand: "Leapmotor"
+  model: "B10"
+  body_type: "SUV"
+  spec: "Top Variant"
+  price: 5499999
+  range_km: 434
+  range_cycle: "WLTP"
+  battery_kwh: 67.1
+  drive_type: "RWD"
+  ground_clearance_mm: 180
+  source: "https://cms.leapmotornepal.com/wp-content/uploads/2025/07/Brochure-A4-B10-FINAL-2026-WEB.pdf#page=5"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "160 kW"
+      Torque: "240 Nm"
+      Top speed: "170 km/h"
+      0–100 km/h: "8 s"
+    Battery and charging:
+      Battery type: "Liquid-cooled LFP"
+      AC charging: "11 kW"
+      AC charging time (0–100%): "8 h"
+      DC charging: "168 kW"
+      DC charging time (30–80%): "34 min"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,515 × 1,885 × 1,655 mm"
+      Wheelbase: "2,735 mm"
+      Kerb weight: "1,845 kg"
+      Boot capacity: "420 L / 1,300 L with rear seats folded"
+    Chassis:
+      Rear suspension: "Multi-link"
+      Wheels: "18-inch alloy"
+    Equipment:
+      Displays: "8.8-inch instrument display and 14.6-inch touchscreen"
+      Audio: "12 speakers"
+      Parking camera: "360° view"
+      Driver assistance: "Level 2 ADAS"
+      Roof: "Panoramic sunroof with power sunshade"
+  warranty:
+    - "Battery: 8 years or 150,000 km"
+    - "Vehicle and electric powertrain: 4 years or 100,000 km"
+  colours:
+    - name: "Starry Night Blue"
+      hex: "#3c506d"
+    - name: "Galaxy Silver"
+      hex: "#a5abb0"
+    - name: "Lightning White"
+      hex: "#eceef0"
+    - name: "Morning Dew Purple"
+      hex: "#4d4658"
+    - name: "Tundra Grey"
+      hex: "#6f716e"
+  image: "/assets/images/vehicle-photos/leapmotor-b10-driving.webp"
+  gallery:
+    - angle: "Front three-quarter view on the road"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-driving.webp"
+    - angle: "Morning Dew Purple side profile"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-exterior.webp"
+    - angle: "Cabin lounge configuration"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-cabin-lounge-configuration.webp"
+    - angle: "Front passenger seat"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-front-passenger-seat.webp"
+    - angle: "Reclining front seats"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-reclining-front-seats.webp"
+    - angle: "Cargo area and rear seats"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-cargo-area-and-rear-seats.webp"
+    - angle: "Panoramic roof"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-panoramic-roof.webp"
+    - angle: "Rear passenger space"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-rear-passenger-space.webp"
+    - angle: "Driver cockpit"
+      image: "/assets/images/vehicle-photos/leapmotor-b10-driver-cockpit.webp"
+
+- id: "leapmotor-c10"
+  name: "Leapmotor C10"
+  brand: "Leapmotor"
+  model: "C10"
+  body_type: "SUV"
+  spec: "69.9 kWh RWD"
+  price: 7599000
+  range_km: 420
+  range_cycle: "WLTP"
+  battery_kwh: 69.9
+  drive_type: "RWD"
+  ground_clearance_mm: 190
+  seats: 5
+  source: "https://cms.leapmotornepal.com/wp-content/uploads/2024/09/c10_brochure.pdf#page=5"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "160 kW"
+      Torque: "320 Nm"
+      Top speed: "170 km/h"
+      0–100 km/h: "7.5 s"
+    Battery and charging:
+      Battery type: "LFP"
+      CLTC range: "530 km"
+      AC charging: "6.6 kW"
+      DC charging time (30–80%): "30 min"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,739 × 1,900 × 1,680 mm"
+      Wheelbase: "2,825 mm"
+      Kerb weight: "1,980 kg"
+      Boot capacity: "435 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Independent multi-link"
+    Equipment:
+      Displays: "10.25-inch instrument display and 14.6-inch touchscreen"
+      Audio: "12 speakers"
+      Front seats: "Heated and ventilated"
+      Roof: "Panoramic sunroof with power sunshade"
+      Tailgate: "Power operated"
+      Driver assistance: "Adaptive cruise control, lane centring and automatic emergency braking"
+  image: "/assets/images/vehicle-photos/leapmotor-c10-front-three-quarter-view.webp"
+  gallery:
+    - angle: "Front view"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-front-view.webp"
+    - angle: "Front alloy wheel"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-front-alloy-wheel.webp"
+    - angle: "Headlight detail"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-headlight-detail.webp"
+    - angle: "Rear light bar"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-rear-light-bar.webp"
+    - angle: "Cabin from the roof"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-cabin-from-the-roof.webp"
+    - angle: "Dashboard"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-dashboard.webp"
+    - angle: "Rear seating"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-rear-seating.webp"
+    - angle: "Cargo area with seats folded"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-cargo-area-with-seats-folded.webp"
+    - angle: "Front and rear seats"
+      image: "/assets/images/vehicle-photos/leapmotor-c10-front-and-rear-seats.webp"
+
+- id: "tata-tiago-ev"
+  name: "Tata Tiago.ev"
+  brand: "Tata"
+  model: "Tiago.ev"
+  spec: "LR XT"
+  # https://ev.tata.cars/tiago/ev/specifications.html
+  ground_clearance_mm: 165
+  ground_clearance_basis: "unladen"
+  body_type: "Hatchback"
+  price: 2749000
+  range_km: 205
+  range_cycle: "Manufacturer real-world estimate"
+  battery_kwh: 24
+  airbags: 2
+  brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/da0fc-tigao-ev-brochure_updated_2025.pdf"
+  price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/tiago-ev"
+  image: "/assets/images/vehicle-photos/tata-tiago-ev.webp"
+  warranty: &tata_ev_warranty
+    - "Vehicle: 3 years or 1,25,000 km, whichever comes first."
+    - "Battery pack and motor: 8 years or 1,60,000 km, whichever comes first."
+  specifications: &tiago_ev_lr_specs
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "48 kW"
+      Torque: "114 Nm"
+      0–60 km/h: "5.7 s"
+      Drive modes: "City and Sport"
+      Certified range: "291 km (MIDC Parts 1 and 2)"
+    Battery and charging:
+      Battery cooling: "Liquid cooled"
+      Included charger: "3.3 kW AC wall box"
+      DC charging connector: "CCS2"
+      DC charging time: "About 58 min (10–80%)"
+      AC charging time: "About 8.7 hr (10–100% with the included wall box)"
+    Dimensions and capacity:
+      Length × width × height: "3,781 × 1,677 × 1,536 mm"
+      Wheelbase: "2,400 mm"
+      Boot capacity: "240 L"
+    Chassis:
+      Front suspension: "Independent MacPherson struts with lower wishbones"
+      Rear suspension: "Twist beam with coil springs and hydraulic dampers"
+      Brakes: "Front discs and rear drums"
+      Tyres: "175/65 R14"
+  variants:
+    - spec: "LR XZ+ Tech"
+      ground_clearance_mm: 165
+      ground_clearance_basis: "unladen"
+      price: 2999000
+      range_km: 205
+      range_cycle: "Manufacturer real-world estimate"
+      battery_kwh: 24
+      airbags: 2
+      specifications: *tiago_ev_lr_specs
+  colours:
+    - name: "Chill Lime"
+      hex: "#e5e16a"
+    - name: "Supernova Copper"
+      hex: "#a05b42"
+    - name: "Arizona Blue"
+      hex: "#364e91"
+    - name: "Teal Blue"
+      hex: "#2b7182"
+    - name: "Daytona Grey"
+      hex: "#60646a"
+    - name: "Pristine White"
+      hex: "#f4f4f4"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev.webp"
+    - angle: "Headlamp and front fascia"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-headlamp-and-front-fascia.webp"
+    - angle: "Roof and rear spoiler"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-roof-and-rear-spoiler.webp"
+    - angle: "Rear view"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-rear-view.webp"
+    - angle: "Side profile on the street"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-side-profile-on-the-street.webp"
+    - angle: "Right-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-right-hand-drive-dashboard.webp"
+    - angle: "Rear bench"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-rear-bench.webp"
+    - angle: "Digital instrument cluster"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-digital-instrument-cluster.webp"
+    - angle: "Dashboard and steering wheel"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-dashboard-and-steering-wheel.webp"
+    - angle: "Open boot"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-open-boot.webp"
+    - angle: "Glovebox storage"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-glovebox-storage.webp"
+    - angle: "Steering-wheel controls"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-steering-wheel-controls.webp"
+    - angle: "Side profile at night"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-side-profile-at-night.webp"
+    - angle: "Exterior by a brick wall"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-exterior-by-a-brick-wall.webp"
+    - angle: "Side profile on the road"
+      image: "/assets/images/vehicle-photos/tata-tiago-ev-gallery-side-profile-on-the-road.webp"
+
+- id: "tata-nexon-k3-ev"
+  name: "Tata Nexon K3.ev"
+  brand: "Tata"
+  model: "Nexon K3.ev"
+  spec: "Creative 45"
+  body_type: "SUV"
+  price: 4499000
+  range_km: 325
+  range_cycle: "Nepal in-market testing"
+  battery_kwh: 45
+  ground_clearance_mm: 190
+  ground_clearance_basis: "unladen"
+  airbags: 6
+  brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/4d143-20261116_nexon-ev-spec-sheet-a4_compressed.pdf"
+  price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/nexon-k3-ev"
+  image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-listing.webp"
+  warranty: *tata_ev_warranty
+  specifications:
+    Performance:
+      <<: &nexon_k3_performance
+        Motor: "Permanent magnet synchronous AC"
+        Torque: "215 Nm"
+        0–100 km/h: "8.9 s"
+        Drive modes: "Eco, City and Sport"
+        Certified range: "489 km (MIDC Parts 1 and 2)"
+        Tata C75 range: "350–375 km"
+      Motor power: "106 kW"
+    Battery and charging:
+      <<: &nexon_k3_charging
+        Battery cooling: "Liquid cooled"
+        DC charging connector: "CCS2"
+        DC charging time: "About 40 min (10–80% at 60 kW)"
+        AC charging time: "About 6 hr 36 min (10–100% at 7.2 kW)"
+      Included charger: "3.3 kW AC wall box"
+    Dimensions and capacity: &nexon_k3_dimensions
+      Length × width × height: "3,995 × 1,802 × 1,625 mm"
+      Wheelbase: "2,498 mm"
+      Boot capacity: "350 L"
+    Chassis: &nexon_k3_chassis
+      Front suspension: "Independent MacPherson struts with coil springs"
+      Rear suspension: "Twist beam with dual-path struts"
+      Brakes: "Front and rear discs"
+      Tyres: "215/60 R16"
+  variants:
+    - spec: "Empowered + 45"
+      price: 5099000
+      range_km: 325
+      range_cycle: "Nepal in-market testing"
+      battery_kwh: 45
+      ground_clearance_mm: 190
+      ground_clearance_basis: "unladen"
+      airbags: 6
+      specifications:
+        Performance:
+          <<: *nexon_k3_performance
+          Motor power: "98 kW"
+        Battery and charging:
+          <<: *nexon_k3_charging
+          Included charger: "7.2 kW AC wall box"
+        Dimensions and capacity: *nexon_k3_dimensions
+        Chassis: *nexon_k3_chassis
+  colours:
+    - name: "Empowered Oxide"
+      hex: "#cecfc8"
+    - name: "Pristine White"
+      hex: "#f4f4f4"
+    - name: "Daytona Grey"
+      hex: "#5c6263"
+    - name: "Ocean Blue"
+      hex: "#3693a1"
+    - name: "Pure Grey"
+      hex: "#656565"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev.webp"
+    - angle: "Front view"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-front-view.webp"
+    - angle: "Rear view"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-rear-view.webp"
+    - angle: "Rear lightbar"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-rear-lightbar.webp"
+    - angle: "Side profile and wheels"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-side-profile-and-wheels.webp"
+    - angle: "Blue front three-quarter view"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-blue-front-three-quarter-view.webp"
+    - angle: "Teal front three-quarter view"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-teal-front-three-quarter-view.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-rear-three-quarter-view.webp"
+    - angle: "Front three-quarter view by a concrete wall"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-front-three-quarter-view-by-a-concrete-wall.webp"
+    - angle: "Right-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-right-hand-drive-dashboard.webp"
+    - angle: "Open boot"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-open-boot.webp"
+    - angle: "Infotainment display"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-infotainment-display.webp"
+    - angle: "Digital instrument cluster"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-digital-instrument-cluster.webp"
+    - angle: "Surround-view camera display"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-surround-view-camera-display.webp"
+    - angle: "Rear bench"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-rear-bench.webp"
+    - angle: "Sunroof"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-sunroof.webp"
+    - angle: "Wireless charging tray"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-wireless-charging-tray.webp"
+    - angle: "Regenerative braking paddle"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-regenerative-braking-paddle.webp"
+    - angle: "Centre console controls"
+      image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-gallery-centre-console-controls.webp"
+
+- id: "tata-curvv-ev"
+  name: "Tata Curvv.ev"
+  brand: "Tata"
+  model: "Curvv.ev"
+  spec: "Empowered + A 55"
+  body_type: "SUV"
+  price: 5899000
+  range_km: 380
+  range_cycle: "Nepal in-market testing"
+  battery_kwh: 55
+  ground_clearance_mm: 186
+  ground_clearance_basis: "unladen"
+  airbags: 6
+  brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/56442-20250218_curvv_web-vertical-brochure_9-x-16_inch_revised_reduce-compressed.pdf"
+  price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/curvv-ev"
+  image: "/assets/images/vehicle-photos/tata-curvv-ev-listing.webp"
+  warranty: *tata_ev_warranty
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "98 kW"
+      Torque: "215 Nm"
+      0–100 km/h: "8.6 s"
+      Drive modes: "Eco, City and Sport"
+      Tata C75 range: "400–425 km"
+    Battery and charging:
+      Battery cooling: "Liquid cooled"
+      Included charger: "7.2 kW AC wall box"
+      DC charging connector: "CCS2"
+      DC charging time: "About 40 min (10–80% on a 70 kW or faster charger)"
+      AC charging time: "About 7.9 hr (10–100% at 7.2 kW)"
+      Vehicle-to-load: "3.3 kVA"
+      Vehicle-to-vehicle: "5 kVA"
+    Dimensions and capacity:
+      Length × width × height: "4,310 × 1,810 × 1,637 mm"
+      Wheelbase: "2,560 mm"
+      Boot capacity: "500 L"
+    Chassis:
+      Front suspension: "Independent MacPherson struts with coil springs"
+      Rear suspension: "Twist beam with dual-path struts"
+      Brakes: "Front and rear discs with i-VBAC"
+      Tyres: "215/55 R18"
+  colours:
+    - name: "Virtual Sunrise"
+      hex: "#8391b5"
+    - name: "Empowered Oxide"
+      hex: "#cecfc8"
+    - name: "Flame Red"
+      hex: "#e00004"
+    - name: "Pristine White"
+      hex: "#f4f4f4"
+    - name: "Pure Grey"
+      hex: "#656565"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-side-profile.webp"
+    - angle: "High-angle exterior view"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-high-angle-exterior-view.webp"
+    - angle: "Front lighting detail"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-front-lighting-detail.webp"
+    - angle: "Rear view"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-rear-view.webp"
+    - angle: "Steering wheel and displays"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-steering-wheel-and-displays.webp"
+    - angle: "Flush door handle"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-flush-door-handle.webp"
+    - angle: "Front wheel and bumper"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-front-wheel-and-bumper.webp"
+    - angle: "Front view"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-front-view.webp"
+    - angle: "Open boot"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-open-boot.webp"
+    - angle: "Panoramic sunroof"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-panoramic-sunroof.webp"
+    - angle: "Infotainment display"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-infotainment-display.webp"
+    - angle: "Exterior views on the road"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-exterior-views-on-the-road.webp"
+    - angle: "Rear three-quarter view with open boot"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-rear-three-quarter-view-with-open-boot.webp"
+    - angle: "Rear-view mirror and overhead controls"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-rear-view-mirror-and-overhead-controls.webp"
+    - angle: "Centre console"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-centre-console.webp"
+    - angle: "Front seats"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-front-seats.webp"
+    - angle: "Rear bench"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-rear-bench.webp"
+    - angle: "Glovebox storage"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-glovebox-storage.webp"
+    - angle: "Aero alloy wheel"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-aero-alloy-wheel.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-rear-three-quarter-view.webp"
+    - angle: "Exterior at a charging point"
+      image: "/assets/images/vehicle-photos/tata-curvv-ev-gallery-exterior-at-a-charging-point.webp"
+
+- id: "dongfeng-nammi-box"
+  name: "Dongfeng Nammi Box"
+  brand: "Dongfeng"
+  model: "Nammi Box"
+  spec: "Box E2 330"
+  # Nepal automotive coverage reports this clearance: https://www.en.meroauto.com/dongfeng-nammi-box-e2-starts-at-under-rs-3-million-in-nepal/
+  ground_clearance_mm: 176
+  body_type: "Hatchback"
+  price: 3099000
+  price_source: "https://dongfengnepal.com/nammi-box/"
+  range_km: 237
+  range_cycle: "WLTP"
+  battery_kwh: 31.4
+  seats: 5
+  airbags: 6
+  brochure: "https://dongfengnepal.com/wp-content/uploads/2026/08/Nammi-Nada-version-R2.pdf"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "49.5 kW"
+      CLTC range: "330 km"
+      Drive modes: "Normal, Eco and Sport"
+    Battery: &nammi_box_battery
+      Chemistry: "Lithium iron phosphate (LFP)"
+    Dimensions and capacity: &nammi_box_dimensions
+      Length × width × height: "4,020 × 1,810 × 1,570 mm"
+      Wheelbase: "2,660 mm"
+      Doors: "5"
+    Chassis: &nammi_box_chassis
+      Front suspension: "Independent MacPherson"
+      Rear suspension: "Semi-independent torsion beam"
+      Brakes: "Front and rear discs"
+      Wheels: "17-inch alloys"
+      Parking brake: "Electronic parking brake with auto hold"
+    Safety and assistance: &nammi_box_safety
+      Parking aids: "Rear parking sensors, rear-view camera and 360-degree camera"
+      Cruise control: "Standard"
+      Tyre pressure monitoring: "Direct TPMS"
+      Child seat anchors: "ISOFIX"
+      Stability and braking: "ABS with EBD, ESC, traction control, hill-start assist and brake assist"
+    Cabin and equipment: &nammi_box_cabin
+      Displays: "5-inch instrument cluster and 12.8-inch infotainment screen"
+      Connectivity: "Apple CarPlay, Bluetooth and wireless phone charging"
+      Audio: "4 speakers"
+      Climate control: "Automatic air conditioning"
+      Upholstery: "Leatherette"
+      Driver seat: "Power adjustment, heating, ventilation and position memory"
+      Front passenger seat: "Fully reclining rest mode"
+      Access: "Frameless doors, powered flush handles and keyless entry"
+      Mirrors: "Heated, power adjustable and power folding"
+    Nepal pricing: &nammi_box_pricing
+      Paint surcharge: "NPR 50,000 for silver and two-tone colours"
+  variants:
+    - spec: "Box E2 430"
+      ground_clearance_mm: 176
+      price: 3299000
+      range_km: 317
+      range_cycle: "WLTP"
+      battery_kwh: 42.3
+      seats: 5
+      airbags: 6
+      specifications:
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "49.5 kW"
+          CLTC range: "430 km"
+          Drive modes: "Normal, Eco and Sport"
+        Battery: *nammi_box_battery
+        Dimensions and capacity: *nammi_box_dimensions
+        Chassis: *nammi_box_chassis
+        Safety and assistance: *nammi_box_safety
+        Cabin and equipment: *nammi_box_cabin
+        Nepal pricing: *nammi_box_pricing
+  image: "/assets/images/vehicle-photos/dongfeng-nammi-box-listing.webp"
+  studio_colours: true
+  # Paint names are from the Dongfeng Nepal model page.
+  colours:
+    - name: "White"
+      hex: "#ffffff"
+    - name: "Silver"
+      hex: "#eceae8"
+    - name: "Blue"
+      hex: "#a1bed2"
+    - name: "Green"
+      hex: "#afbf1a"
+    - name: "Red + White Roof"
+      hex: "linear-gradient(135deg, #f14f4c 50%, #ffffff 50%)"
+    - name: "Pink + White Roof"
+      hex: "linear-gradient(135deg, #f1d0d7 50%, #ffffff 50%)"
+    - name: "Purple + White Roof"
+      hex: "linear-gradient(135deg, #a888b8 50%, #ffffff 50%)"
+    - name: "Blue + White Roof"
+      hex: "linear-gradient(135deg, #a1bed2 50%, #ffffff 50%)"
+    - name: "Green + White Roof"
+      hex: "linear-gradient(135deg, #afbf1a 50%, #ffffff 50%)"
+  # Additional right-hand-drive detail images are from dongfengmotors.co.za/box.html.
+  gallery:
+    - angle: "White exterior in the studio"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-listing.webp"
+    - angle: "Red exterior on a city street"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-red-exterior-on-a-city-street.webp"
+    - angle: "LED headlight"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-led-headlight.webp"
+    - angle: "Frameless door"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-frameless-door.webp"
+    - angle: "Flush door handle"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-flush-door-handle.webp"
+    - angle: "Cabin from the rear seats"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-cabin-from-the-rear-seats.webp"
+    - angle: "Right-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-right-hand-drive-dashboard.webp"
+    - angle: "Infotainment display"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-infotainment-display.webp"
+    - angle: "Passenger-side dash storage"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-passenger-side-dash-storage.webp"
+    - angle: "Wireless charging tray"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-wireless-charging-tray.webp"
+    - angle: "Front seats and centre console"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-front-seats-and-centre-console.webp"
+    - angle: "Front passenger seat detail"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-box-gallery-front-passenger-seat-detail.webp"
+
+- id: "dongfeng-nammi-vigo"
+  name: "Dongfeng Nammi Vigo"
+  brand: "Dongfeng"
+  model: "Nammi Vigo"
+  spec: "E2"
+  body_type: "SUV"
+  price: 3799000
+  price_source: "https://dongfengnepal.com/nammi-vigo/"
+  range_km: 350
+  range_cycle: "WLTP"
+  battery_kwh: 51.87
+  ground_clearance_mm: 190
+  seats: 5
+  airbags: 6
+  brochure: "https://dongfengnepal.com/wp-content/uploads/2026/08/Vigo-Broucher-V8.pdf"
+  warranty:
+    - "Extended battery and motor warranty of 11 years or 250,000 km, whichever comes first."
+  specifications:
+    Performance: &nammi_vigo_performance
+      Motor: "Permanent magnet synchronous"
+      Motor power: "99 kW"
+      Drive modes: "Comfort, Eco and Sport"
+    Battery and charging: &nammi_vigo_charging
+      Chemistry: "Lithium iron phosphate (LFP)"
+      DC charging power: "Up to 167 kW with a liquid-cooled charger rated above 500 A"
+      DC charging time: "18 minutes to 80% (starting charge unspecified)"
+    Dimensions and capacity: &nammi_vigo_dimensions
+      Length × width × height: "4,306 × 1,868 × 1,654 mm"
+      Wheelbase: "2,715 mm"
+      Boot capacity: "572 L"
+    Chassis:
+      Front suspension: "Independent MacPherson"
+      Rear suspension: "Torsion beam"
+      Brakes: "Front and rear discs"
+      Wheels: "17-inch alloys"
+      Tyres: "215/60 R17"
+      Parking brake: "Electronic parking brake with auto hold"
+    Safety and assistance: &nammi_vigo_safety
+      Driver assistance: "Level 2 ADAS with adaptive cruise control, automatic emergency braking and lane keeping"
+      Parking aids: "Front and rear radar and a 360-degree camera"
+      Tyre pressure monitoring: "TPMS"
+      Child seat anchors: "ISOFIX"
+      Stability and braking: "ABS with EBD, ESC, traction control, hill-start assist and brake assist"
+    Cabin and equipment: &nammi_vigo_cabin
+      Displays: "8.88-inch instrument cluster and 12.8-inch infotainment screen"
+      Connectivity: "Apple CarPlay, Bluetooth and wireless phone charging"
+      Audio: "6 speakers and an exterior audio system"
+      Driver seat: "Heating, ventilation and position memory"
+      Storage access: "Split tailgate"
+      Climate control: "Rear air vents"
+  variants:
+    - spec: "E2+"
+      price: 4399000
+      range_km: 350
+      range_cycle: "WLTP"
+      battery_kwh: 51.87
+      ground_clearance_mm: 190
+      seats: 5
+      airbags: 6
+      specifications:
+        Performance: *nammi_vigo_performance
+        Battery and charging: *nammi_vigo_charging
+        Dimensions and capacity: *nammi_vigo_dimensions
+        Chassis:
+          Front suspension: "Independent MacPherson"
+          Rear suspension: "Torsion beam"
+          Brakes: "Front and rear discs"
+          Wheels: "18-inch alloys"
+          Parking brake: "Electronic parking brake with auto hold"
+        Safety and assistance: *nammi_vigo_safety
+        Cabin and equipment: *nammi_vigo_cabin
+        E2+ equipment:
+          Roof: "Moonroof"
+  image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-orange-exterior-at-sunset.webp"
+  card_image_position: "12% 50%"
+  colours:
+    - name: "Fuguang Orange"
+      hex: "#e15931"
+    - name: "Wild Green"
+      hex: "#889765"
+    - name: "Oil-colored Yellow"
+      hex: "#d2cab7"
+    - name: "Trending White"
+      hex: "#f4f3f1"
+    - name: "Starfleece"
+      hex: "#b9baba"
+    - name: "Black"
+      hex: "#232427"
+      # Nepal brochure swatch, illustrated with the Dongfeng South Africa brochure photo.
+  gallery:
+    - angle: "Orange exterior at sunset"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-orange-exterior-at-sunset.webp"
+    - angle: "Beach scene with the tailgate open"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-beach-scene-with-the-tailgate-open.webp"
+    - angle: "Rear LED lights"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-rear-led-lights.webp"
+    - angle: "Side mirror"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-side-mirror.webp"
+    - angle: "Recessed door handle"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-recessed-door-handle.webp"
+    - angle: "Front alloy wheel and headlight"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-front-alloy-wheel-and-headlight.webp"
+    - angle: "Cabin with the front seats reclined"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-cabin-with-the-front-seats-reclined.webp"
+    - angle: "Cabin and infotainment display"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-cabin-and-infotainment-display.webp"
+    - angle: "Folded rear seats and cargo area"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-folded-rear-seats-and-cargo-area.webp"
+    - angle: "View through the open tailgate"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-view-through-the-open-tailgate.webp"
+    - angle: "Exterior viewed from above"
+      image: "/assets/images/vehicle-photos/dongfeng-nammi-vigo-gallery-exterior-viewed-from-above.webp"
+
+- id: "geely-ex5"
+  name: "Geely EX5"
+  brand: "Geely"
+  model: "EX5"
+  spec: "Pro"
+  body_type: "SUV"
+  price: 6199000
+  price_source: "https://www.lrrmotors.com/geely"
+  range_km: 430
+  range_cycle: "WLTP"
+  battery_kwh: 60.22
+  drive_type: "FWD"
+  ground_clearance_mm: 180
+  ground_clearance_basis: "laden and unladen"
+  seats: 5
+  airbags: 6
+  brochure: "https://cdnc.heyzine.com/files/uploaded/53a222b2f87c4343dc8b6ea2f39c19761c5e96de.pdf"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "160 kW"
+      Torque: "320 Nm"
+      0–100 km/h: "6.9 s"
+      Top speed: "175 km/h"
+      Drive modes: "Eco, Normal and Sport"
+    Battery and charging: &geely_ex5_charging
+      Chemistry: "Lithium iron phosphate (LFP)"
+      AC charging time: "6.1 hours (10–100%)"
+      DC charging time: "20 minutes (30–80%)"
+      Power supply: "Vehicle-to-load (V2L) and vehicle-to-vehicle (V2V)"
+    Dimensions and capacity:
+      Length × width × height: "4,615 × 1,901 × 1,670 mm"
+      Wheelbase: "2,750 mm"
+      Turning radius: "5.4 m"
+      Boot capacity: "461–1,877 L"
+      Kerb weight: "1,715 kg"
+    Chassis:
+      Front suspension: "MacPherson struts"
+      Rear suspension: "Multi-link"
+      Brakes: "Ventilated front and solid rear discs"
+      Wheels: "18-inch alloys"
+      Parking brake: "Electronic parking brake with auto hold"
+    Safety and assistance:
+      Cruise control: "Standard"
+      Tyre pressure monitoring: "Digital TPMS"
+      Stability and braking: "ABS, ESC, traction control, anti-roll protection, hill-start assist and hill descent control"
+    Cabin and equipment:
+      Displays: "10.2-inch instrument cluster and 15.4-inch Flyme Auto touchscreen"
+      Connectivity: "Smartphone connection, Bluetooth, USB-A, USB-C and wireless phone charging"
+      Audio: "6 speakers"
+      Climate control: "Automatic air conditioning with heat pump and rear vents"
+      Front seats: "Power adjustment, ventilation and fold-flat backrests"
+      Rear seats: "Split-folding rear seats with adjustable backrests and an under-seat drawer"
+      Upholstery colours: "Dark Blue"
+  variants:
+    - spec: "Max"
+      price: 7299000
+      range_km: 425
+      range_cycle: "WLTP"
+      battery_kwh: 60.22
+      drive_type: "FWD"
+      ground_clearance_mm: 180
+      ground_clearance_basis: "laden and unladen"
+      seats: 5
+      airbags: 6
+      specifications:
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "160 kW"
+          Torque: "320 Nm"
+          0–100 km/h: "7.1 s"
+          Top speed: "175 km/h"
+          Drive modes: "Eco, Normal and Sport"
+        Battery and charging: *geely_ex5_charging
+        Dimensions and capacity:
+          Length × width × height: "4,615 × 1,901 × 1,670 mm"
+          Wheelbase: "2,750 mm"
+          Turning radius: "5.4 m"
+          Boot capacity: "461–1,877 L"
+          Kerb weight: "1,765 kg"
+        Chassis:
+          Front suspension: "MacPherson struts"
+          Rear suspension: "Multi-link"
+          Brakes: "Ventilated front and solid rear discs"
+          Wheels: "19-inch alloys"
+          Parking brake: "Electronic parking brake with auto hold"
+        Safety and assistance:
+          Driver assistance: "Adaptive and intelligent cruise control, automatic emergency braking, lane keeping and blind-spot detection"
+          Cross-traffic assistance: "Rear cross-traffic alert and braking"
+          Parking aids: "Front parking sensors and a 360-degree camera with transparent chassis view"
+          Tyre pressure monitoring: "Digital TPMS"
+          Stability and braking: "ABS, ESC, traction control, anti-roll protection, hill-start assist and hill descent control"
+        Cabin and equipment:
+          Displays: "10.2-inch instrument cluster, 15.4-inch Flyme Auto touchscreen and 13.8-inch head-up display"
+          Connectivity: "Smartphone connection, Bluetooth, USB-A, USB-C and wireless phone charging"
+          Audio: "16-speaker Flyme Sound"
+          Climate control: "Automatic air conditioning with heat pump and rear vents"
+          Front seats: "Power adjustment, ventilation and memory settings"
+          Front passenger seat: "Fold-flat backrest and power leg support"
+          Rear seats: "Split-folding rear seats with adjustable backrests and an under-seat drawer"
+          Upholstery colours: "Dark Blue"
+          Ambient lighting: "256 colours"
+          Roof: "Powered panoramic sunroof with power sunshade"
+          Tailgate: "Powered"
+  image: "/assets/images/vehicle-photos/geely-ex5-gallery-front-three-quarter-studio-view.webp"
+  studio_colours: true
+  # Paint names follow the Nepal brochure.
+  colours:
+    - name: "Turquoise Green"
+      hex: "#37676e"
+    - name: "Moonlight Silver"
+      hex: "#a8b7c3"
+    - name: "Frost Grey"
+      hex: "#626770"
+    - name: "Carbon Black"
+      hex: "#23252a"
+    - name: "Snowy White"
+      hex: "#f4f4f3"
+  # Images from LRR Motors and Geely Auto Global.
+  gallery:
+    - angle: "Front three-quarter studio view"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-front-three-quarter-studio-view.webp"
+    - angle: "Turquoise EX5 on a coastal road"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-turquoise-ex5-on-a-coastal-road.webp"
+    - angle: "Front view outdoors"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-front-view-outdoors.webp"
+    - angle: "Turquoise EX5 in a courtyard"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-turquoise-ex5-in-a-courtyard.webp"
+    - angle: "Side profile at a charging station"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-side-profile-at-a-charging-station.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-rear-three-quarter-view.webp"
+    - angle: "Overhead view and panoramic roof"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-overhead-view-and-panoramic-roof.webp"
+    - angle: "Front alloy wheel"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-front-alloy-wheel.webp"
+    - angle: "Retractable door handle"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-retractable-door-handle.webp"
+    - angle: "Folding side mirror"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-folding-side-mirror.webp"
+    - angle: "LED headlights"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-led-headlights.webp"
+    - angle: "Rear LED light bar"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-rear-led-light-bar.webp"
+    - angle: "Rear tailgate opening"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-rear-tailgate-opening.webp"
+    - angle: "Right-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-right-hand-drive-dashboard.webp"
+    - angle: "Front seats and centre console"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-front-seats-and-centre-console.webp"
+    - angle: "Panoramic roof from inside"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-panoramic-roof-from-inside.webp"
+    - angle: "Centre console storage"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-centre-console-storage.webp"
+    - angle: "Rotary console control"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-rotary-console-control.webp"
+    - angle: "Cargo area with a rear seat folded"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-cargo-area-with-a-rear-seat-folded.webp"
+    - angle: "Rear door storage"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-rear-door-storage.webp"
+    - angle: "Storage below the centre console"
+      image: "/assets/images/vehicle-photos/geely-ex5-gallery-storage-below-the-centre-console.webp"
+
+- id: "hyundai-creta-electric"
+  name: "Hyundai Creta Electric"
+  brand: "Hyundai"
+  model: "Creta Electric"
+  spec: "Executive Tech (AT)"
+  body_type: "SUV"
+  price: 6096000
+  price_source: "https://www.laxmihyundai.com/price-list"
+  range_km: 390
+  range_cycle: "MIDC Parts 1 and 2"
+  battery_kwh: 42
+  ground_clearance_mm: 200
+  brochure: "https://www.laxmihyundai.com/storage/files/1/brochure/Creta-Electric-Brochure.pdf"
+  warranty:
+    - "High-voltage battery: 8 years or 1,60,000 km."
+  specifications:
+    Performance:
+      Motor: "Interior permanent magnet synchronous"
+      Motor power: "99 kW"
+      Transmission: "Single-speed reduction gear"
+      Drive modes: "Eco, Normal and Sport"
+    Battery and charging:
+      Battery: "Liquid-cooled lithium-ion NMC"
+      Charging standard: "CCS2"
+      AC charging time: "About 4 hours (10–100% at 11 kW)"
+      DC charging time: "About 58 minutes (10–80% at 50 kW)"
+    Dimensions and capacity:
+      Length × width × height: "4,340 × 1,790 × 1,655 mm (height with roof rails)"
+      Wheelbase: "2,610 mm"
+    Chassis:
+      Front suspension: "MacPherson struts with coil springs"
+      Rear suspension: "Coupled torsion-beam axle"
+      Brakes: "Front and rear discs"
+      Tyres: "215/60 R17"
+      Spare wheel: "Full-size 17-inch steel wheel"
+    Nepal variant:
+      Source note: "The November 2026 price list names the Executive Tech (AT). The brochure documents the 99 kW, 42 kWh powertrain and has a separate equipment matrix for Executive, Smart (O) and Premium +."
+  image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-front-three-quarter-view-beside-a-modern-building.webp"
+  # Paint names are from the Nepal brochure.
+  colours:
+    - name: "Ocean Blue"
+      hex: "#9ab9c9"
+    - name: "Atlas White"
+      hex: "#e3e3e3"
+    - name: "Fiery Red"
+      hex: "#8e1919"
+    - name: "Starry Night"
+      hex: "#36435d"
+    - name: "Abyss Black"
+      hex: "#231f20"
+    - name: "Ocean Blue Matte"
+      hex: "#9ab9c9"
+    - name: "Titan Grey Matte"
+      hex: "#939394"
+    - name: "Robust Emerald Matte"
+      hex: "#2a3a21"
+  gallery:
+    - angle: "Front three-quarter view beside a modern building"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-front-three-quarter-view-beside-a-modern-building.webp"
+    - angle: "Front exterior beside a wall charger"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-front-exterior-beside-a-wall-charger.webp"
+    - angle: "Side profile near a cabin"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-side-profile-near-a-cabin.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-rear-three-quarter-view.webp"
+    - angle: "Straight rear view"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-straight-rear-view.webp"
+    - angle: "Driving on an unpaved road"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-driving-on-an-unpaved-road.webp"
+    - angle: "Front charging port"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-front-charging-port.webp"
+    - angle: "Right-hand-drive dashboard"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-right-hand-drive-dashboard.webp"
+    - angle: "Digital instrument and infotainment displays"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-digital-instrument-and-infotainment-displays.webp"
+    - angle: "Side cutaway showing both seating rows"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-side-cutaway-showing-both-seating-rows.webp"
+    - angle: "Charging in a covered garage"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-charging-in-a-covered-garage.webp"
+    - angle: "Creta Electric at a campsite"
+      image: "/assets/images/vehicle-photos/hyundai-creta-electric-gallery-creta-electric-at-a-campsite.webp"
+
+- id: "hyundai-kona-electric"
+  name: "Hyundai Kona Electric"
+  brand: "Hyundai"
+  model: "Kona Electric"
+  spec: "GL"
+  # https://laxmihyundai.com/laravel-filemanager/files/1/Kona%20Brochure%20Print%20file_21x59cm_Low1_compressed.pdf#page=1
+  ground_clearance_mm: 158
+  body_type: "SUV"
+  price: 5996000
+  price_source: "https://www.laxmihyundai.com/price-list"
+  range_km: 305
+  range_cycle: "Cycle unspecified"
+  battery_kwh: 39.2
+  brochure: "https://www.laxmihyundai.com/storage/files/1/Kona/kona.pdf"
+  warranty:
+    - "High-voltage battery: 8 years."
+  specifications: &hyundai_kona_electric_specs
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "100 kW"
+      Torque: "395 Nm"
+      Transmission: "Single-speed reduction gear"
+      Regenerative braking: "Adjustable using steering-wheel paddles"
+    Battery and charging:
+      Battery: "Lithium-ion polymer"
+      Charging: "7-pin AC and DC fast charging"
+      Brochure efficiency: "15.0 kWh/100 km"
+    Dimensions and capacity:
+      Length × width × height: "4,205 × 1,800 × 1,555 mm"
+      Height with roof rack: "1,570 mm"
+      Wheelbase: "2,600 mm"
+    Chassis:
+      Front suspension: "MacPherson struts"
+      Rear suspension: "Multi-link"
+      Brakes: "Ventilated front and solid rear discs"
+      Tyres: "215/55 R17"
+    Nepal variants:
+      Source note: "The distributor brochure shows one 39.2 kWh specification. The price list shows GL and GLS with the same motor output."
+  variants:
+    - spec: "GLS"
+      ground_clearance_mm: 158
+      price: 6496000
+      range_km: 305
+      range_cycle: "Cycle unspecified"
+      battery_kwh: 39.2
+      specifications: *hyundai_kona_electric_specs
+  image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-front-three-quarter-view-on-the-coast.webp"
+  card_image_position: "62% 50%"
+  studio_colours: true
+  # The gallery uses Hyundai UK press photos.
+  colours:
+    - name: "Atlas White"
+      hex: "#eeeef0"
+    - name: "Cyber Gray"
+      hex: "#a3a3a4"
+    - name: "Phantom Black"
+      hex: "#222426"
+    - name: "Mirage Green"
+      hex: "#343f3d"
+    - name: "Galactic Gray"
+      hex: "#62666c"
+    - name: "Ultimate Red Metallic"
+      hex: "#b42430"
+  gallery:
+    - angle: "Front three-quarter view on the coast"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-front-three-quarter-view-on-the-coast.webp"
+    - angle: "Rear three-quarter view on the coast"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-rear-three-quarter-view-on-the-coast.webp"
+    - angle: "Exterior on a city street"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-exterior-on-a-city-street.webp"
+    - angle: "Exterior beside a charging station"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-exterior-beside-a-charging-station.webp"
+    - angle: "Rear three-quarter studio view"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-rear-three-quarter-studio-view.webp"
+    - angle: "Front three-quarter view at dusk"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-front-three-quarter-view-at-dusk.webp"
+    - angle: "Front charging inlet"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-front-charging-inlet.webp"
+    - angle: "Right-hand-drive cabin and centre console"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-right-hand-drive-cabin-and-centre-console.webp"
+    - angle: "Driver’s view of the dashboard"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-driver-s-view-of-the-dashboard.webp"
+    - angle: "Electronic parking brake controls"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-electronic-parking-brake-controls.webp"
+    - angle: "Push-button gear selector"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-push-button-gear-selector.webp"
+    - angle: "Digital instrument cluster"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-digital-instrument-cluster.webp"
+    - angle: "Infotainment touchscreen"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-infotainment-touchscreen.webp"
+    - angle: "Wireless phone charging tray"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-wireless-phone-charging-tray.webp"
+    - angle: "Under the bonnet"
+      image: "/assets/images/vehicle-photos/hyundai-kona-electric-gallery-under-the-bonnet.webp"
+
+- id: "hyundai-ioniq-5"
+  name: "Hyundai IONIQ 5"
+  brand: "Hyundai"
+  model: "IONIQ 5"
+  spec: "GLS Vision Roof"
+  # https://www.laxmihyundai.com/electric/ioniq-5-electric/specification
+  ground_clearance_mm: 160
+  body_type: "SUV"
+  price: 10396000
+  price_source: "https://www.laxmihyundai.com/price-list"
+  range_km: 375
+  range_cycle: "Cycle unspecified"
+  battery_kwh: 58.9
+  brochure: "https://www.laxmihyundai.com/storage/files/1/ioniq-5/IONIQ%205%20Brochure.pdf"
+  source: "https://www.laxmihyundai.com/cars/ioniq-5-electric/highlights"
+  warranty:
+    - "High-voltage battery: 8 years."
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "124.9 kW (125 kW rounded in the brochure)"
+      Torque: "350 Nm"
+    Dimensions and capacity:
+      Length × width × height: "4,635 × 2,152 × 1,605 mm (width includes mirrors)"
+      Wheelbase: "3,000 mm"
+      Front and rear track: "1,638 mm front and 1,647 mm rear"
+    Chassis:
+      Front suspension: "MacPherson struts"
+      Rear suspension: "Five-link"
+      Brakes: "Ventilated front and solid rear discs"
+      Tyres: "235/55 R19"
+    Cabin and equipment:
+      Roof: "Vision Roof"
+      Smartphone integration: "Apple CarPlay and Android Auto"
+      Lighting: "Pixel-design headlamps and tail lamps"
+  image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-exterior-beside-a-brick-building.webp"
+  # Paint names are from the Nepal brochure.
+  colours:
+    - name: "Gravity Gold Matte"
+      hex: "#ac9e89"
+    - name: "Atlas White"
+      hex: "#efefee"
+    - name: "Cyber Gray Metallic"
+      hex: "#a6a8a7"
+    - name: "Galactic Gray Metallic"
+      hex: "#6d6d6c"
+    - name: "Phantom Black Pearl"
+      hex: "#252323"
+    - name: "Shooting Star Gray Matte"
+      hex: "#535660"
+    - name: "Mystic Olive Green Pearl"
+      hex: "#57584e"
+    - name: "Digital Teal Green Pearl"
+      hex: "#385556"
+    - name: "Lucid Blue Pearl"
+      hex: "#5c7486"
+  gallery:
+    - angle: "Front three-quarter showroom view"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-front-three-quarter-showroom-view.webp"
+    - angle: "Exterior beside a brick building"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-exterior-beside-a-brick-building.webp"
+    - angle: "Driving through a desert landscape"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-driving-through-a-desert-landscape.webp"
+    - angle: "Rear view in Digital Teal Green"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-rear-view-in-digital-teal-green.webp"
+    - angle: "Rear pixel light detail"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-rear-pixel-light-detail.webp"
+    - angle: "Rear three-quarter view on the road"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-rear-three-quarter-view-on-the-road.webp"
+    - angle: "Front three-quarter view on a country road"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-front-three-quarter-view-on-a-country-road.webp"
+    - angle: "Side profile beside a lake"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-side-profile-beside-a-lake.webp"
+    - angle: "Charging cable connected to the rear inlet"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-charging-cable-connected-to-the-rear-inlet.webp"
+    - angle: "Digital instrument cluster behind the steering wheel"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-digital-instrument-cluster-behind-the-steering-wheel.webp"
+    - angle: "Flush exterior door handles"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-flush-exterior-door-handles.webp"
+    - angle: "Cabin and dual displays"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-cabin-and-dual-displays.webp"
+    - angle: "Driver and infotainment screens"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-driver-and-infotainment-screens.webp"
+    - angle: "Vision Roof from inside"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-vision-roof-from-inside.webp"
+    - angle: "Rear passenger seating"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-rear-passenger-seating.webp"
+    - angle: "Cabin viewed through the open tailgate"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-cabin-viewed-through-the-open-tailgate.webp"
+    - angle: "Tailgate and cargo opening"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-tailgate-and-cargo-opening.webp"
+    - angle: "Front pixel headlamps at night"
+      image: "/assets/images/vehicle-photos/hyundai-ioniq-5-gallery-front-pixel-headlamps-at-night.webp"
+
+- id: "kaiyi-e-qute-02"
+  name: "Kaiyi e-Qute 02"
+  brand: "Kaiyi"
+  model: "e-Qute 02"
+  spec: "28.08 kWh"
+  # Nepal automotive coverage reports this clearance: https://www.nepaldrives.com/kaiyi-e-qute-02-ev-price-in-nepal
+  ground_clearance_mm: 165
+  body_type: "Hatchback"
+  price: 2296000
+  price_source: "https://www.kaiyi-go.com/#equte-02"
+  range_km: 301
+  range_cycle: "CLTC"
+  battery_kwh: 28.08
+  drive_type: "FWD"
+  airbags: 2
+  brochure: "https://www.kaiyi-go.com/KAIYI%20q2.pdf"
+  source: "https://www.kaiyi-go.com/"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "40 kW (Nepal distributor listing)"
+      Torque: "110 Nm"
+      Drive modes: "Sport and Eco"
+      Regenerative braking: "Kinetic energy recovery"
+    Battery:
+      Battery: "CATL lithium iron phosphate (LFP)"
+    Dimensions and capacity:
+      Length × width × height: "3,345 × 1,685 × 1,605 mm"
+      Wheelbase: "2,160 mm in the specification table, 2,150 mm in the brochure diagram"
+      Front and rear track: "1,460 mm front and 1,456 mm rear"
+    Chassis:
+      Steering: "Electric power steering"
+      Tyres: "165/65 R15"
+    Safety and assistance:
+      Braking: "ABS with electronic brakeforce distribution"
+      Parking camera: "360-degree panoramic view"
+      Child seat anchors: "ISOFIX"
+      Tyre pressure monitoring: "Low-pressure warning"
+    Cabin and equipment:
+      Displays: "6.7-inch instrument panel and 10.25-inch infotainment touchscreen"
+      Audio: "4 speakers"
+      USB ports: "One USB and one USB-C"
+      Upholstery options: "Pink or black and white, in fabric or imitation leather"
+      Access: "Keyless locking and unlocking"
+      Headlights: "LED with follow-me-home function"
+  image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-front-three-quarter-view-on-a-city-street.webp"
+  card_image_position: "65% 50%"
+  # Paint names are from the GO Automobiles brochure.
+  colours:
+    - name: "Blue"
+      hex: "#9cbfc9"
+    - name: "White"
+      hex: "#e4e4e2"
+    - name: "Pink"
+      hex: "#e3bdb9"
+  gallery:
+    - angle: "Blue exterior on a bridge"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-blue.webp"
+    - angle: "Front three-quarter view on a city street"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-front-three-quarter-view-on-a-city-street.webp"
+    - angle: "Blue exterior viewed from above"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-blue-exterior-viewed-from-above.webp"
+    - angle: "Pink exterior from the rear"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-pink.webp"
+    - angle: "White exterior in a Nepalese courtyard"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-white.webp"
+    - angle: "Blue and pink cars in the studio"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-blue-and-pink-cars-in-the-studio.webp"
+    - angle: "Straight rear view"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-straight-rear-view.webp"
+    - angle: "Side profile showing the three-door body"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-side-profile-showing-the-three-door-body.webp"
+    - angle: "Pink front seats and centre console"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-pink-front-seats-and-centre-console.webp"
+    - angle: "Pink and black dashboard trim"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-pink-and-black-dashboard-trim.webp"
+    - angle: "Black and white dashboard trim"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-black-and-white-dashboard-trim.webp"
+    - angle: "Door speaker and controls"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-02-gallery-door-speaker-and-controls.webp"
+
+- id: "kaiyi-e-qute-04"
+  name: "Kaiyi e-Qute 04"
+  brand: "Kaiyi"
+  model: "e-Qute 04"
+  spec: "28.08 kWh"
+  body_type: "Hatchback"
+  price: 2596000
+  price_source: "https://www.kaiyi-go.com/#equte-04"
+  range_km: 301
+  range_cycle: "CLTC"
+  battery_kwh: 28.08
+  ground_clearance_mm: 165
+  seats: 5
+  airbags: 2
+  brochure: "https://www.kaiyi-go.com/KAIYI%20q4.pdf"
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "40 kW"
+      Torque: "110 Nm"
+      Top speed: "100 km/h"
+      Regenerative braking: "Brake energy recovery"
+    Battery and charging:
+      Battery: "CATL lithium iron phosphate (LFP)"
+      Fast charging time: "30 minutes (30–80%)"
+      Slow charging time: "7 hours"
+      Included charging equipment: "Portable charger"
+    Dimensions and capacity:
+      Length × width × height: "3,695 × 1,685 × 1,615 mm"
+      Wheelbase: "2,500 mm"
+      Front and rear track: "1,460 mm front and 1,456 mm rear"
+    Chassis:
+      Steering: "Electric power steering"
+      Parking brake: "Electronic parking brake with auto hold"
+    Safety and assistance:
+      Parking aids: "Around-view monitor and front and rear parking radar"
+      Stability and braking: "ABS with electronic brakeforce distribution, traction control, stability control and hill-start assist"
+      Child seat anchors: "ISOFIX"
+      Tyre pressure monitoring: "TPMS"
+    Cabin and equipment:
+      Displays: "6.7-inch instrument cluster and central infotainment touchscreen"
+      Audio: "6 speakers"
+      Connectivity: "Bluetooth, Wi-Fi, EASYCON, Apple CarPlay and Android Auto"
+      USB ports: "One USB and one USB-C"
+      Front seats: "Six-way manual driver’s seat and four-way manual passenger seat"
+      Access: "Concealed electric door handles, keyless entry and push-button start"
+  image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-five-door-hatchback-beside-a-charging-station.webp"
+  card_image_position: "43% 50%"
+  colours:
+    - name: "Pink"
+      hex: "#e5c0b8"
+    - name: "White"
+      hex: "#f0f0ee"
+    - name: "Blue"
+      hex: "#9fc6ce"
+  gallery:
+    - angle: "Blue exterior beside a modern building"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-blue.webp"
+    - angle: "Pink exterior from the front"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-pink.webp"
+    - angle: "White exterior showing the five-door body"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-white.webp"
+    - angle: "Blue and pink cars side by side"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-blue-and-pink-cars-side-by-side.webp"
+    - angle: "Straight rear view"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-straight-rear-view.webp"
+    - angle: "Pink exterior and roof from above"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-pink-exterior-and-roof-from-above.webp"
+    - angle: "Headlights and front fascia"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-headlights-and-front-fascia.webp"
+    - angle: "Flush door handles"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-flush-door-handles.webp"
+    - angle: "Five-door hatchback beside a charging station"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-five-door-hatchback-beside-a-charging-station.webp"
+    - angle: "Dashboard and parking camera display"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-dashboard-and-parking-camera-display.webp"
+    - angle: "Column shifter"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-column-shifter.webp"
+    - angle: "Cabin cutaway showing both seating rows"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-cabin-cutaway-showing-both-seating-rows.webp"
+    - angle: "Cargo area with the rear seats folded"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-cargo-area-with-the-rear-seats-folded.webp"
+    - angle: "Remote key"
+      image: "/assets/images/vehicle-photos/kaiyi-e-qute-04-gallery-remote-key.webp"
+
+- id: "kaiyi-x3-pro-ev"
+  name: "Kaiyi X3 Pro EV"
+  brand: "Kaiyi"
+  model: "X3 Pro EV"
+  spec: "99 kW"
+  body_type: "SUV"
+  price: 4596000
+  price_source: "https://www.kaiyi-go.com/#x3-pro"
+  range_km: 370
+  range_cycle: "NEDC"
+  ground_clearance_mm: 183
+  brochure: "https://www.kaiyi-go.com/KAIYI%20X3%20Pro.pdf"
+  source: "https://www.kaiyi-go.com/#x3-pro"
+  specifications:
+    Performance:
+      Motor power: "99 kW"
+      Torque: "260 Nm"
+    Nepal variants:
+      Source note: "The distributor website lists the 99 kW version from NPR 45,96,000. The linked brochure covers the 120 kW Deluxe and Flagship and supplies the paint options shown."
+  variants:
+    - spec: "Deluxe (120 kW)"
+      range_km: 401
+      range_cycle: "CLTC"
+      battery_kwh: 53.6
+      ground_clearance_mm: 183
+      airbags: 2
+      warranty: &kaiyi_x3_120_warranty
+        - "High-voltage battery and EV components: 8 years or 1,50,000 km."
+      specifications:
+        Performance: &kaiyi_x3_120_performance
+          Motor: "Permanent magnet synchronous"
+          Motor power: "120 kW"
+          Torque: "260 Nm"
+          Drive modes: "Eco and Sport"
+        Battery and charging: &kaiyi_x3_120_charging
+          Battery: "CATL lithium iron phosphate (LFP)"
+          Fast charging time: "30 minutes (30–80% at normal temperature)"
+          Normal charging time: "8 hours (10–100% at room temperature)"
+        Dimensions and capacity: &kaiyi_x3_120_dimensions
+          Length × width × height: "4,443 × 1,831 × 1,646 mm"
+          Wheelbase: "2,632 mm"
+          Kerb weight: "1,620 kg"
+          Boot capacity: "360–1,100 L"
+        Chassis:
+          Wheels: "17-inch alloys"
+          Parking brake: "Electronic parking brake with auto hold"
+        Safety and assistance:
+          Parking aids: "Reverse camera and rear parking sensors"
+          Stability and braking: "ABS with electronic brakeforce distribution, brake assist, stability control, hill descent control and hill-start assist"
+          Cruise control: "Standard"
+          Child seat anchors: "ISOFIX"
+          Tyre pressure monitoring: "TPMS"
+        Cabin and equipment:
+          Displays: "7-inch instrument cluster and 10.25-inch touchscreen"
+          Audio: "4 speakers"
+          Connectivity: "Bluetooth hands-free and smartphone mirroring"
+          Upholstery: "Knitted fabric"
+          Rear seats: "60:40 split folding"
+    - spec: "Flagship (120 kW)"
+      range_km: 401
+      range_cycle: "CLTC"
+      battery_kwh: 53.6
+      ground_clearance_mm: 183
+      airbags: 4
+      warranty: *kaiyi_x3_120_warranty
+      specifications:
+        Performance: *kaiyi_x3_120_performance
+        Battery and charging: *kaiyi_x3_120_charging
+        Dimensions and capacity: *kaiyi_x3_120_dimensions
+        Chassis:
+          Wheels: "18-inch alloys"
+          Parking brake: "Electronic parking brake with auto hold"
+        Safety and assistance:
+          Parking aids: "360-degree panoramic camera, reverse camera and rear parking sensors"
+          Stability and braking: "ABS with electronic brakeforce distribution, brake assist, stability control, hill descent control and hill-start assist"
+          Cruise control: "Standard"
+          Child seat anchors: "ISOFIX"
+          Tyre pressure monitoring: "TPMS"
+        Cabin and equipment:
+          Displays: "7-inch instrument cluster and 10.25-inch touchscreen"
+          Audio: "6 speakers"
+          Connectivity: "Bluetooth hands-free, smartphone mirroring and wireless phone charging"
+          Upholstery: "Faux leather"
+          Rear seats: "60:40 split folding"
+          Roof: "Panoramic moonroof"
+  image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-front-three-quarter-view-in-motion.webp"
+  studio_colours: true
+  colours:
+    - name: "Glacier White"
+      hex: "#edeeef"
+    - name: "Silver Grey"
+      hex: "#b5b8bb"
+    - name: "Phantom Black"
+      hex: "#28292b"
+    - name: "Bloodstone Red"
+      hex: "#b22245"
+    - name: "Phantom Grey"
+      hex: "#777d84"
+    - name: "Shadow Blue Orchid"
+      hex: "#9accce"
+    - name: "Glazed Orchid"
+      hex: "#22667d"
+  gallery:
+    - angle: "Front three-quarter view in motion"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-front-three-quarter-view-in-motion.webp"
+    - angle: "Front three-quarter studio view"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-front-three-quarter-studio-view.webp"
+    - angle: "Exterior outdoors in Nepal"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-exterior-outdoors-in-nepal.webp"
+    - angle: "White exterior beside a charger"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-glacier-white.webp"
+    - angle: "Blue exterior from the front"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-blue-exterior-from-the-front.webp"
+    - angle: "Red exterior in profile"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-bloodstone-red.webp"
+    - angle: "Rear three-quarter studio view"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-rear-three-quarter-studio-view.webp"
+    - angle: "Rear lights and tailgate"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-rear-lights-and-tailgate.webp"
+    - angle: "Roof and exterior viewed from above"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-roof-and-exterior-viewed-from-above.webp"
+    - angle: "LED headlamp and closed grille"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-led-headlamp-and-closed-grille.webp"
+    - angle: "Dashboard and centre console"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-dashboard-and-centre-console.webp"
+    - angle: "Front seats"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-front-seats.webp"
+    - angle: "Gear selector and console controls"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-gear-selector-and-console-controls.webp"
+    - angle: "Battery pack and electric drive assembly"
+      image: "/assets/images/vehicle-photos/kaiyi-x3-pro-ev-gallery-battery-pack-and-electric-drive-assembly.webp"
+
+- id: "mahindra-be-6"
+  name: "Mahindra BE 6"
+  brand: "Mahindra"
+  model: "BE 6"
+  spec: "Pack One Above"
+  body_type: "SUV"
+  price: 5700000
+  price_source: "https://www.agnimahindra.com/be6.php"
+  range_km: 543
+  range_cycle: "MIDC Parts 1 and 2"
+  battery_kwh: 59
+  drive_type: "RWD"
+  ground_clearance_mm: 207
+  ground_clearance_basis: "unladen"
+  seats: 5
+  airbags: 6
+  brochure: "https://www.agnimahindra.com/assets/brochure/BE6-broucher.pdf"
+  source: "https://www.agnimahindra.com/be6.php"
+  specifications:
+    Performance: &mahindra_be6_performance
+      Motor power: "99 kW"
+      Torque: "380 Nm"
+      Drive modes: "Default, Range, Everyday, Race and Snow"
+      Regenerative braking: "Four levels and Auto, with single-pedal driving"
+    Battery and charging: &mahindra_be6_charging
+      DC fast charging: "20 minutes (20–80% on a 140 kW charger)"
+    Dimensions and capacity: &mahindra_be6_dimensions
+      Length × width × height: "4,371 × 1,907 × 1,627 mm"
+      Wheelbase: "2,775 mm"
+      Turning circle diameter: "10 m"
+      Boot capacity: "455 L"
+      Frunk capacity: "45 L"
+    Chassis: &mahindra_be6_chassis
+      Front suspension: "MacPherson i-Link independent suspension with stabiliser bar"
+      Rear suspension: "Five-link independent suspension with stabiliser bar"
+      Steering: "Variable-ratio electric power steering"
+      Brakes: "Four-wheel discs with brake-by-wire"
+      Dampers: "Passive suspension with frequency-dependent damping"
+      Wheels: "19-inch wheels with aero covers"
+    Safety and assistance:
+      Cruise control: "Standard"
+      Parking aids: "Rear parking sensors and HD reversing camera"
+      Driver monitoring: "Drowsiness detection"
+      Tyre pressure monitoring: "Individual tyre pressure display"
+    Cabin and equipment:
+      Displays: "Two 31.24 cm screens"
+      Audio: "Four speakers and two tweeters"
+      Roof: "Fixed glass Infinity Roof"
+      Climate control: "Dual-zone automatic climate control with rear vents"
+      Upholstery: "Fabric"
+      Front phone charging: "Wireless charging pad"
+  variants:
+    - spec: "Pack Two"
+      price: 6100000
+      range_km: 543
+      range_cycle: "MIDC Parts 1 and 2"
+      battery_kwh: 59
+      drive_type: "RWD"
+      ground_clearance_mm: 207
+      ground_clearance_basis: "unladen"
+      seats: 5
+      airbags: 6
+      specifications:
+        Performance: *mahindra_be6_performance
+        Battery and charging: *mahindra_be6_charging
+        Dimensions and capacity: *mahindra_be6_dimensions
+        Chassis: *mahindra_be6_chassis
+        Safety and assistance:
+          Driver assistance: "Level 2 ADAS with one radar, one camera and adaptive cruise control"
+          Parking aids: "Front and rear parking sensors and HD reversing camera"
+        Cabin and equipment:
+          Displays: "Two 31.24 cm screens"
+          Audio: "16-speaker Harman Kardon audio with Dolby Atmos"
+          Roof: "Fixed glass Infinity Roof"
+          Upholstery: "Fabric with soft fabric-wrapped trim"
+    - spec: "Pack Three Select"
+      price: 6800000
+      range_km: 543
+      range_cycle: "MIDC Parts 1 and 2"
+      battery_kwh: 59
+      drive_type: "RWD"
+      ground_clearance_mm: 207
+      ground_clearance_basis: "unladen"
+      seats: 5
+      airbags: 7
+      specifications:
+        Performance: *mahindra_be6_performance
+        Battery and charging: *mahindra_be6_charging
+        Dimensions and capacity: *mahindra_be6_dimensions
+        Chassis:
+          Suspension: "Intelligent adaptive suspension"
+          Wheels: "19-inch alloys"
+          Brakes: "Four-wheel discs with brake-by-wire"
+        Safety and assistance:
+          Driver assistance: "Level 2 ADAS with adaptive cruise control"
+          Parking aids: "360-degree camera, blind-view monitor and automatic parking"
+        Cabin and equipment:
+          Displays: "Two 31.24 cm screens"
+          Audio: "16-speaker Harman Kardon audio with Dolby Atmos"
+          Upholstery: "Leatherette"
+          Front seats: "Ventilated seats with a six-way powered driver’s seat"
+          Tailgate: "Powered with gesture control"
+  image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-tango-red-side-profile-outdoors.webp"
+  # Paint names come from Agni Mahindra’s Nepal materials.
+  colours:
+    - name: "Tango Red"
+      hex: "#b0252b"
+    - name: "Stealth Black"
+      hex: "#24272b"
+    - name: "Deep Forest"
+      hex: "#3f493e"
+    - name: "Desert Myst"
+      hex: "#a39d86"
+    - name: "Desert Myst Satin"
+      hex: "#999788"
+    - name: "Everest White"
+      hex: "#eeefed"
+    - name: "Everest White Satin"
+      hex: "#dededb"
+  gallery:
+    - angle: "Tango Red front three-quarter view"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-tango-red-front-three-quarter-view.webp"
+    - angle: "Tango Red side profile outdoors"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-tango-red-side-profile-outdoors.webp"
+    - angle: "Rear three-quarter view outdoors"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-rear-three-quarter-view-outdoors.webp"
+    - angle: "Aero wheel and front arch"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-aero-wheel-and-front-arch.webp"
+    - angle: "Right-hand-drive cabin"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-right-hand-drive-cabin.webp"
+    - angle: "Side profile in the studio"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-side-profile-in-the-studio.webp"
+    - angle: "Road view from above"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-road-view-from-above.webp"
+    - angle: "Dual displays and steering wheel"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-dual-displays-and-steering-wheel.webp"
+    - angle: "Centre console and drive selector"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-centre-console-and-drive-selector.webp"
+    - angle: "Illuminated pattern in the glass roof"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-illuminated-pattern-in-the-glass-roof.webp"
+    - angle: "Studio cutaway showing both seating rows"
+      image: "/assets/images/vehicle-photos/mahindra-be-6-gallery-studio-cutaway-showing-both-seating-rows.webp"
+
+- id: "mahindra-xev-9e"
+  name: "Mahindra XEV 9e"
+  brand: "Mahindra"
+  model: "XEV 9e"
+  spec: "Pack Two"
+  body_type: "SUV"
+  price: 6900000
+  price_source: "https://www.agnimahindra.com/xev9e.php"
+  range_km: 522
+  range_cycle: "MIDC Parts 1 and 2"
+  battery_kwh: 59
+  drive_type: "RWD"
+  ground_clearance_mm: 207
+  ground_clearance_basis: "unladen"
+  seats: 5
+  airbags: 6
+  brochure: "https://www.agnimahindra.com/assets/brochure/xev9e-broucher.pdf"
+  source: "https://www.agnimahindra.com/xev9e.php"
+  specifications:
+    Performance: &mahindra_xev_59_performance
+      Motor power: "99 kW"
+      Torque: "380 Nm"
+      Drive modes: "Default, Range, Everyday, Race and Snow"
+      Regenerative braking: "Four levels and Auto, with single-pedal driving"
+    Battery and charging: &mahindra_xev_59_charging
+      DC fast charging: "20 minutes (20–80% on a 140 kW charger)"
+    Dimensions and capacity: &mahindra_xev_dimensions
+      Length × width × height: "4,789 × 1,907 × 1,694 mm"
+      Wheelbase: "2,775 mm"
+      Turning circle diameter: "10 m"
+      Boot capacity: "663 L"
+      Frunk capacity: "150 L"
+    Chassis:
+      Front suspension: "MacPherson i-Link independent suspension with stabiliser bar"
+      Rear suspension: "Five-link independent suspension with stabiliser bar"
+      Steering: "Variable-ratio electric power steering"
+      Brakes: "Four-wheel discs with brake-by-wire"
+      Dampers: "Passive suspension with frequency-dependent damping"
+      Wheels: "19-inch alloys"
+    Safety and assistance:
+      Driver assistance: "Level 2 ADAS with one radar, one camera and adaptive cruise control"
+      Parking aids: "Rear parking sensors and HD reversing camera"
+      Driver monitoring: "Drowsiness detection"
+    Cabin and equipment:
+      Displays: "Three 31.24 cm screens"
+      Audio: "16-speaker Harman Kardon audio with Dolby Atmos"
+      Roof: "Fixed glass Infinity Roof"
+      Climate control: "Dual-zone automatic climate control with rear vents"
+      Driver seat: "Six-way power adjustment with two-way manual lumbar adjustment"
+      Front phone charging: "Wireless charging pad"
+  variants:
+    - spec: "Pack Three Select"
+      price: 7725000
+      range_km: 522
+      range_cycle: "MIDC Parts 1 and 2"
+      battery_kwh: 59
+      drive_type: "RWD"
+      ground_clearance_mm: 207
+      ground_clearance_basis: "unladen"
+      seats: 5
+      airbags: 7
+      specifications:
+        Performance: *mahindra_xev_59_performance
+        Battery and charging: *mahindra_xev_59_charging
+        Dimensions and capacity: *mahindra_xev_dimensions
+        Chassis: &mahindra_xev_adaptive_chassis
+          Suspension: "Intelligent adaptive suspension"
+          Wheels: "19-inch alloys"
+          Brakes: "Four-wheel discs with brake-by-wire"
+        Safety and assistance:
+          Driver assistance: "Level 2 ADAS with adaptive cruise control"
+          Parking aids: "360-degree camera, blind-view monitor and automatic parking"
+        Cabin and equipment:
+          Displays: "Three 31.24 cm screens"
+          Audio: "16-speaker Harman Kardon audio with Dolby Atmos"
+          Front seats: "Ventilated"
+          Phone charging: "Wireless charging in the front and rear rows"
+          Tailgate: "Powered with gesture control"
+    - spec: "Pack Three"
+      price: 9500000
+      range_km: 656
+      range_cycle: "MIDC Parts 1 and 2"
+      battery_kwh: 79
+      drive_type: "RWD"
+      ground_clearance_mm: 207
+      ground_clearance_basis: "unladen"
+      seats: 5
+      airbags: 7
+      specifications:
+        Performance:
+          Motor power: "199 kW"
+          Torque: "380 Nm"
+          Drive modes: "Default, Range, Everyday, Race and Snow"
+          Regenerative braking: "Four levels and Auto, with single-pedal driving"
+        Battery and charging:
+          DC fast charging: "20 minutes (20–80% on a 175 kW charger)"
+        Dimensions and capacity: *mahindra_xev_dimensions
+        Chassis: *mahindra_xev_adaptive_chassis
+        Safety and assistance:
+          Driver assistance: "Level 2+ ADAS with five radars and one camera"
+          Lane assistance: "Lane centring, driver-initiated lane changes and emergency steering assist"
+          Traffic assistance: "Blind-spot detection and front and rear cross-traffic alerts"
+          Parking aids: "360-degree camera and automatic parking"
+        Cabin and equipment:
+          Displays: "Three 31.24 cm screens and VisionX augmented-reality head-up display"
+          Audio: "16-speaker Harman Kardon audio with Dolby Atmos"
+          Front seats: "Ventilated"
+          Ambient lighting: "Integrated into the cabin and Infinity Roof"
+          Tailgate: "Powered with gesture control"
+  image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-desert-myst-exterior-driving-on-a-road.webp"
+  # Paint names come from Agni Mahindra’s Nepal materials.
+  colours:
+    - name: "Desert Myst"
+      hex: "#a39d86"
+    - name: "Tango Red"
+      hex: "#b0252b"
+    - name: "Nebula Blue"
+      hex: "#203e60"
+    - name: "Deep Forest"
+      hex: "#424a3b"
+    - name: "Ruby Velvet"
+      hex: "#4b252d"
+    - name: "Everest White"
+      hex: "#eef0ec"
+    - name: "Stealth Black"
+      hex: "#24272b"
+  gallery:
+    - angle: "Desert Myst exterior driving on a road"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-desert-myst-exterior-driving-on-a-road.webp"
+    - angle: "Rear three-quarter view on the road"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-rear-three-quarter-view-on-the-road.webp"
+    - angle: "Straight rear view"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-straight-rear-view.webp"
+    - angle: "Side profile in motion"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-side-profile-in-motion.webp"
+    - angle: "Tango Red side profile in the studio"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-tango-red-side-profile-in-the-studio.webp"
+    - angle: "Tango Red exterior on a mountain road"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-tango-red-exterior-on-a-mountain-road.webp"
+    - angle: "Front logo and light bar"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-front-logo-and-light-bar.webp"
+    - angle: "Alloy wheel detail"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-alloy-wheel-detail.webp"
+    - angle: "Side doors open"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-side-doors-open.webp"
+    - angle: "Right-hand-drive dashboard and triple screens"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-right-hand-drive-dashboard-and-triple-screens.webp"
+    - angle: "Digital instrument cluster"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-digital-instrument-cluster.webp"
+    - angle: "Central infotainment touchscreen"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-central-infotainment-touchscreen.webp"
+    - angle: "Centre console and drive selector"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-centre-console-and-drive-selector.webp"
+    - angle: "Fixed glass roof from inside"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-fixed-glass-roof-from-inside.webp"
+    - angle: "Rear bench and open rear door"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-rear-bench-and-open-rear-door.webp"
+    - angle: "Rear climate vents and floor space"
+      image: "/assets/images/vehicle-photos/mahindra-xev-9e-gallery-rear-climate-vents-and-floor-space.webp"
+
+- id: "mahindra-xuv400"
+  name: "Mahindra XUV400"
+  brand: "Mahindra"
+  model: "XUV400"
+  spec: "EL Pro"
+  body_type: "SUV"
+  price: 5250000
+  price_source: "https://www.agnimahindra.com/price"
+  battery_kwh: 39.5
+  drive_type: "FWD"
+  ground_clearance_mm: 190
+  seats: 5
+  airbags: 6
+  brochure: "https://www.agnimahindra.com/assets/brochure/Mahindra%20xuv400%20brochure.pdf"
+  source: "https://www.agnimahindra.com/xuv400.php"
+  warranty:
+    - "Battery pack and motor: 8 years or 1,60,000 km, whichever comes first."
+    - "Vehicle: 3 years or unlimited kilometres."
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "110 kW"
+      Torque: "310 Nm"
+      0–100 km/h: "8.3 seconds"
+      Drive modes: "Fun, Fast and Fearless"
+      Single-pedal driving: "L mode"
+    Battery and charging:
+      Battery: "Liquid-cooled and heated lithium-ion pack"
+      Ingress protection: "IP67 for battery and motor"
+      DC charging connector: "CCS2"
+      Included charger: "7.2 kW AC wallbox"
+      AC charging: "6.5 hours on a 7.2 kW wallbox"
+      DC charging: "50 minutes on a 50 kW charger"
+    Dimensions and capacity:
+      Length × width × height: "4,200 × 1,821 × 1,634 mm"
+      Wheelbase: "2,600 mm"
+      Boot capacity: "378 L"
+    Chassis:
+      Front suspension: "MacPherson strut with anti-roll bar"
+      Rear suspension: "Twist beam with coil springs"
+      Brakes: "Four-wheel discs"
+      Tyres: "205/65 R16"
+    Safety and assistance:
+      Stability and braking: "ABS with electronic brakeforce distribution, stability control and hill-hold assist"
+      Parking aids: "Reversing camera and rear parking sensors"
+      Child seat anchors: "ISOFIX"
+      Tyre pressure monitoring: "TPMS"
+    Cabin and equipment:
+      Displays: "10.25-inch touchscreen and 10.25-inch digital instrument cluster"
+      Audio: "Four speakers and two tweeters"
+      Climate control: "Dual-zone automatic climate control with rear vents"
+      Roof: "Electric sunroof with anti-pinch protection"
+      Phone charging: "Wireless charging pad"
+    Nepal price listing:
+      Source note: "Agni’s model page and brochure call the configuration EL Pro. Its price list labels the NPR 52,50,000 entry EL (O) 5STR."
+  image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-white-exterior-at-rest.webp"
+  # Paint names follow the brochure.
+  colours:
+    - name: "Arctic Blue"
+      hex: "#75a4b7"
+    - name: "Everest White"
+      hex: "#eeefed"
+    - name: "Napoli Black"
+      hex: "#222427"
+    - name: "Galaxy Grey"
+      hex: "#626466"
+  gallery:
+    - angle: "White exterior at rest"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-white-exterior-at-rest.webp"
+    - angle: "Front view on a shaded road"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-front-view-on-a-shaded-road.webp"
+    - angle: "Rear view in motion"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-rear-view-in-motion.webp"
+    - angle: "Side profile in motion"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-side-profile-in-motion.webp"
+    - angle: "White exterior from the rear three-quarter angle"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-white-exterior-from-the-rear-three-quarter-angle.webp"
+    - angle: "Blue exterior in motion"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-blue-exterior-in-motion.webp"
+    - angle: "Rear EV badge and light detail"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-rear-ev-badge-and-light-detail.webp"
+    - angle: "Right-hand-drive EL Pro dashboard"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-right-hand-drive-el-pro-dashboard.webp"
+    - angle: "Front seats and open driver’s door"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-front-seats-and-open-driver-s-door.webp"
+    - angle: "Infotainment touchscreen"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-infotainment-touchscreen.webp"
+    - angle: "Drive selector and centre console"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-drive-selector-and-centre-console.webp"
+    - angle: "Wireless charging tray"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-wireless-charging-tray.webp"
+    - angle: "Dual-zone climate controls"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-dual-zone-climate-controls.webp"
+    - angle: "Reversing camera display"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-reversing-camera-display.webp"
+    - angle: "Rear air vents and charging ports"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-rear-air-vents-and-charging-ports.webp"
+    - angle: "Rear bench and legroom"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-rear-bench-and-legroom.webp"
+    - angle: "Seat upholstery detail"
+      image: "/assets/images/vehicle-photos/mahindra-xuv400-gallery-seat-upholstery-detail.webp"
+
+- id: "mg-mgs5-ev"
+  name: "MGS5 EV"
+  brand: "MG"
+  model: "MGS5 EV"
+  body_type: "SUV"
+  spec: "Comfort 49.1 kWh"
+  price: 4399000
+  battery_kwh: 49.1
+  range_km: 340
+  range_cycle: "WLTP"
+  ground_clearance_mm: 175
+  drive_type: "RWD"
+  seats: 5
+  airbags: 7
+  specifications:
+    Performance:
+      Motor power: "99 kW"
+      Torque: "250 Nm"
+      Top speed: "175 km/h"
+      0–100 km/h: "Under 7.1 seconds"
+    Battery and charging:
+      AC charging: "7 kW"
+      DC charging: "120 kW, 10–80% in approximately 24 minutes"
+    Dimensions and capacity:
+      Length × width × height: "4,476 × 1,849 × 1,621 mm"
+      Wheelbase: "2,730 mm"
+      Boot capacity: "453 L, 1,441 L with rear seats folded"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Five-link independent"
+  brochure: "https://www.mgmotors.com.np/site/brochure-download/20"
+  price_source: "https://www.mgmotors.com.np/product/mgs5-ev"
+  warranty:
+    - "Vehicle coverage for 1 year."
+    - "High-voltage components for 3 years or 100,000 km, whichever comes first."
+    - "High-voltage battery for 8 years or 150,000 km, whichever comes first."
+  variants:
+    - spec: "Luxury 49.1 kWh"
+      price: 5099000
+      battery_kwh: 49.1
+      range_km: 340
+      range_cycle: "WLTP"
+      ground_clearance_mm: 180
+      drive_type: "RWD"
+      seats: 5
+      airbags: 7
+      specifications:
+        Performance:
+          Motor power: "99 kW"
+          Torque: "250 Nm"
+          Top speed: "175 km/h"
+          0–100 km/h: "Under 7.1 seconds"
+        Battery and charging:
+          AC charging: "7 kW"
+          DC charging: "120 kW, 10–80% in approximately 24 minutes"
+        Dimensions and capacity:
+          Length × width × height: "4,476 × 1,849 × 1,621 mm"
+          Wheelbase: "2,730 mm"
+          Boot capacity: "453 L, 1,441 L with rear seats folded"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Five-link independent"
+    - spec: "Luxury 62.2 kWh"
+      price: 5599000
+      battery_kwh: 62.2
+      range_km: 430
+      range_cycle: "WLTP"
+      ground_clearance_mm: 180
+      drive_type: "RWD"
+      seats: 5
+      airbags: 7
+      specifications:
+        Performance:
+          Motor power: "99 kW"
+          Torque: "250 Nm"
+          Top speed: "175 km/h"
+          0–100 km/h: "Under 7.1 seconds"
+        Battery and charging:
+          AC charging: "7 kW"
+          DC charging: "150 kW, 10–80% in approximately 26 minutes"
+        Dimensions and capacity:
+          Length × width × height: "4,476 × 1,849 × 1,621 mm"
+          Wheelbase: "2,730 mm"
+          Boot capacity: "453 L, 1,441 L with rear seats folded"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Five-link independent"
+  colours:
+    - name: "Blue"
+      hex: "#1c6097"
+    - name: "Red"
+      hex: "#b22529"
+    - name: "Black"
+      hex: "#202324"
+    - name: "White"
+      hex: "#e6e6e1"
+    - name: "Silver"
+      hex: "#aeb4b8"
+    - name: "Gold"
+      hex: "#bdb39e"
+    - name: "Dark Grey"
+      hex: "#5b6265"
+  image: "/assets/images/vehicle-photos/mg-mgs5-ev-listing-blue-front-three-quarter.webp"
+  gallery:
+    - angle: "Rear light bar"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-rear-light-bar.webp"
+    - angle: "Panoramic roof exterior"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-panoramic-roof-exterior.webp"
+    - angle: "Headlight"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-headlight.webp"
+    - angle: "Dashboard"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-dashboard.webp"
+    - angle: "Infotainment screen"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-infotainment-screen.webp"
+    - angle: "Instrument cluster"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-instrument-cluster.webp"
+    - angle: "Rear seats"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-rear-seats.webp"
+    - angle: "Boot"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-boot.webp"
+    - angle: "Wireless charging tray"
+      image: "/assets/images/vehicle-photos/mg-mgs5-ev-gallery-wireless-charging-tray.webp"
+
+- id: "mg-mgs6-ev"
+  name: "MGS6 EV"
+  brand: "MG"
+  model: "MGS6 EV"
+  body_type: "SUV"
+  spec: "Trophy Long Range"
+  price: 7199000
+  battery_kwh: 77
+  range_km: 530
+  range_cycle: "WLTP"
+  ground_clearance_mm: 195
+  drive_type: "RWD"
+  airbags: 7
+  specifications:
+    Performance:
+      Motor power: "180 kW"
+      Torque: "350 Nm"
+    Battery and charging:
+      AC charging: "7 kW"
+      DC charging: "144 kW, 10–80% in 38 minutes on a 150 kW charger"
+    Dimensions and capacity:
+      Length × width × height: "4,708 × 1,912 × 1,672 mm"
+      Wheelbase: "2,835 mm"
+      Boot capacity: "674 L, 1,910 L with rear seats folded"
+      Front storage: "124 L"
+    Features:
+      Vehicle-to-load: "Supported"
+      Tyres: "245/50 R20"
+  brochure: "https://www.mgmotors.com.np/site/brochure-download/23"
+  price_source: "https://www.mgmotors.com.np/product/mgs6-ev"
+  warranty:
+    - "Vehicle coverage for 1 year."
+    - "Drive motor for 5 years or 100,000 km, whichever comes first."
+    - "High-voltage battery for 8 years or 150,000 km, whichever comes first."
+  colours:
+    - name: "Piccadilly Blue"
+      hex: "#26598c"
+    - name: "Black Pearl"
+      hex: "#25282b"
+    - name: "Dynamic Red"
+      hex: "#a6222a"
+    - name: "Cosmic Silver"
+      hex: "#b5bbbf"
+    - name: "Camden Grey"
+      hex: "#53575b"
+    - name: "Arctic White"
+      hex: "#e6e6e3"
+  image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-front-three-quarter-view.webp"
+  gallery:
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-front-three-quarter-view.webp"
+    - angle: "Driving view"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-driving-view.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-rear-three-quarter-view.webp"
+    - angle: "Cockpit"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-cockpit.webp"
+    - angle: "Rear seats"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-rear-seats.webp"
+    - angle: "Boot"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-boot.webp"
+    - angle: "Key console"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-key-console.webp"
+    - angle: "Head-up display"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-head-up-display.webp"
+    - angle: "Panoramic roof"
+      image: "/assets/images/vehicle-photos/mg-mgs6-ev-gallery-panoramic-roof.webp"
+
+- id: "mg-mgu9-ev"
+  name: "MGU9 EV"
+  brand: "MG"
+  model: "MGU9 EV"
+  body_type: "Pickup"
+  spec: "Luxury"
+  price: 9899000
+  battery_kwh: 102.2
+  range_km: 430
+  range_cycle: "WLTP"
+  ground_clearance_mm: 230
+  drive_type: "AWD"
+  seats: 5
+  airbags: 7
+  specifications:
+    Performance:
+      Motor power: "125 kW front, 200 kW rear"
+      Torque: "250 Nm front, 450 Nm rear"
+    Battery and charging:
+      Battery chemistry: "LFP"
+      AC charging: "11 kW"
+      DC charging: "115 kW, 20–80% in 42 minutes"
+    Dimensions and capacity:
+      Length × width × height: "5,500 × 1,997 × 1,874 mm"
+      Wheelbase: "3,300 mm"
+    Payload and towing:
+      Payload: "685 kg"
+      Braked towing capacity: "3,500 kg"
+      Laden ground clearance: "185 mm"
+    Chassis:
+      Front suspension: "Double wishbone"
+      Rear suspension: "Multi-link"
+      Alloy wheels: "19 inches"
+  brochure: "https://www.mgmotors.com.np/site/brochure-download/24"
+  price_source: "https://www.mgmotors.com.np/blog/paramount-motors-unveils-mg-u9-ev-pickup-and-mg-hs-hybrid-lineup-at-naima-auto-show-2026"
+  warranty:
+    - "Vehicle coverage for 1 year."
+    - "Drive motor for 5 years or 100,000 km, whichever comes first."
+    - "High-voltage battery for 8 years or 150,000 km, whichever comes first."
+  variants:
+    - spec: "Flagship"
+      price: 11100000
+      battery_kwh: 102.2
+      range_km: 430
+      range_cycle: "WLTP"
+      ground_clearance_mm: 230
+      drive_type: "AWD"
+      seats: 5
+      airbags: 7
+      specifications:
+        Performance:
+          Motor power: "125 kW front, 200 kW rear"
+          Torque: "250 Nm front, 450 Nm rear"
+        Battery and charging:
+          Battery chemistry: "LFP"
+          AC charging: "11 kW"
+          DC charging: "115 kW, 20–80% in 42 minutes"
+        Dimensions and capacity:
+          Length × width × height: "5,500 × 1,997 × 1,874 mm"
+          Wheelbase: "3,300 mm"
+        Payload and towing:
+          Payload: "685 kg"
+          Braked towing capacity: "3,500 kg"
+          Laden ground clearance: "185 mm"
+        Chassis:
+          Front suspension: "Air suspension"
+          Rear suspension: "Air suspension"
+          Alloy wheels: "20 inches"
+      ground_clearance_basis: "unladen"
+  ground_clearance_basis: "unladen"
+  colours:
+    - name: "Highland Green"
+      hex: "#37514b"
+    - name: "Riverstone Blue"
+      hex: "#394f72"
+    - name: "Midnight Black"
+      hex: "#202123"
+    - name: "Pearl White"
+      hex: "#e9e8e5"
+    - name: "Canyon Grey"
+      hex: "#64666c"
+  image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-rear-three-quarter-view.webp"
+  studio_colours: true
+  gallery:
+    - angle: "Off-road view"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-off-road-view.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-rear-three-quarter-view.webp"
+    - angle: "Front view"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-front-view.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-side-profile.webp"
+    - angle: "Cabin"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-cabin.webp"
+    - angle: "Centre console"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-centre-console.webp"
+    - angle: "Dashboard display"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-dashboard-display.webp"
+    - angle: "Tailgate"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-tailgate.webp"
+    - angle: "Grille and headlight"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-grille-and-headlight.webp"
+    - angle: "Rear seat controls"
+      image: "/assets/images/vehicle-photos/mg-mgu9-ev-gallery-rear-seat-controls.webp"
+
+- id: "mg-im6"
+  name: "MG IM6"
+  brand: "MG"
+  model: "MG IM6"
+  body_type: "SUV"
+  spec: "Premium"
+  price: 8199000
+  battery_kwh: 75
+  range_km: 450
+  range_cycle: "WLTP"
+  ground_clearance_mm: 175
+  drive_type: "RWD"
+  seats: 5
+  airbags: 7
+  specifications:
+    Performance:
+      Motor power: "109 kW"
+      Torque: "450 Nm"
+    Battery and charging:
+      Battery chemistry: "LFP"
+      Charging connector: "CCS2"
+      AC charging: "11 kW"
+      DC charging: "153 kW, 30–80% in 20 minutes"
+    Dimensions and capacity:
+      Length × width × height: "4,904 × 1,988 × 1,669 mm"
+      Wheelbase: "2,950 mm"
+      Boot capacity: "665 L, 1,640 L with rear seats folded"
+    Chassis:
+      Front suspension: "Double wishbone"
+      Rear suspension: "Multi-link"
+      Steering: "Four-wheel steering"
+    Storage:
+      Front storage: "32 L"
+  brochure: "https://www.mgmotors.com.np/site/brochure-download/22"
+  price_source: "https://www.mgmotors.com.np/product/"
+  warranty:
+    - "Vehicle coverage for 1 year."
+    - "High-voltage components for 3 years or 100,000 km, whichever comes first."
+    - "High-voltage battery for 8 years or 150,000 km, whichever comes first."
+  colours:
+    - name: "Rembrandt Grey"
+      hex: "#4b5457"
+    - name: "Raphael Beige"
+      hex: "#c3b5a0"
+    - name: "Ferdinand Pink"
+      hex: "#bca5aa"
+    - name: "Ares Black"
+      hex: "#202123"
+    - name: "Nevis Blue"
+      hex: "#637989"
+    - name: "Athena White"
+      hex: "#e6e5df"
+  image: "/assets/images/vehicle-photos/mg-im6-gallery-overhead-front-three-quarter-view.webp"
+  gallery:
+    - angle: "Overhead front three-quarter view"
+      image: "/assets/images/vehicle-photos/mg-im6-gallery-overhead-front-three-quarter-view.webp"
+    - angle: "Flush door handle"
+      image: "/assets/images/vehicle-photos/mg-im6-gallery-flush-door-handle.webp"
+    - angle: "Frameless window"
+      image: "/assets/images/vehicle-photos/mg-im6-gallery-frameless-window.webp"
+    - angle: "Digital chassis"
+      image: "/assets/images/vehicle-photos/mg-im6-gallery-digital-chassis.webp"
+    - angle: "One-touch parking interface"
+      image: "/assets/images/vehicle-photos/mg-im6-gallery-one-touch-parking-interface.webp"
+    - angle: "Rainy-night camera view"
+      image: "/assets/images/vehicle-photos/mg-im6-gallery-rainy-night-camera-view.webp"
+
+- id: "mg-comet-ev"
+  name: "MG Comet EV"
+  brand: "MG"
+  model: "MG Comet EV"
+  body_type: "Hatchback"
+  spec: "Executive"
+  # Nepal automotive coverage reports this clearance: https://www.nepaldrives.com/detail/45170/mg-comet-ev-price-in-nepal
+  ground_clearance_mm: 165
+  price: 1875000
+  battery_kwh: 17.3
+  range_km: 230
+  range_cycle: "ARAI"
+  drive_type: "RWD"
+  seats: 4
+  airbags: 2
+  specifications:
+    Performance:
+      Motor: "Permanent magnet synchronous"
+      Motor power: "31 kW (42 PS)"
+      Torque: "110 Nm"
+    Battery and charging:
+      AC charging: "3.3 kW, approximately 7 hours from 0–100%"
+    Dimensions and capacity:
+      Length × width × height: "2,974 × 1,505 × 1,640 mm"
+      Wheelbase: "2,010 mm"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Multi-link"
+      Tyres: "145/70 R12"
+    Charging connector:
+      AC inlet: "Type 2"
+  brochure: "https://mgmotor.com.np/api/media/cars/mg-comet-ev/comet-e-brochure-lfnoz4.pdf"
+  price_source: "https://mgmotor.com.np/cars/comet"
+  variants:
+    - spec: "Excite"
+      ground_clearance_mm: 165
+      price: 2150000
+      battery_kwh: 17.3
+      range_km: 230
+      range_cycle: "ARAI"
+      drive_type: "RWD"
+      seats: 4
+      airbags: 2
+      specifications:
+        Performance:
+          Motor: "Permanent magnet synchronous"
+          Motor power: "31 kW (42 PS)"
+          Torque: "110 Nm"
+        Battery and charging:
+          AC charging: "3.3 kW, approximately 7 hours from 0–100%"
+        Dimensions and capacity:
+          Length × width × height: "2,974 × 1,505 × 1,640 mm"
+          Wheelbase: "2,010 mm"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Multi-link"
+          Tyres: "145/70 R12"
+        Charging connector:
+          AC inlet: "Type 2"
+  colours:
+    - name: "Candy White"
+      hex: "#e9e8e4"
+    - name: "Aurora Silver"
+      hex: "#aab0b7"
+    - name: "Starry Black"
+      hex: "#282a29"
+  image: "/assets/images/vehicle-photos/mg-comet-ev-gallery-front-three-quarter-view-while-charging.webp"
+  card_image_position: "100% 50%"
+  gallery:
+    - angle: "Front three-quarter view outdoors"
+      image: "/assets/images/vehicle-photos/mg-comet-ev-outdoor-front-three-quarter.webp"
+    - angle: "Front three-quarter view while charging"
+      image: "/assets/images/vehicle-photos/mg-comet-ev-gallery-front-three-quarter-view-while-charging.webp"
+    - angle: "Opposite front three-quarter view"
+      image: "/assets/images/vehicle-photos/mg-comet-ev-gallery-opposite-front-three-quarter-view.webp"
+    - angle: "Dashboard"
+      image: "/assets/images/vehicle-photos/mg-comet-ev-gallery-dashboard.webp"
+
+- id: "mg-windsor-ev"
+  name: "MG Windsor EV"
+  brand: "MG"
+  model: "MG Windsor EV"
+  body_type: "SUV"
+  spec: "Excite"
+  price: 4149000
+  battery_kwh: 38
+  range_km: 332
+  range_cycle: "MIDC Parts 1 and 2"
+  ground_clearance_mm: 186
+  seats: 5
+  airbags: 6
+  specifications:
+    Performance:
+      Motor power: "100 kW"
+      Torque: "200 Nm"
+      Certified range: "332 km in the Nepal brochure. The distributor’s model listing shows 331 km."
+    Battery and charging:
+      AC charging: "7.4 kW, approximately 7 hours from 10–100%"
+      DC charging: "45 kW, approximately 45 minutes from 20–80%"
+    Dimensions and capacity:
+      Length × width × height: "4,295 × 1,850 × 1,677 mm"
+      Wheelbase: "2,700 mm"
+      Boot capacity: "604 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Torsion beam"
+    Charging connector:
+      DC inlet: "CCS2"
+  brochure: "https://mgmotor.com.np/api/media/cars/mg-windsor-ev/mg-windsor-e-brochure-38kw-8zea5e.pdf"
+  price_source: "https://mgmotor.com.np/cars/windsor"
+  variants:
+    - spec: "Exclusive"
+      price: 4425000
+      battery_kwh: 38
+      range_km: 332
+      range_cycle: "MIDC Parts 1 and 2"
+      ground_clearance_mm: 186
+      seats: 5
+      airbags: 6
+      specifications:
+        Performance:
+          Motor power: "100 kW"
+          Torque: "200 Nm"
+          Certified range: "332 km in the Nepal brochure. The distributor’s model listing shows 331 km."
+        Battery and charging:
+          AC charging: "7.4 kW, approximately 7 hours from 10–100%"
+          DC charging: "45 kW, approximately 45 minutes from 20–80%"
+        Dimensions and capacity:
+          Length × width × height: "4,295 × 1,850 × 1,677 mm"
+          Wheelbase: "2,700 mm"
+          Boot capacity: "604 L"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Torsion beam"
+        Charging connector:
+          DC inlet: "CCS2"
+      ground_clearance_basis: "unladen"
+    - spec: "Essence"
+      price: 4699000
+      battery_kwh: 38
+      range_km: 332
+      range_cycle: "MIDC Parts 1 and 2"
+      ground_clearance_mm: 186
+      seats: 5
+      airbags: 6
+      specifications:
+        Performance:
+          Motor power: "100 kW"
+          Torque: "200 Nm"
+          Certified range: "332 km in the Nepal brochure. The distributor’s model listing shows 331 km."
+        Battery and charging:
+          AC charging: "7.4 kW, approximately 7 hours from 10–100%"
+          DC charging: "45 kW, approximately 45 minutes from 20–80%"
+        Dimensions and capacity:
+          Length × width × height: "4,295 × 1,850 × 1,677 mm"
+          Wheelbase: "2,700 mm"
+          Boot capacity: "579 L"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Torsion beam"
+        Charging connector:
+          DC inlet: "CCS2"
+      ground_clearance_basis: "unladen"
+  ground_clearance_basis: "unladen"
+  colours:
+    - name: "Turquoise Green"
+      hex: "#385b61"
+    - name: "Pearl White"
+      hex: "#e8e8e4"
+    - name: "Starry Black"
+      hex: "#242725"
+    - name: "Aurora Silver"
+      hex: "#a4adb6"
+  image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-driving-at-sunset.webp"
+  gallery:
+    - angle: "Driving at sunset"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-driving-at-sunset.webp"
+    - angle: "Front cabin"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-front-cabin.webp"
+    - angle: "Panoramic roof"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-panoramic-roof.webp"
+    - angle: "Rear bench"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-rear-bench.webp"
+    - angle: "Reclining rear seats"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-reclining-rear-seats.webp"
+    - angle: "Infotainment display"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-infotainment-display.webp"
+    - angle: "Door controls"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-door-controls.webp"
+    - angle: "Boot open"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-boot-open.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-side-profile.webp"
+    - angle: "Alloy wheel"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-alloy-wheel.webp"
+    - angle: "Flush door handle"
+      image: "/assets/images/vehicle-photos/mg-windsor-ev-gallery-flush-door-handle.webp"
+
+- id: "mg-hector-tomahawk-ev"
+  name: "MG Hector Tomahawk EV"
+  brand: "MG"
+  model: "MG Hector Tomahawk EV"
+  body_type: "SUV"
+  spec: "Excite 7-seat"
+  price: 6199000
+  battery_kwh: 69.2
+  range_km: 517
+  range_cycle: "MIDC Parts 1 and 2"
+  ground_clearance_mm: 230
+  seats: 7
+  airbags: 6
+  specifications:
+    Performance:
+      Motor power: "150 kW"
+      Torque: "310 Nm"
+    Battery and charging:
+      AC charging: "7.4 kW, approximately 12.5 hours from 10–100%"
+      DC charging: "90 kW, approximately 35 minutes from 30–80%"
+    Dimensions and capacity:
+      Length × width × height: "4,745 × 1,850 × 1,770 mm"
+      Wheelbase: "2,810 mm"
+      Boot capacity: "192 L, 528 L with the third row folded"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Independent multi-link"
+      Tyres: "225/55 R18"
+    Charging connector:
+      DC inlet: "CCS2"
+    Pricing:
+      Launch offer: "GO Automobiles advertises NPR 57,99,000 for the first 50 customers."
+  brochure: "https://mgmotor.com.np/api/media/cars/mg-hector-tomahawk-ev/mg-tomahawk-brochure-t04o1a.pdf"
+  price_source: "https://mgmotor.com.np/cars/tomahawk"
+  colours:
+    - name: "Aurora Silver"
+      hex: "#a5a9ae"
+    - name: "Starry Black"
+      hex: "#242426"
+    - name: "Pearl White"
+      hex: "#eae9e3"
+  image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-front-three-quarter-view-while-charging.webp"
+  gallery:
+    - angle: "Front three-quarter view while charging"
+      image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-front-three-quarter-view-while-charging.webp"
+    - angle: "Front view"
+      image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-front-view.webp"
+    - angle: "Side profile"
+      image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-side-profile.webp"
+    - angle: "Rear three-quarter view"
+      image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-rear-three-quarter-view.webp"
+    - angle: "Cockpit"
+      image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-cockpit.webp"
+    - angle: "Steering wheel"
+      image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-steering-wheel.webp"
+    - angle: "Interior seen from the boot"
+      image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-interior-seen-from-the-boot.webp"
+    - angle: "Alloy wheel"
+      image: "/assets/images/vehicle-photos/mg-hector-tomahawk-ev-gallery-alloy-wheel.webp"
+
+- id: "proton-e-mas-5"
+  name: "Proton e.MAS 5"
+  brand: "Proton"
+  model: "e.MAS 5"
+  body_type: "SUV"
+  spec: "Prime"
+  # Nepal automotive coverage reports this clearance: https://www.nepaldrives.com/proton-opens-new-showroom-in-janakpur-emas-5-launched
+  ground_clearance_mm: 175
+  price: 3299000
+  range_km: 225
+  range_cycle: "WLTP"
+  battery_kwh: 30.12
+  drive_type: "RWD"
+  airbags: 6
+  seats: 5
+  specifications:
+    Performance:
+      Motor: "11-in-1 integrated motor"
+      Motor power: "58 kW"
+      Torque: "130 Nm"
+      0–50 km/h: "4.4 seconds"
+      NEDC range: "285 km"
+    Battery and charging:
+      Battery chemistry: "CATL lithium iron phosphate (LFP)"
+      AC charging: "6.6 kW, 10–100% in 4.3 hours"
+      DC charging: "53 kW, 30–80% in 21 minutes"
+      Vehicle-to-load: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,135 × 1,805 × 1,580 mm"
+      Wheelbase: "2,650 mm"
+      Kerb weight: "1,230 kg"
+      Rear luggage capacity: "375–1,320 L"
+      Front storage: "70 L"
+      Turning radius: "4.95 m"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Independent multi-link"
+      Tyres: "205/65 R15"
+    Cabin and safety:
+      Infotainment: "14.6-inch FHD touchscreen with Apple CarPlay and Android Auto"
+      Driver display: "8.8-inch LCD"
+      Parking camera: "Rear-view camera"
+      Driver assistance: "Blind-spot detection, lane-change warning, rear cross-traffic alert and rear collision warning"
+      Audio: "4 speakers"
+      Headlights: "Halogen"
+    Pricing:
+      Distributor price basis: "Special launch price, on the road excluding insurance."
+  variants:
+    - spec: "Premium"
+      ground_clearance_mm: 175
+      price: 3699000
+      range_km: 325
+      range_cycle: "WLTP"
+      battery_kwh: 40.16
+      drive_type: "RWD"
+      airbags: 6
+      seats: 5
+      specifications:
+        Performance:
+          Motor: "11-in-1 integrated motor"
+          Motor power: "85 kW"
+          Torque: "150 Nm"
+          0–50 km/h: "3.9 seconds"
+          NEDC range: "395 km"
+        Battery and charging:
+          Battery chemistry: "CATL lithium iron phosphate (LFP)"
+          AC charging: "6.6 kW, 10–100% in 5.9 hours"
+          DC charging: "71 kW, 30–80% in 21 minutes"
+          Vehicle-to-load: "Supported"
+        Dimensions and capacity:
+          Length × width × height: "4,135 × 1,805 × 1,580 mm"
+          Wheelbase: "2,650 mm"
+          Kerb weight: "1,305 kg"
+          Rear luggage capacity: "375–1,320 L"
+          Front storage: "70 L"
+          Turning radius: "4.95 m"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Independent multi-link"
+          Tyres: "205/60 R16"
+        Cabin and safety:
+          Infotainment: "14.6-inch FHD touchscreen with Apple CarPlay and Android Auto"
+          Driver display: "8.8-inch LCD"
+          Parking camera: "360° camera with 3D display"
+          Driver assistance: "Adaptive cruise control, automatic emergency braking, lane-departure warning, traffic-sign recognition and blind-spot detection"
+          Audio: "6 speakers"
+          Headlights: "LED"
+          Tailgate: "Powered"
+        Pricing:
+          Distributor price basis: "Special launch price, on the road excluding insurance."
+  brochure: "https://proton-nepal.com/assets/img/Vehicles-Files/Vehicles-Files-e.MAS-5-E-Flyer-6a5e0b32acf19Emas5-A5-Brocuher.pdf"
+  price_source: "https://proton-nepal.com/e-mas-5"
+  colours:
+    - name: "Marble Cream"
+      hex: "#d3c5aa"
+    - name: "Moonstone White"
+      hex: "#e7e8e6"
+    - name: "Graphite Silver"
+      hex: "#a9adb1"
+    - name: "Slate Grey"
+      hex: "#565c65"
+    - name: "Quartz Rose"
+      hex: "#c59fa4"
+    - name: "Jade Green"
+      hex: "#a1b790"
+  image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-side-profile-outdoors.webp"
+  gallery:
+    - angle: "Front three-quarter driving view"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-front-three-quarter-driving-view.webp"
+    - angle: "Rear three-quarter view with doors open"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-rear-three-quarter-view-with-doors-open.webp"
+    - angle: "Side profile outdoors"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-side-profile-outdoors.webp"
+    - angle: "Front cabin in Flint Grey"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-front-cabin-in-flint-grey.webp"
+    - angle: "Cockpit in Alabaster White"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-cockpit-in-alabaster-white.webp"
+    - angle: "Front seats"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-front-seats.webp"
+    - angle: "Rear cabin at night"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-rear-cabin-at-night.webp"
+    - angle: "Front trunk"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-front-trunk.webp"
+    - angle: "Boot with tailgate open"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-boot-with-tailgate-open.webp"
+    - angle: "Under-seat storage"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-under-seat-storage.webp"
+    - angle: "Centre-console storage"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-centre-console-storage.webp"
+    - angle: "Glovebox"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-glovebox.webp"
+    - angle: "Rear air vents"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-rear-air-vents.webp"
+    - angle: "Gear selector"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-gear-selector.webp"
+    - angle: "Navigation display"
+      image: "/assets/images/vehicle-photos/proton-e-mas-5-gallery-navigation-display.webp"
+
+- id: "proton-e-mas-7"
+  name: "Proton e.MAS 7"
+  brand: "Proton"
+  model: "e.MAS 7"
+  body_type: "SUV"
+  spec: "Prime"
+  price: 4999000
+  range_km: 345
+  range_cycle: "WLTP"
+  battery_kwh: 49.52
+  drive_type: "FWD"
+  airbags: 6
+  seats: 5
+  specifications:
+    Performance:
+      Motor: "12-in-1 integrated motor"
+      Motor power: "100 kW"
+      Torque: "320 Nm"
+      0–100 km/h: "6.9 seconds"
+      Top speed: "175 km/h"
+      NEDC range: "410 km"
+    Battery and charging:
+      Battery type: "AEGIS Short Blade Battery"
+      AC charging: "11 kW"
+      DC charging: "80 kW, 30–80% in 20 minutes"
+      Vehicle-to-load: "Supported"
+      Vehicle-to-vehicle: "Supported"
+    Dimensions and capacity:
+      Length × width × height: "4,615 × 1,901 × 1,670 mm"
+      Wheelbase: "2,750 mm"
+      Kerb weight: "1,662 kg"
+      Luggage capacity: "461–1,877 L"
+    Chassis:
+      Front suspension: "MacPherson strut"
+      Rear suspension: "Multi-link"
+      Tyres: "225/55 R18"
+    Cabin and safety:
+      Infotainment: "15.4-inch 2.5K touchscreen with Flyme Auto"
+      Driver display: "10.2-inch LCD"
+      Audio: "6 speakers"
+      Parking camera: "360° camera with 3D display"
+      Driver assistance: "Level 2 ADAS with adaptive cruise control, automatic emergency braking and emergency lane-keep assist"
+    Pricing:
+      Distributor price basis: "On the road excluding insurance."
+  ground_clearance_mm: 173
+  ground_clearance_basis: "unladen"
+  variants:
+    - spec: "Premium"
+      price: 5999000
+      range_km: 410
+      range_cycle: "WLTP"
+      battery_kwh: 60.22
+      drive_type: "FWD"
+      airbags: 6
+      seats: 5
+      specifications:
+        Performance:
+          Motor: "12-in-1 integrated motor"
+          Motor power: "100 kW"
+          Torque: "320 Nm"
+          0–100 km/h: "7.1 seconds"
+          Top speed: "175 km/h"
+          NEDC range: "470 km"
+        Battery and charging:
+          Battery type: "AEGIS Short Blade Battery"
+          AC charging: "11 kW"
+          DC charging: "100 kW, 30–80% in 20 minutes"
+          Vehicle-to-load: "Supported"
+          Vehicle-to-vehicle: "Supported"
+        Dimensions and capacity:
+          Length × width × height: "4,615 × 1,901 × 1,670 mm"
+          Wheelbase: "2,750 mm"
+          Kerb weight: "1,765 kg"
+          Luggage capacity: "461–1,877 L"
+        Chassis:
+          Front suspension: "MacPherson strut"
+          Rear suspension: "Multi-link"
+          Tyres: "235/50 R19"
+        Cabin and safety:
+          Infotainment: "15.4-inch 2.5K touchscreen with Flyme Auto"
+          Driver display: "10.2-inch LCD"
+          Audio: "16-speaker Flyme Sound with headrest speakers"
+          Parking camera: "360° camera with 3D display"
+          Driver assistance: "Level 2 ADAS with adaptive cruise control, automatic emergency braking and emergency lane-keep assist"
+          Front seats: "Ventilated"
+          Roof: "Panoramic sunroof with sunshade"
+          Head-up display: "Windshield projection"
+          Tailgate: "Powered"
+        Pricing:
+          Distributor price basis: "On the road excluding insurance."
+      ground_clearance_mm: 173
+      ground_clearance_basis: "unladen"
+  brochure: "https://proton-nepal.com/assets/img/Vehicles-Files/Vehicles-Files-e.MAS-E-Flyer-6a97bb499601eProton-emas7-brochure.pdf"
+  price_source: "https://proton-nepal.com/e-mas-7"
+  warranty:
+    - "Basic warranty coverage for 6 years or 150,000 km."
+    - "Specific warranty coverage for 8 years or 160,000 km."
+  colours:
+    - name: "Turquoise Green"
+      hex: "#7faeac"
+    - name: "Lithium White"
+      hex: "#e1e3e4"
+    - name: "Slate Grey"
+      hex: "#545764"
+    - name: "Platinum Silver"
+      hex: "#adb7c2"
+    - name: "Quartz Rose"
+      hex: "#bf999e"
+    - name: "Moyu Black"
+      hex: "#252525"
+  image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-front-three-quarter-view.webp"
+  gallery:
+    - angle: "Driving on a mountain road"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-driving-on-a-mountain-road.webp"
+    - angle: "Front three-quarter view"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-front-three-quarter-view.webp"
+    - angle: "Head-on view"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-head-on-view.webp"
+    - angle: "Rear view"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-rear-view.webp"
+    - angle: "Rear light bar"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-rear-light-bar.webp"
+    - angle: "Charging port"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-charging-port.webp"
+    - angle: "Concealed door handle"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-concealed-door-handle.webp"
+    - angle: "19-inch alloy wheel"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-19-inch-alloy-wheel.webp"
+    - angle: "Cockpit"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-cockpit.webp"
+    - angle: "Rear seats"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-rear-seats.webp"
+    - angle: "Reclined front seats"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-reclined-front-seats.webp"
+    - angle: "Panoramic sunroof"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-panoramic-sunroof.webp"
+    - angle: "Infotainment screen"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-infotainment-screen.webp"
+    - angle: "Head-up display"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-head-up-display.webp"
+    - angle: "Headrest speaker"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-headrest-speaker.webp"
+    - angle: "Centre-console storage"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-centre-console-storage.webp"
+    - angle: "Hidden boot compartment"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-hidden-boot-compartment.webp"
+    - angle: "Under-seat storage"
+      image: "/assets/images/vehicle-photos/proton-e-mas-7-gallery-under-seat-storage.webp"
