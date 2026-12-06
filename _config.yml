@@ -4,6 +4,7 @@ description: >-
 baseurl: ""
 url: "https://evcarpo.com"
 lang: en-NP
+google_analytics_id: G-K9ZK68ERRZ
 
 plugins:
   - jekyll-seo-tag

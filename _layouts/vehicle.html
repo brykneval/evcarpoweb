@@ -21,11 +21,6 @@ layout: default
       <meta itemprop="position" content="2">
     </span>
     {% endif %}
-    <span aria-hidden="true">/</span>
-    <span aria-current="page" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <span itemprop="name">{{ car.name | escape }}</span>
-      <meta itemprop="position" content="{% if brand_page %}3{% else %}2{% endif %}">
-    </span>
   </nav>
   <header class="listing-toolbar detail-header">
     <h1 class="listing-heading">{{ car.name }}</h1>
@@ -109,6 +104,9 @@ layout: default
           <div class="detail-price" data-variant-index="{{ forloop.index }}" hidden>{% include vehicle-price.html amount=variant.price %}</div>
           {% endfor %}
         </div>
+        {% if car.price_source %}
+        <p class="detail-spec-source"><a href="{{ car.price_source | escape }}">Distributor price source</a></p>
+        {% endif %}
         {% if car.brochure %}
         <p class="detail-spec-source"><a href="{{ car.brochure | escape }}">Official Nepal brochure (PDF)</a></p>
         {% endif %}
@@ -145,4 +143,7 @@ layout: default
       {% include vehicle-full-specifications.html trim=variant index=forloop.index source=car.source body_type=car.body_type car=car %}
     {% endfor %}
   </section>
+  {% if car.updated_on %}
+  <p class="detail-updated">Updated on <time datetime="{{ car.updated_on | date: '%Y-%m-%d' }}">{{ car.updated_on | date: '%-d %B %Y' }}</time></p>
+  {% endif %}
 </main>

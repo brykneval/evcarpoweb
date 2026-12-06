@@ -10,14 +10,8 @@ layout: default
 {% include stable-price-order.html vehicles=vehicles %}
 
 <main class="main-content main-content--single">
-  <nav class="detail-breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ '/cars/' | relative_url }}">All electric cars</a>
-  </nav>
   <header class="listing-toolbar">
-    <div>
-      <h1 id="main-content" class="listing-heading" tabindex="-1">{{ page.title | escape }}</h1>
-      <p class="listing-count">{{ page.description | escape }}</p>
-    </div>
+    <h1 id="main-content" class="listing-heading" tabindex="-1">{{ page.title | escape }}</h1>
   </header>
 
   {% capture matching_cards %}

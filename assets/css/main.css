@@ -62,13 +62,13 @@ a {
   top: 0;
   z-index: 20;
   background: var(--surface);
-  border-bottom: 1px solid var(--border);
 }
 .site-header-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 clamp(1.5rem, 4vw, 3rem);
   max-width: var(--catalogue-width);
   margin-inline: auto;
   padding: 1rem clamp(1rem, 3.5vw, 3.5rem);
@@ -242,6 +242,14 @@ a {
 }
 .app-body {
   flex: 1;
+}
+.site-footer {
+  padding: 1rem;
+  font-size: 0.875rem;
+  text-align: center;
+}
+.site-footer a {
+  color: var(--accent);
 }
 .listing-workspace {
   display: grid;
@@ -417,18 +425,19 @@ a {
   gap: 1rem;
   margin-bottom: 1.5rem;
 }
+.listing-toolbar:not(.detail-header) {
+  margin-top: 0.75rem;
+  margin-bottom: clamp(1.75rem, 3vw, 2.5rem);
+}
 .listing-heading {
   margin: 0;
-  font-size: clamp(1.8rem, 3.2vw, 3rem);
+  font-size: clamp(1.25rem, 2vw, 1.625rem);
   line-height: 1.12;
-  font-weight: 800;
+  font-weight: 400;
   letter-spacing: -0.045em;
 }
-.catalogue-page .listing-heading,
-.vehicle-gallery-page .listing-heading,
 .detail-header .listing-heading {
   font-size: clamp(1.625rem, 2.4vw, 2.125rem);
-  font-weight: 400;
 }
 .listing-count {
   margin: 0.2rem 0 0;
@@ -554,9 +563,6 @@ a {
   align-items: stretch;
   gap: 0.2rem;
   padding: 0.75rem 0.125rem 0;
-}
-.card-info {
-  min-width: 0;
 }
 .card-title {
   margin: 0;
@@ -898,6 +904,11 @@ a {
   color: var(--accent);
   text-decoration: underline;
 }
+.detail-updated {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
 .detail-stats {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -936,7 +947,6 @@ a {
 }
 @media (max-width: 768px) {
   .site-header-inner {
-    flex-wrap: wrap;
     padding: 0.75rem 1rem;
   }
   .site-header .top-nav-list {
@@ -951,6 +961,9 @@ a {
   .listing-toolbar {
     flex-wrap: wrap;
     gap: 0.75rem;
+  }
+  .listing-toolbar:not(.detail-header) {
+    margin-top: 0.5rem;
   }
   .listing-workspace {
     grid-template-columns: 1fr;
@@ -1034,23 +1047,25 @@ a {
   }
 }
 .catalogue-page .main-content,
-.vehicle-gallery-page .main-content {
+.vehicle-gallery-page .main-content,
+.brand-listing {
   padding: clamp(1rem, 2vw, 1.75rem) clamp(1rem, 3.5vw, 3.5rem) 4rem;
 }
-.catalogue-page .listing-toolbar,
+.catalogue-page .listing-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) repeat(3, auto);
+  align-items: center;
+}
 .vehicle-gallery-page .listing-toolbar {
   align-items: end;
-  margin-bottom: 1.15rem;
 }
-.catalogue-page .listing-count,
+.catalogue-page .listing-count {
+  margin: 0;
+  justify-self: end;
+  white-space: nowrap;
+}
 .vehicle-gallery-page .listing-count {
   margin-top: 0.5rem;
-}
-.catalogue-page .toolbar-right,
-.vehicle-gallery-page .toolbar-right {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
 }
 .catalogue-page .vehicle-grid,
 .vehicle-gallery-page .vehicle-grid {
@@ -1168,18 +1183,27 @@ a {
   }
 }
 @media (max-width: 430px) {
+  .site-header-inner {
+    column-gap: 0.875rem;
+    padding-inline: 0.75rem;
+  }
   .site-header .top-nav-list {
-    gap: 0.55rem;
+    gap: 0.25rem;
+  }
+  .site-header .top-nav-item {
+    padding-inline: 0.2rem;
   }
   .site-header .brand-badge {
     font-size: 1.25rem;
   }
 }
-.catalogue-page .listing-toolbar {
-  flex-wrap: wrap;
-}
-.catalogue-page .toolbar-right {
-  flex-wrap: wrap;
+@media (max-width: 768px) {
+  .catalogue-page .listing-toolbar {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .catalogue-page .listing-sort {
+    justify-self: start;
+  }
 }
 .listing-sort {
   position: relative;
@@ -1332,7 +1356,7 @@ a {
     margin: 1rem clamp(1rem, 3.5vw, 3.5rem) 0;
     scroll-margin-top: 12rem;
   }
-} /*# sourceMappingURL=main.css.map */
+}
 
 .compare-button {
   min-height: 2.75rem;
@@ -1355,15 +1379,6 @@ a {
 .compare-icon[aria-pressed="true"] {
   background: #e8f3ed;
   color: var(--accent);
-}
-
-.compare-heading {
-  margin-bottom: 0;
-}
-
-.compare-intro {
-  margin: 0 0 1.15rem;
-  color: var(--muted);
 }
 
 .compare-empty p {

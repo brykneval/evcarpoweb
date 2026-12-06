@@ -11,6 +11,11 @@
             Cars
           </a>
         </li>
+        <li>
+          <a href="{{ '/favourites/' | relative_url }}" class="top-nav-item{% if page.url == '/favourites/' %} is-active{% endif %}"{% if page.url == '/favourites/' %} aria-current="page"{% endif %}>
+            Favourites <span class="nav-badge" id="fav-nav-count" data-vehicle-ids="{{ site.data.vehicles | map: 'id' | join: ',' }}" aria-live="polite" hidden></span>
+          </a>
+        </li>
         {% assign brand_pages = site.pages | where_exp: 'item', 'item.vehicle_brand' | sort_natural: 'vehicle_brand' %}
         {% if brand_pages.size > 0 %}
         <li>
@@ -24,11 +29,6 @@
           </details>
         </li>
         {% endif %}
-        <li>
-          <a href="{{ '/favourites/' | relative_url }}" class="top-nav-item{% if page.url == '/favourites/' %} is-active{% endif %}"{% if page.url == '/favourites/' %} aria-current="page"{% endif %}>
-            Favourites <span class="nav-badge" id="fav-nav-count" data-vehicle-ids="{{ site.data.vehicles | map: 'id' | join: ',' }}" aria-live="polite" hidden></span>
-          </a>
-        </li>
       </ul>
     </nav>
   </div>

@@ -4,7 +4,7 @@ layout: default
 {% assign brand_vehicles = site.data.vehicles | where: 'brand', page.vehicle_brand %}
 {% include stable-price-order.html vehicles=brand_vehicles %}
 
-<main class="main-content main-content--single">
+<main class="main-content main-content--single brand-listing">
   <header class="listing-toolbar">
     <div>
       <h1 id="main-content" class="listing-heading" tabindex="-1">{{ page.title | escape }}</h1>

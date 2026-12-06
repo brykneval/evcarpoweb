@@ -39,6 +39,7 @@
   seats: 5
   brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/4391a-08_11_punch-ev_2026_-brochure_a4_print.pdf"
   price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/punch-ev"
+  updated_on: "2026-12-06"
   warranty:
     - "Vehicle: 3 years or 1,25,000 km, whichever comes first."
     - "Battery pack and motor: 8 years or 1,60,000 km, whichever comes first."
@@ -171,6 +172,7 @@
   seats: 5
   source: "https://cimex.com.np/uploads/gallery/1751355840988-445372910.pdf#page=8"
   price_source: "https://www.cimex.com.np/byd-dolphin"
+  updated_on: "2026-12-06"
   warranty:
     - "Battery and vehicle: 8 years or 1,60,000 km, subject to Cimex warranty terms and exclusions."
   review_video:
@@ -249,6 +251,7 @@
   seats: 5
   brochure: "https://www.mgmotors.com.np/site/brochure-download/16"
   price_source: "https://www.mgmotors.com.np/product/mg4-ev"
+  updated_on: "2026-12-06"
   warranty:
     - "Vehicle: 1 year."
     - "High-voltage components: 3 years or 1,00,000 km, whichever comes first."
@@ -365,6 +368,7 @@
   seats: 5
   source: "https://cimex.com.np/uploads/gallery/1786368863823-507721793.pdf#page=4"
   price_source: "https://cimex.com.np/atto3"
+  updated_on: "2026-12-06"
   warranty:
     - "Battery and vehicle: 8 years or 1,60,000 km, subject to Cimex warranty terms and exclusions."
   variants:
@@ -473,6 +477,7 @@
   source: "https://www.changannepal.com/storage/files/1/Brochure_S05%20%283%29.pdf#page=6"
   brochure: "https://www.changannepal.com/storage/files/1/Brochure_S05%20%283%29.pdf"
   price_source: "https://changannepal.com/price-list"
+  updated_on: "2026-12-06"
   variants:
     - spec: "Max"
       ground_clearance_mm: 175
@@ -610,6 +615,7 @@
   source: "https://www.changannepal.com/storage/files/1/brochure/l07.pdf#page=1"
   brochure: "https://www.changannepal.com/storage/files/1/brochure/l07.pdf"
   price_source: "https://changannepal.com/price-list"
+  updated_on: "2026-12-06"
   image: "/assets/images/vehicle-photos/deepal-l07-gallery-front-three-quarter-view.webp"
   review_video:
     youtube_id: "zoC3BV97T2o"
@@ -702,6 +708,7 @@
   source: "https://www.changannepal.com/storage/files/1/E07%20Brochure%20Final%202026%20for%20Website.pdf#page=2"
   brochure: "https://www.changannepal.com/storage/files/1/E07%20Brochure%20Final%202026%20for%20Website.pdf"
   price_source: "https://changannepal.com/price-list"
+  updated_on: "2026-12-06"
   image: "/assets/images/vehicle-photos/deepal-e07-gallery-elevated-front-three-quarter-view.webp"
   review_video:
     youtube_id: "P6JAsdUXw6U"
@@ -777,6 +784,7 @@
   seats: 5
   source: "https://www.changannepal.com/storage/files/1/brochure/s07.pdf#page=1"
   price_source: "https://changannepal.com/price-list"
+  updated_on: "2026-12-06"
   warranty:
     - "Standard battery warranty: 8 years or 2,40,000 km."
     - "Standard motor warranty: 8 years or 1,50,000 km."
@@ -908,6 +916,7 @@
   seats: 5
   source: "https://www.chery-nepal.com/_files/ugd/40308a_ac4436cc091b49e68322dbf4f8374d89.pdf"
   price_source: "https://www.chery-nepal.com/post/chery-q-price-in-nepal"
+  updated_on: "2026-12-06"
   warranty:
     - "Advertised extended warranty: 11 years or 2,40,000 km, subject to Chery Nepal’s terms."
   variants:
@@ -1019,6 +1028,7 @@
   ground_clearance_mm: 175
   source: "https://cimex.com.np/uploads/gallery/1786426306385-386194731.pdf#page=4"
   price_source: "https://cimex.com.np/atto1"
+  updated_on: "2026-12-06"
   variants:
     - spec: "Premium"
       specifications:
@@ -1131,6 +1141,7 @@
   ground_clearance_mm: 200
   source: "https://cimex.com.np/uploads/gallery/1786430006929-586639750.pdf#page=4"
   price_source: "https://cimex.com.np/atto2"
+  updated_on: "2026-12-06"
   variants:
     - spec: "Premium"
       specifications:
@@ -1245,6 +1256,7 @@
   ground_clearance_mm: 175
   source: "https://cimex.com.np/uploads/gallery/1746519233902-948418693.pdf#page=4"
   price_source: "https://cimex.com.np/byd-m6"
+  updated_on: "2026-12-06"
   image: "/assets/images/vehicle-photos/byd-m6-gallery-straight-front-view.webp"
   review_video:
     youtube_id: "HmbSJ7XlDb0"
@@ -1322,6 +1334,7 @@
   airbags: 9
   source: "https://cimex.com.np/uploads/gallery/1746515767074-940613387.pdf#page=6"
   price_source: "https://cimex.com.np/byd-seal"
+  updated_on: "2026-12-06"
   variants:
     - spec: "Premium Range"
       ground_clearance_mm: 145
@@ -1465,6 +1478,7 @@
   price: 9299999
   source: "https://cimex.com.np/uploads/gallery/1796030209451-669405529.pdf#page=6"
   price_source: "https://cimex.com.np/byd-sealion-7"
+  updated_on: "2026-12-06"
   image: "/assets/images/vehicle-photos/byd-sealion-7-gallery-side-profile.webp"
   review_video:
     youtube_id: "767yu59ZgW4"
@@ -1511,6 +1525,8 @@
   # Nepal automotive coverage reports this clearance: https://www.en.meroauto.com/leapmotor-t03-gets-smaller-motor-price-drops-in-nepal/
   ground_clearance_mm: 165
   price: 3400000
+  price_source: "https://www.leapmotornepal.com/t03/"
+  updated_on: "2026-12-06"
   range_km: 395
   range_cycle: "WLTP urban"
   battery_kwh: 37.3
@@ -1591,6 +1607,8 @@
   body_type: "SUV"
   spec: "ProMax"
   price: 4499000
+  price_source: "https://leapmotornepal.com/b03x/"
+  updated_on: "2026-12-06"
   range_km: 382
   range_cycle: "WLTP"
   battery_kwh: 53
@@ -1675,6 +1693,8 @@
   body_type: "SUV"
   spec: "Top Variant"
   price: 5499999
+  price_source: "https://www.leapmotornepal.com/b10/"
+  updated_on: "2026-12-06"
   range_km: 434
   range_cycle: "WLTP"
   battery_kwh: 67.1
@@ -1755,6 +1775,7 @@
   body_type: "SUV"
   spec: "69.9 kWh RWD"
   price: 7599000
+  updated_on: "2026-12-06"
   range_km: 420
   range_cycle: "WLTP"
   battery_kwh: 69.9
@@ -1831,6 +1852,7 @@
   airbags: 2
   brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/da0fc-tigao-ev-brochure_updated_2025.pdf"
   price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/tiago-ev"
+  updated_on: "2026-12-06"
   image: "/assets/images/vehicle-photos/tata-tiago-ev.webp"
   review_video:
     youtube_id: "bArkAf59u1c"
@@ -1932,6 +1954,7 @@
   airbags: 6
   brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/4d143-20261116_nexon-ev-spec-sheet-a4_compressed.pdf"
   price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/nexon-k3-ev"
+  updated_on: "2026-12-06"
   image: "/assets/images/vehicle-photos/tata-nexon-k3-ev-listing.webp"
   review_video:
     youtube_id: "m7VgYjCRZdk"
@@ -2048,6 +2071,7 @@
   airbags: 6
   brochure: "https://tatacars.sipradi.com.np/assets/frontenduploads/56442-20250218_curvv_web-vertical-brochure_9-x-16_inch_revised_reduce-compressed.pdf"
   price_source: "https://tatacars.sipradi.com.np/vehicle/bookvehicle/curvv-ev"
+  updated_on: "2026-12-06"
   image: "/assets/images/vehicle-photos/tata-curvv-ev-listing.webp"
   review_video:
     youtube_id: "LVwlM2Zop38"
@@ -2146,6 +2170,7 @@
   body_type: "Hatchback"
   price: 3099000
   price_source: "https://dongfengnepal.com/nammi-box/"
+  updated_on: "2026-12-06"
   range_km: 237
   range_cycle: "WLTP"
   battery_kwh: 31.4
@@ -2270,6 +2295,7 @@
   body_type: "SUV"
   price: 3799000
   price_source: "https://dongfengnepal.com/nammi-vigo/"
+  updated_on: "2026-12-06"
   range_km: 350
   range_cycle: "WLTP"
   battery_kwh: 51.87
@@ -2387,6 +2413,7 @@
   body_type: "SUV"
   price: 6199000
   price_source: "https://www.lrrmotors.com/geely"
+  updated_on: "2026-12-06"
   range_km: 430
   range_cycle: "WLTP"
   battery_kwh: 60.22
@@ -2554,6 +2581,7 @@
   body_type: "SUV"
   price: 6096000
   price_source: "https://www.laxmihyundai.com/price-list"
+  updated_on: "2026-12-06"
   range_km: 390
   range_cycle: "MIDC Parts 1 and 2"
   battery_kwh: 42
@@ -2642,6 +2670,7 @@
   body_type: "SUV"
   price: 5996000
   price_source: "https://www.laxmihyundai.com/price-list"
+  updated_on: "2026-12-06"
   range_km: 305
   range_cycle: "Cycle unspecified"
   battery_kwh: 39.2
@@ -2741,6 +2770,7 @@
   body_type: "SUV"
   price: 10396000
   price_source: "https://www.laxmihyundai.com/price-list"
+  updated_on: "2026-12-06"
   range_km: 375
   range_cycle: "Cycle unspecified"
   battery_kwh: 58.9
@@ -2839,6 +2869,7 @@
   body_type: "Hatchback"
   price: 2296000
   price_source: "https://www.kaiyi-go.com/#equte-02"
+  updated_on: "2026-12-06"
   range_km: 301
   range_cycle: "CLTC"
   battery_kwh: 28.08
@@ -2922,6 +2953,7 @@
   body_type: "Hatchback"
   price: 2596000
   price_source: "https://www.kaiyi-go.com/#equte-04"
+  updated_on: "2026-12-06"
   range_km: 301
   range_cycle: "CLTC"
   battery_kwh: 28.08
@@ -3011,6 +3043,7 @@
   body_type: "SUV"
   price: 4596000
   price_source: "https://www.kaiyi-go.com/#x3-pro"
+  updated_on: "2026-12-06"
   range_km: 370
   range_cycle: "NEDC"
   ground_clearance_mm: 183
@@ -3147,6 +3180,7 @@
   body_type: "SUV"
   price: 5700000
   price_source: "https://www.agnimahindra.com/be6.php"
+  updated_on: "2026-12-06"
   range_km: 543
   range_cycle: "MIDC Parts 1 and 2"
   battery_kwh: 59
@@ -3294,6 +3328,7 @@
   body_type: "SUV"
   price: 6900000
   price_source: "https://www.agnimahindra.com/xev9e.php"
+  updated_on: "2026-12-06"
   range_km: 522
   range_cycle: "MIDC Parts 1 and 2"
   battery_kwh: 59
@@ -3458,6 +3493,7 @@
   body_type: "SUV"
   price: 5250000
   price_source: "https://www.agnimahindra.com/price"
+  updated_on: "2026-12-06"
   battery_kwh: 39.5
   drive_type: "FWD"
   ground_clearance_mm: 190
@@ -3588,6 +3624,7 @@
       Rear suspension: "Five-link independent"
   brochure: "https://www.mgmotors.com.np/site/brochure-download/20"
   price_source: "https://www.mgmotors.com.np/product/mgs5-ev"
+  updated_on: "2026-12-06"
   warranty:
     - "Vehicle coverage for 1 year."
     - "High-voltage components for 3 years or 100,000 km, whichever comes first."
@@ -3713,6 +3750,7 @@
       Tyres: "245/50 R20"
   brochure: "https://www.mgmotors.com.np/site/brochure-download/23"
   price_source: "https://www.mgmotors.com.np/product/mgs6-ev"
+  updated_on: "2026-12-06"
   warranty:
     - "Vehicle coverage for 1 year."
     - "Drive motor for 5 years or 100,000 km, whichever comes first."
@@ -3790,6 +3828,7 @@
       Alloy wheels: "19 inches"
   brochure: "https://www.mgmotors.com.np/site/brochure-download/24"
   price_source: "https://www.mgmotors.com.np/blog/paramount-motors-unveils-mg-u9-ev-pickup-and-mg-hs-hybrid-lineup-at-naima-auto-show-2026"
+  updated_on: "2026-12-06"
   warranty:
     - "Vehicle coverage for 1 year."
     - "Drive motor for 5 years or 100,000 km, whichever comes first."
@@ -3899,6 +3938,7 @@
       Front storage: "32 L"
   brochure: "https://www.mgmotors.com.np/site/brochure-download/22"
   price_source: "https://www.mgmotors.com.np/product/"
+  updated_on: "2026-12-06"
   warranty:
     - "Vehicle coverage for 1 year."
     - "High-voltage components for 3 years or 100,000 km, whichever comes first."
@@ -3968,6 +4008,7 @@
       AC inlet: "Type 2"
   brochure: "https://mgmotor.com.np/api/media/cars/mg-comet-ev/comet-e-brochure-lfnoz4.pdf"
   price_source: "https://mgmotor.com.np/cars/comet"
+  updated_on: "2026-12-06"
   variants:
     - spec: "Excite"
       ground_clearance_mm: 165
@@ -4049,6 +4090,7 @@
       DC inlet: "CCS2"
   brochure: "https://mgmotor.com.np/api/media/cars/mg-windsor-ev/mg-windsor-e-brochure-38kw-8zea5e.pdf"
   price_source: "https://mgmotor.com.np/cars/windsor"
+  updated_on: "2026-12-06"
   variants:
     - spec: "Exclusive"
       price: 4425000
@@ -4175,6 +4217,7 @@
       Launch offer: "GO Automobiles advertises NPR 57,99,000 for the first 50 customers."
   brochure: "https://mgmotor.com.np/api/media/cars/mg-hector-tomahawk-ev/mg-tomahawk-brochure-t04o1a.pdf"
   price_source: "https://mgmotor.com.np/cars/tomahawk"
+  updated_on: "2026-12-06"
   colours:
     - name: "Aurora Silver"
       hex: "#a5a9ae"
@@ -4297,6 +4340,7 @@
           Distributor price basis: "Special launch price, on the road excluding insurance."
   brochure: "https://proton-nepal.com/assets/img/Vehicles-Files/Vehicles-Files-e.MAS-5-E-Flyer-6a5e0b32acf19Emas5-A5-Brocuher.pdf"
   price_source: "https://proton-nepal.com/e-mas-5"
+  updated_on: "2026-12-06"
   colours:
     - name: "Marble Cream"
       hex: "#d3c5aa"
@@ -4441,6 +4485,7 @@
       ground_clearance_basis: "unladen"
   brochure: "https://proton-nepal.com/assets/img/Vehicles-Files/Vehicles-Files-e.MAS-E-Flyer-6a97bb499601eProton-emas7-brochure.pdf"
   price_source: "https://proton-nepal.com/e-mas-7"
+  updated_on: "2026-12-06"
   warranty:
     - "Basic warranty coverage for 6 years or 150,000 km."
     - "Specific warranty coverage for 8 years or 160,000 km."
