@@ -621,7 +621,6 @@ a {
 }
 .detail-breadcrumb a {
   color: var(--accent);
-  font-weight: 700;
 }
 .detail-header {
   min-height: 44px;
